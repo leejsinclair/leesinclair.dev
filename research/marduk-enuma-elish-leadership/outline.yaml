@@ -1,0 +1,44 @@
+topic: "Marduk in Enuma Elish as a leadership lens: after the victory over Tiamat, Marduk orders the cosmos and assigns the gods their roles. The victory is not the leadership; the structure left afterwards is."
+
+angle: >
+  Lee's angle (article_ideas.md, 2026-12-04): a leader brought in for a crisis is judged by the
+  structure left afterwards, not by the win. The essay must rest on what the poem actually says
+  (tablet and line), name its translator, and take seriously that the poem is also political
+  propaganda for Marduk and Babylon. It must say what Marduk adds beyond the civic-legacy reading
+  of Gilgamesh already on the site (Uruk's walls) and how it differs from "The Myth of the Heroic
+  Developer".
+
+primary_source:
+  citation: "Haubold, Helle, Jiménez and Wisnom (eds), Enuma Elish: The Babylonian Epic of Creation. The Library of Babylonian Literature. Bloomsbury Academic, 2025. Open access, CC BY-NC-ND 4.0. Transcription by Adrian C. Heinrich, translation by Sophus Helle."
+  url: "https://oa-fund.ub.uni-muenchen.de/id/eprint/1536/1/b-9781350297425.pdf"
+  local_text: "/tmp/claude-0/-home-user-leesinclair-dev/b6447075-ccb4-5283-b807-762a1a2b8fb4/scratchpad/lbl/lbl.txt (pdftotext -layout of the PDF; scratch copy, not committed)"
+  note: "The PDF imprint says first published 2025, not 2024."
+
+access_note: >
+  WebFetch does not work in this session. Read pages with curl from Bash. britannica.com and
+  worldhistory.org return 403. Use the LBL volume as the primary source wherever it covers the point.
+
+items:
+  - name: "Tablets I-III: the crisis and the terms of command"
+    note: "Tiamat's army and Qingu (Helle spells it Qingu). Which gods are sent first and turn back. Marduk's conditions before he fights (his word to fix destinies). The assembly and banquet that grant them. Tablet and line references and exact Helle wording."
+  - name: "Tablet IV: the battle and its length"
+    note: "How the battle is told, the Tablet of Destinies taken from Qingu, and how many lines the fight takes compared with what follows. Line counts per tablet from the edition."
+  - name: "Tablet V: ordering the heavens and handing over the Tablet of Destinies"
+    note: "Stars, calendar, moon and sun, stations of the gods. Whether Marduk gives the Tablet of Destinies to Anu, with line reference. Gaps and restored lines in Tablet V. Rochberg's chapter on heavens and world order."
+  - name: "Tablet VI: accountability, labour and the gods' building of Babylon"
+    note: "Qingu named by the assembly and punished alone; humankind created (who designs it, who makes it: Marduk or Ea) to relieve the gods; the Anunnaki divided; the gods build Babylon and Esagila for Marduk; the assembly and banquet. Exact Helle wording with line references."
+  - name: "Tablets VI-VII: the fifty names and the epilogue"
+    note: "What the names do (Van De Mieroop's chapter). The epilogue's instruction that the poem be taught and remembered, and who it addresses."
+  - name: "Helle's introduction and 'The shape of water'"
+    note: "How the editor describes the poem's structure, themes and proportions. Any statement on how much of the poem follows the battle."
+  - name: "Gabriel, 'Marduk's elevation: A masterpiece of political thought'"
+    note: "The argument that the poem is political theory about world order. How kingship is conferred, conditional or not, and what Marduk does with it. The strongest scholarly support or challenge for the essay's angle."
+  - name: "Dating, cult use and reception"
+    note: "Jiménez on the date (Nebuchadnezzar I and the return of Marduk's statue, or earlier). Debourse on recitation in ritual and the Akitu festival (which day, who recited, and whether the king's reinvestment is linked). Reynolds on Assyrian versions with Ashur in Marduk's place. Use as the propaganda caveat."
+  - name: "Atrahasis and the assembly tradition"
+    note: "Whether the LBL volume says Enuma Elish reworks Atrahasis on the gods' labour and the creation of humans, and what changed. Jacobsen's 'primitive democracy' only as the volume or an opened source describes it."
+
+execution:
+  batch_size: 5
+  items_per_agent: 1
+  output_dir: ./results

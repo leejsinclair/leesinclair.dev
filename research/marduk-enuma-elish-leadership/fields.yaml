@@ -1,0 +1,55 @@
+fields:
+  source:
+    - name: citation
+      description: "Author or translator, title, edition, publisher or venue, date, URL, and tablet and line references for passages."
+      detail_level: brief
+    - name: source_tier
+      description: "Critical edition or translation, peer-reviewed scholarship, academic reference, museum or institutional, popular."
+      detail_level: brief
+    - name: access_status
+      description: "Fully read, partly read (which pages or tablets), abstract only, search snippet only."
+      detail_level: brief
+    - name: exact_quotes
+      description: "Verbatim quotes from the opened source with tablet and line or page reference, and the translator named."
+      detail_level: detailed
+
+  claims:
+    - name: key_claims
+      description: "What the passage or source says, in its own terms."
+      detail_level: detailed
+    - name: passage_references
+      description: "Tablet and line numbers for each episode used (conditions, battle, ordering, roles, names)."
+      detail_level: moderate
+    - name: proportion_of_poem
+      description: "How much of the poem each episode takes (lines or tablets), where a source states it."
+      detail_level: brief
+    - name: translation_variants
+      description: "Where translators differ on a line the essay may quote."
+      detail_level: moderate
+
+  caveats:
+    - name: dating_disputes
+      description: "Proposed dates for composition and the evidence for each."
+      detail_level: moderate
+    - name: counter_evidence
+      description: "What cuts against reading Marduk as a builder of structure rather than a conqueror."
+      detail_level: moderate
+    - name: alternative_readings
+      description: "Other scholarly readings of the same episodes (political propaganda, cosmogony, ritual text)."
+      detail_level: moderate
+    - name: verification_status
+      description: "Per claim: checked against a source actually opened, or marked [uncertain]."
+      detail_level: moderate
+
+  essay_use:
+    - name: relevance_to_leadership_angle
+      description: "How this bears on the claim that the structure left after the crisis is the leadership."
+      detail_level: brief
+    - name: overlap_with_site
+      description: "Overlap with existing essays (heroic developer, Gilgamesh and Uruk's walls, Athena, Rod of Asclepius) and what is new."
+      detail_level: brief
+    - name: open_questions
+      description: "What could not be established."
+      detail_level: brief
+
+uncertain: []
