@@ -2,13 +2,13 @@
 
 ## Contents
 
-1. [Tablets I-III: the crisis and the terms of command](#tablets-i-iii-the-crisis-and-the-terms-of-command)
+1. [Tablets I-III: the crisis and the terms of command](#tablets-i-iii-the-crisis-and-the-terms-of-command) - Source tier: Critical edition and translation (Helle's English translation facing the Akkadian transcri | Access status: Fully read for the target passages: Tablet I lines 79-162, all of Tablet II (1-162), all o
 2. [Tablet IV: the battle and its length](#tablet-iv-the-battle-and-its-length) - Source tier: Critical edition and translation (new transcription and English translation with notes, ba | Access status: Fully read for Tablet IV translation and transliteration (book pp
 3. [Tablet V: ordering the heavens and handing over the Tablet of Destinies](#tablet-v-ordering-the-heavens-and-handing-over-the-tablet-of-destinies) - Source tier: Critical edition and translation (LBL volume, transliteration plus English translation wit | Access status: Fully read for Tablet V (transliteration and translation, all notes, pp
 4. [Tablet VI: accountability, labour and the gods' building of Babylon](#tablet-vi-accountability-labour-and-the-gods-building-of-babylon) - Source tier: Critical edition and translation (Library of Babylonian Literature, transcription based on | Access status: Fully read for Tablet VI 1-166 (transcription, translation and notes 101-120, pp
 5. [Tablets VI-VII: the fifty names and the epilogue](#tablets-vi-vii-the-fifty-names-and-the-epilogue) - Source tier: Critical edition and translation (Helle and Heinrich in the Library of Babylonian Literatu | Access status: Fully read: the translation and notes for VI 1-166 and all of Tablet VII (VII 1-164), and 
 6. [Helle's introduction and 'The shape of water'](#helles-introduction-and-the-shape-of-water) - Source tier: Peer-reviewed scholarship: the editor's introduction and a chapter by the translator in an | Access status: Fully read: the whole Introduction (pp
-7. [Gabriel, 'Marduk's elevation: A masterpiece of political thought'](#gabriel-marduks-elevation-a-masterpiece-of-political-thought)
+7. [Gabriel, 'Marduk's elevation: A masterpiece of political thought'](#gabriel-marduks-elevation-a-masterpiece-of-political-thought) - Source tier: Peer-reviewed scholarship: an essay by an Assyriologist in an academic critical-edition vo | Access status: Fully read: the whole chapter (pp
 8. [Dating, cult use and reception](#dating-cult-use-and-reception) - Source tier: Critical edition and translation volume (LBL) with peer-reviewed scholarly chapters by spe | Access status: Fully read: Jiménez chapter pp
 9. [Atrahasis and the assembly tradition](#atrahasis-and-the-assembly-tradition) - Source tier: Primary: peer-reviewed critical edition and translation with scholarly chapters (Library o | Access status: LBL volume: fully read for every passage mentioning Atra-hasis or Jacobsen (Introduction p
 

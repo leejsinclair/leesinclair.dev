@@ -125,7 +125,9 @@ for n, item in enumerate(items, 1):
         continue
     data = json.loads(path.read_text(encoding="utf-8"))
     summary = " | ".join(
-        f"{label(k)}: {first_sentence(data[k])}" for k in ("source_tier", "access_status") if prune(data.get(k))
+        f"{label(k)}: {first_sentence(find(data, k, 'source'))}"
+        for k in ("source_tier", "access_status")
+        if prune(find(data, k, "source"))
     )
     toc.append(f"{n}. [{name}](#{anchor(name)})" + (f" - {summary}" if summary else ""))
     uncertain = set(data.get("uncertain") or [])
