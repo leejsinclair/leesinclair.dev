@@ -1,0 +1,86 @@
+topic: "Which part of the job did AI take? Developer satisfaction depends on whether AI took the work developers enjoyed or the work they disliked"
+
+angle: >
+  A leadership essay (angle #1 from the 2026-12-05 brainstorm). Leaders ask "are you faster?"
+  and miss the question that predicts satisfaction: which part of the day did AI take, and
+  what came back in its place. Evidence so far suggests developers want AI to absorb the
+  assembly work around their craft (tests, CI config, docs, refactoring) and keep design,
+  judgement and ownership, while supervision and meta-work grow and flow erodes even as
+  perceived productivity holds. The essay should end with concrete questions a leader can
+  ask. It must not restate "Overseeing Agents Is the Tiring Part" (cognitive load of
+  oversight), "Seeing Burnout Is Not Fixing It" (burnout screening), "AI-Assisted Software
+  Engineering" (wellbeing and identity, broadly) or "Would Anyone Notice If We Stopped?"
+  (payoff measurement). Link to them where useful.
+
+caveats_to_test:
+  - "Vendor research (GitHub, Atlassian/DX, JetBrains, Anthropic) studies its own users or staff. Keep that visible."
+  - "Separate autocomplete and chat assistants from autonomous agents; pre-2025 findings may not carry over."
+  - "Self-reported enjoyment and satisfaction are not observed behaviour. Say which."
+  - "The delegation boundary is moving fast (JetBrains 2025 to 2026). Test whether 'developers keep the craft' is a stable finding or a snapshot."
+  - "Stack Overflow 2026 satisfaction figures, JetBrains 2026 delegation figures and Atlassian 2026 figures came from press coverage in the scan. Open the primary pages before using any of them."
+  - "Vella and Blincoe venue line (ACM TOSEM 'Vol. 111') looks wrong. Confirm or cite as arXiv."
+  - "Open every primary source; mark access_status honestly."
+
+items:
+  # Core thesis: where the delegation line falls and why
+  - name: "Choudhuri, Sarma, Bird, Badea: To Copilot and Beyond, 22 AI Systems Developers Want Built (arXiv 2604.07830, April 2026)"
+    note: "860 Microsoft developers, July 2025. 'Bounded delegation': AI absorbs assembly work, never the craft; boundary set by identity and accountability. Verify the quote, the delegate/keep lists, method and the LLM-assisted coding caveat."
+  - name: "Anthropic: How AI is transforming work at Anthropic (2 December 2025)"
+    note: "132 surveyed, 53 interviews, 200k Claude Code transcripts. 44% of Claude-assisted work was tasks they would not have enjoyed. Verify quotes on enjoyment and on 'enjoy what I get out of writing code'. Vendor studying own staff."
+  - name: "Ranjit, Zhou, Swayamdipta, Quercia: Are We Automating the Joy Out of Work? (arXiv 2603.14963, March 2026)"
+    note: "Tasks workers link to agency and positive feeling are disproportionately exposed to AI. Open the full paper, not just the abstract; check how software tasks fare and how LLM scaling of ratings was done."
+  - name: "Stanford WORKBank: Shao et al., Future of Work with AI Agents (2025)"
+    note: "Task-level worker desire for automation vs AI capability. Find the software-related occupations and what workers want automated vs kept."
+  - name: "Microsoft Research: developers' ideal vs actual workweek (2024 to 2025)"
+    note: "What developers want more and less time on, and how AI use relates. Open the paper; record task categories."
+  - name: "JetBrains State of Developer Ecosystem 2025 and 2026: tasks developers would delegate"
+    note: "Scan found delegation readiness rising sharply 2025 to 2026 (tests 50 to 75%, application logic 18 to 50%) from SD Times. Open JetBrains' own pages; the 2026 sentiment post returned 403 to the scan. Check debugging resistance."
+
+  # Satisfaction, meaning and craft
+  - name: "Tavantzis, Lambiase, Russo: Out of Place in My Own Work (ESEM 2026, LIPIcs vol. 394, paper 9)"
+    note: "21 interviews; six dimensions of AI-induced displacement incl. identity, flow, recognition, erosion of intrinsic meaning. Verify P10 quote and the dimensions."
+  - name: "Huang, Reyna, Lerner, Xia, Hempel: Professional Software Developers Don't Vibe, They Control (arXiv 2512.14012)"
+    note: "13 observations, 99 surveys. Enjoyment of agents as collaboration rather than delegation. Open full paper for what they enjoy and what they keep control of."
+  - name: "Self-determination theory and flow studies on AI-assisted programming"
+    note: "Find peer-reviewed work on autonomy, competence, relatedness or flow with AI coding tools. Open the papers; drop if only opinion."
+  - name: "GitHub Copilot satisfaction studies (2022 to 2024, including Accenture)"
+    note: "'More fulfilled, less frustrated, focus on more satisfying work' claims. Record exact wording, sample, survey design and vendor incentive. Background only; assistant era."
+  - name: "Cui et al. 2024: Copilot field experiments at Microsoft, Accenture and a Fortune 100 company"
+    note: "Productivity effects by seniority. Check whether any satisfaction or task-mix measure exists; if not, say so."
+
+  # What came back: supervision, meta-work, flow
+  - name: "Anthropic Economics: How employment is changing at Anthropic (16 October 2026)"
+    note: "Meta-work 10% to 22% of sessions; technical IC meeting time up 16%; 20% say role shifting to 'managing Claudes'. Verify figures and the non-randomised comparison caveat."
+  - name: "Vella and Blincoe: Impact of AI Coding Assistants on Software Engineering, a longitudinal study (arXiv 2605.23135)"
+    note: "95 engineers, two waves six months apart. Perceived productivity flat at 84%, negative DX 14 to 27%, negative flow 10 to 21%. Verify figures and venue."
+  - name: "Wu, Wermke, Li, Stolee, Xu: From Delegation to Action Approval (arXiv 2611.10058, November 2026)"
+    note: "203 agent users; lighter workload but supervision stays demanding. Already logged in article_ideas.md (2026-11-24); take only what bears on enjoyment and task mix."
+  - name: "METR 2025 RCT: experienced open-source developers and early-2025 AI tools"
+    note: "Slower with AI but felt faster. Use for the perception gap only; check whether any enjoyment data was collected. Reuse research/ai-productivity-control-group/ where verified."
+  - name: "DORA 2024: AI adoption and time on valuable work (the 'vacuum hypothesis')"
+    note: "Open the report. Exact wording on valuable work, toilsome work and burnout; how measured."
+  - name: "DORA 2025: State of AI-assisted Software Development"
+    note: "Wellbeing, friction, valuable work findings. Open the PDF. No DORA 2026 found by the scan."
+
+  # Large surveys: satisfaction and pressure
+  - name: "Stack Overflow Developer Survey 2025 and 2026"
+    note: "2026: 30,903 respondents, results 6 October 2026. Satisfaction figures (22% happy, burnout top reason) came from Business Insider only; open survey.stackoverflow.co/2026. Also tasks developers do not want AI to do."
+  - name: "Atlassian and DX State of Developer Experience 2024 to 2026"
+    note: "2026 via press: hours saved fell, 72% same or more friction, 41% use AI more than necessary because expected to. Open Atlassian's page. Vendor research (Atlassian owns DX)."
+  - name: "Gallup Q1 2026: AI's effect on culture depends on the manager"
+    note: "From article_ideas.md (2026-10-04), unverified. Open Gallup's page; check whether it covers developers or all workers."
+  - name: "Lookahead 2026 whitepaper: excited and exhausted in the same respondents"
+    note: "From article_ideas.md (2026-10-04), unverified. 272 engineers and leaders. Open the whitepaper."
+  - name: "Notion, Amplify Partners and Vercel 2026 AI Engineering Survey"
+    note: "From article_ideas.md (2026-10-20). Skill erosion top negative (29%). Open the full report for question wording."
+
+  # Context only
+  - name: "Guizani et al.: At What Cost? Software Developers' Well-Being in the Age of GenAI (arXiv 2605.22349, position paper)"
+    note: "No data; 'oversight labor' framing. Framing citation only."
+  - name: "Anthropic Economic Index on Claude Code (2025): automation vs augmentation"
+    note: "Share of coding interactions that are automation vs augmentation and which task types. Open the report."
+
+execution:
+  batch_size: 5
+  items_per_agent: 3
+  output_dir: ./results
