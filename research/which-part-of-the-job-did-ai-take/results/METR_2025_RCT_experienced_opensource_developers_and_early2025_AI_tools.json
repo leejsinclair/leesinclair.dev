@@ -1,0 +1,63 @@
+{
+  "citation": "Joel Becker, Nate Rush, Elizabeth Barnes, David Rein (METR). 'Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity'. arXiv:2507.09089 [cs.AI], v1 12 July 2025, v2 25 July 2025. https://arxiv.org/abs/2507.09089 . Companion METR blog post, 10 July 2025: https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/ . Follow-up: METR, 'We are Changing our Developer Productivity Experiment Design', 24 February 2026: https://metr.org/blog/2026-02-24-uplift-update/",
+  "source_tier": "Preprint (arXiv; the abstract page shows no journal reference) plus the research nonprofit's own blog posts. Institutional research, not vendor research.",
+  "access_status": "Fully read in this session: arXiv abstract page, arXiv HTML of v2 (searched in full for effort, enjoyment and satisfaction content, and read at Appendix C.2.6 'Trading speed for ease'), the July 2025 METR blog post, and the relevant passages of the February 2026 update. Prior verified notes in research/ai-productivity-control-group/results/METR_2025_randomised_trial.json were reused only where re-checked here.",
+  "sponsor_and_incentive": "METR describes itself as 'a non-profit (funded by donations)'. Developers were paid $150 per hour in 2025 ($50 per hour in the 2026 continuation). METR does not sell coding tools. The authors say they 'initially were broadly expecting to see positive speedup' (July 2025 blog FAQ).",
+  "sample_and_method": "Randomised controlled trial with task-level randomisation within developer. 16 experienced open-source developers (on average 5 years and about 1,500 commits on their own repository) completed 246 real issues from large, mature repositories, February to June 2025; 136 AI-allowed, 110 AI-disallowed. AI-allowed meant any tool or none, mainly Cursor Pro with Claude 3.5/3.7 Sonnet. Outcome: self-reported implementation time, cross-checked against screen recordings. Developers forecast time before randomisation and estimated the AI effect afterwards. Per-issue surveys included a 1 to 5 'Perceived Effort' rating (instrument in Appendix G.2), and exit interviews asked 'Do you feel using AI or not affected how much effort you used on a given issue?'",
+  "agentic_vs_assistant": "Early-2025 IDE assistants: Cursor chat, Cursor agent mode and autocomplete, mostly Claude 3.5/3.7 Sonnet. Not the longer-running autonomous agents of late 2025 and 2026.",
+  "tasks_delegated": "Not measured as delegation. Developers accepted fewer than 44% of AI generations (Appendix C.1.4). Developers wrote 47% more code per forecast hour on AI-allowed issues (p = 0.16, not significant), and one said some changes 'were a little tedious' and that with AI they would make them anyway, which the authors discuss under scope creep.",
+  "tasks_kept": "Not measured. No task-level data on what developers chose to do themselves.",
+  "tasks_enjoyed": "[uncertain] No enjoyment data were reported. The paper did collect a per-issue 'Perceived Effort' rating, but no comparison of effort ratings between conditions was found in the v2 HTML text. The only effort evidence reported is qualitative and mixed (Appendix C.2.6): one developer said AI-assisted work 'felt like less effort', another 'didn't really think about some of the problems', another saw 'no effort or approach difference'. The blog FAQ raises enjoyment only as a possibility: developers 'may find it a more pleasant/enjoyable experience'.",
+  "delegation_boundary": "Not studied. The closest relevant point is the authors' hypothesis that developers may trade speed for ease, keeping AI because the work is 'so much cognitively easier' even when slower. They report mixed qualitative evidence and do not test it. The 2026 update adds that 30% to 50% of developers said they were 'choosing not to submit some tasks because they did not want to do them without AI', which shows developers have preferences about which tasks they would not do unaided but does not say why.",
+  "work_added_back": "On the 44 issues with valid labelled screen recordings, about 9% of AI-allowed time went to reviewing and cleaning AI output and about 4% to waiting on generations. Mean post-review implementation time was 9 vs 15 for AI-disallowed vs AI-allowed issues (the sentence gives no unit), described as statistically insignificant, and AI-allowed PRs did not appear lower quality (Appendix C.2.7).",
+  "satisfaction_measures": "None. The trial measured time, forecasts and per-issue perceived effort, not satisfaction or enjoyment. Proxy: 69% of developers kept using Cursor after the study, which the authors read as 'developers are getting some significant value from using Cursor' and 'unlikely this is solely a result of miscalibration on their productivity'.",
+  "flow_and_focus": "Not measured as a variable. The exit interview asked how developers' 'level of focus on these issues compare[d] to normal work on this repo', but no results on focus were found in the text.",
+  "meaning_and_craft": "Not measured. One developer 'didn't really think about some of the problems' when using AI (Appendix C.2.6), reported as an effort comment, not as a craft or deskilling finding.",
+  "productivity_vs_experience_gap": "This is the source's core use for the essay: a perception gap on speed. Developers forecast AI would cut completion time by 24% and afterwards estimated it had cut it by 20%, while AI-allowed tasks actually took 19% longer (interval +2% to +39%, per METR's 2026 update). The authors suggest one reason developers kept using AI despite the slowdown may be that it felt easier ('trading speed for ease'), but the evidence on effort was mixed and enjoyment was not measured, so the gap is between perceived and measured speed, not between speed and experience.",
+  "adoption_pressure": "Voluntary within the AI-allowed arm: developers could use any tool or none. Not an employer setting. The 2026 update reports that developers increasingly declined to take part because they did not want to work without AI.",
+  "trend_direction": "METR's February 2026 continuation (late-2025 tools): returning developers -18% (interval -38% to +9%), new recruits -4% (interval -15% to +9%), negative meaning faster; both intervals include zero. METR says developers are likely 'more sped up from AI tools now' but that its data is 'only very weak evidence for the size of this increase'. METR now marks the 2025 results 'out of date'. No trend data on perception or experience.",
+  "limitations_stated": "'We caution readers against overgeneralizing on the basis of our results.' (Section 4.1). The setting is specific: highly familiar developers on large, mature repositories. Not powered for subgroup comparisons. Possible selection of developers who rely less on AI. Effort and qualitative evidence were 'mixed reports'. The blog banner: 'These results are out of date... We believe these historical results no longer reflect the current impact of AI models on open-source developer productivity.' The 2026 update says selection effects make its newer data 'an unreliable signal'.",
+  "counter_evidence": "69% kept using Cursor after the study, which the authors take as evidence of real value beyond miscalibration. METR's 2026 continuation leans toward speedup with current tools, though weakly. Neither point bears directly on which tasks developers enjoy.",
+  "verification_status": "Verified this session against the arXiv abstract and v2 HTML: 19% longer, 24% forecast, 20% post-hoc estimate, Appendix C.2.6 text and quotes, 69% Cursor retention, 47% more code per forecast hour (p = 0.16), the 'a little tedious' quote, the Perceived Effort instrument wording, post-review times 9 vs 15. Verified against the July 2025 blog: 'pleasant/enjoyable experience' FAQ text, 'funded by donations', $150/hr, out-of-date banner. Verified against the February 2026 update: +2% to +39% interval, -18% and -4% estimates, 30% to 50% withholding tasks, 'very weak evidence'. Also re-checked this session: 5 years and 1,500 commits per repository, fewer than 44% of generations accepted, 9% reviewing and cleaning and 4% waiting (44 recorded issues), the authors' prior expectation of speedup (blog FAQ), and the Section 4.1 caveat. Not verified: whether any quantitative per-issue effort comparison exists in figures or tables not rendered as text.",
+  "exact_quotes": [
+    {
+      "quote": "Before starting tasks, developers forecast that allowing AI will reduce completion time by 24%. After completing the study, developers estimate that allowing AI reduced completion time by 20%. Surprisingly, we find that allowing AI actually increases completion time by 19%--AI tooling slowed developers down.",
+      "location": "arXiv abstract, 2507.09089"
+    },
+    {
+      "quote": "perhaps the development experience when using AI tools like Cursor is so much cognitively easier that developers choose to use it even though they are slower on average. We qualitatively receive mixed reports from developers regarding how effortful work with AI tools is relative to work without them.",
+      "location": "Paper, Appendix C.2.6, Trading speed for ease"
+    },
+    {
+      "quote": "One developer notes that completing issues when using AI \"felt like less effort.\" Another developer noted that he \"didn't really think about some of the problems\" when using AI. However, another developer noted that there was \"no effort or approach difference [with AI].\"",
+      "location": "Paper, Appendix C.2.6"
+    },
+    {
+      "quote": "we track whether developers continue using Cursor after the experiment period ends, and find that 69% of developers continue using it after the study period has ended.",
+      "location": "Paper, Appendix C.2.6"
+    },
+    {
+      "quote": "it's possible that developers use AI tools for reasons other than pure productivity—for example, they may find it a more pleasant/enjoyable experience, or they may view it as an investment into learning skills that they expect to be useful with future (more capable) systems.",
+      "location": "METR blog post, 10 July 2025, FAQ"
+    },
+    {
+      "quote": "some of [code changes] were a little tedious, and so I am like is this going to [be worth it without AI], but with AI [I make the changes].",
+      "location": "Paper, scope creep discussion (Appendix C.2), developer quote"
+    },
+    {
+      "quote": "When surveyed, 30% to 50% of developers told us that they were choosing not to submit some tasks because they did not want to do them without AI.",
+      "location": "METR update, 24 February 2026"
+    },
+    {
+      "quote": "These results are out of date.",
+      "location": "Banner on the METR blog post of 10 July 2025"
+    }
+  ],
+  "leadership_question": "Since people can feel faster while being slower, ask 'what does the work feel like now, and what would you refuse to go back to doing by hand?' rather than 'how much faster are you?'",
+  "usable_claim": "In METR's early-2025 randomised trial, 16 experienced open-source developers took 19% longer on tasks where AI was allowed, yet afterwards estimated AI had cut their time by 20%. The trial did not measure enjoyment. The authors floated, without confirming, that developers might keep using AI because it feels easier, and reported mixed comments on effort. METR now calls these results out of date.",
+  "do_not_use": "Do not say the METR trial found AI made work more enjoyable, less effortful or more satisfying; it did not measure enjoyment and its effort evidence is three mixed quotes. Do not present the 69% Cursor retention as an enjoyment measure. Do not present the 19% slowdown as the current effect of AI tools; METR labels it out of date. Do not generalise beyond experienced maintainers on large, familiar repositories. Do not cite the 'trading speed for ease' idea as a finding; the authors list it as a hypothesis with mixed evidence.",
+  "overlap_with_existing_essays": "Heavily used already. AI-Assisted Software Engineering cites the 16 developers, 19% longer and 24% forecast. Would Anyone Notice If We Stopped cites the 2025 trial, the later METR results and the task-withholding finding. Not found in Overseeing Agents Is the Tiring Part or Seeing Burnout Is Not Fixing It. A new essay should use it in one sentence at most, for the perception gap, and link rather than re-explain.",
+  "uncertain": [
+    "tasks_enjoyed"
+  ]
+}

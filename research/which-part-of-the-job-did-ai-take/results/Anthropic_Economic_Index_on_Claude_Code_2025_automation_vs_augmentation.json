@@ -1,0 +1,49 @@
+{
+  "name": "Anthropic Economic Index on Claude Code (2025): automation vs augmentation",
+  "source": {
+    "citation": "Anthropic (Economics team; no individual byline on the page). 'Anthropic Economic Index: AI's impact on software development'. Anthropic research blog, published 28 April 2025. https://www.anthropic.com/research/impact-software-development",
+    "source_tier": "Vendor research: company analysis of its own product usage logs. Not peer-reviewed.",
+    "access_status": "Fully read: full page text including limitations, appendix and footnotes, plus image alt text. Chart images (subtype bars, task and language charts, appendix table) were not opened as images; the figures used here are those stated in the text.",
+    "sponsor_and_incentive": "Anthropic, which makes and sells Claude and Claude Code. A finding that its coding agent does more automation supports its product story. The page ends with a recruiting call for economist roles.",
+    "sample_and_method": "500,000 coding-related interactions, split evenly between Claude Code and Claude.ai (Free and Pro), all from 6-13 April 2025. Claude Code sessions limited to the first-party API. Claude.ai conversations filtered to coding by a Claude-based classifier; results renormalised to weight the two platforms equally. Conversations classified with Anthropic's privacy-preserving analysis tool into topics, five interaction subtypes, and project type. Excludes Team, Enterprise and API usage. No individual users surveyed; nothing about how users felt.",
+    "agentic_vs_assistant": "Compares an agent (Claude Code, 'our new specialist coding agent that can independently accomplish chains of complex tasks') with a chat assistant (Claude.ai). No autocomplete."
+  },
+  "task_level": {
+    "tasks_delegated": "Automation share: 79% of Claude Code conversations vs 49% of Claude.ai coding conversations. Subtypes on Claude Code vs Claude.ai: Directive ('Complete task delegation with minimal interaction') 43.8% vs 27.5%; Feedback Loop ('Task completion guided by environmental feedback') 35.8% vs 21.3%. All augmentation subtypes (Task Iteration, Learning, Validation) were 'substantially lower' on Claude Code (exact values only in the chart, not opened). Task types, both platforms combined: 'UI/UX Component Development' 12% and 'Web & Mobile App Development' 8% of conversations; 'Software Architecture & Code Design' and 'Debug and Performance Optimization' 'highly represented' (no figures in text). Languages: JavaScript and TypeScript 31%, HTML and CSS 28%, Python 14%, SQL 6%.",
+    "tasks_kept": "[uncertain] Not measured. Augmentation (21% on Claude Code) is the closest proxy for work done with, rather than by, the AI, but it says nothing about what developers chose to keep.",
+    "tasks_enjoyed": "[uncertain] Not measured. No data on preference, enjoyment or meaning.",
+    "delegation_boundary": "The source draws the line by interaction pattern, not by task value or enjoyment. It says the line is blurring: 'The boundary between automation and augmentation becomes increasingly blurred with agentic tools like Claude Code', because Feedback Loop 'still requires user supervision and input'. It speculates that UI and simple-app work may be automated first and that 'these developers might shift toward higher-level design and user experience work'. No evidence on what sets the boundary (identity, accountability, ease of verification).",
+    "work_added_back": "Indirect. Feedback Loop interactions 'still require user input (even if that input is simply pasting error messages back to Claude)'. Appendix (Claude.ai only): software work has more Feedback Loops than non-software work (+18.3 points) and fewer Directive (-11.2), read by the authors as 'AI-assisted coding currently requires a lot of human reviewing and iteration relative to non-coding tasks, even when Claude does the bulk of the work.'"
+  },
+  "experience": {
+    "satisfaction_measures": "[uncertain] None. Usage logs only.",
+    "flow_and_focus": "[uncertain] Not measured.",
+    "meaning_and_craft": "[uncertain] Not measured. The only related point is the open question: 'will developers shift to mostly managing and guiding these systems, rather than writing code themselves?'",
+    "productivity_vs_experience_gap": "[uncertain] Neither measured. The authors state they did not study 'whether these interactions effectively improved productivity or code quality'.",
+    "adoption_pressure": "[uncertain] Not measured. Project-type inference (preliminary): startup work 32.9% of Claude Code conversations, enterprise 23.8%; students, academics, personal and tutorial users about half across both platforms.",
+    "trend_direction": "[uncertain] Single one-week snapshot (6-13 April 2025). Later Economic Index reports exist but were not opened for this item, so no comparable later Claude Code figure is confirmed."
+  },
+  "caveats": {
+    "limitations_stated": "Listed on the page: Claude.ai and Claude Code only, excluding Team, Enterprise and API usage; 'The boundary between automation and augmentation becomes increasingly blurred with agentic tools like Claude Code'; project-type classification 'relied on inference from limited context'; 'Our dataset likely captures early adopters'; a short retention window may miss sprint or release cycles; Claude usage may not represent AI coding overall; 'We only studied what developers delegate to AI—not how they ultimately use AI outputs in their codebase, the quality of the resulting code, or whether these interactions effectively improved productivity or code quality.'",
+    "counter_evidence": "Against 'developers keep the craft': on the agent, 79% of conversations are automation and Directive delegation (43.8%) is the largest single pattern, so much of the code-writing itself is being handed over. Against reading automation as humans leaving the loop: 35.8% are Feedback Loop, where the human still runs, checks and returns errors. Nothing here speaks to whether the delegated work was work developers enjoyed.",
+    "verification_status": "Checked against the opened page: 500,000 interactions; 6-13 April 2025 window; 79% vs 49% automation; 21% augmentation on Claude Code; Directive 43.8% vs 27.5%; Feedback Loop 35.8% vs 21.3%; task shares 12% and 8%; language shares; appendix +18.3 and -11.2; startup 32.9%, enterprise 23.8% and 25.9%; limitations text. Not checked: individual augmentation subtype values (chart only) [uncertain]; later trend [uncertain]. Internal inconsistency on the page: the summary says 'only 13% identified as enterprise-relevant applications' while the body says enterprise work was 23.8% of Claude Code conversations."
+  },
+  "essay_use": {
+    "exact_quotes": "Summary: '79% of conversations on Claude Code were identified as \"automation\"—where AI directly performs tasks—rather than \"augmentation,\" where AI collaborates with and enhances human capabilities (21%). In contrast, only 49% of Claude.ai conversations were classified as automation.' Section 'How do developers interact with Claude?': '\"Directive\" conversations, where Claude completed a task with minimal user interaction, were also higher on Claude Code (43.8%, versus 27.5% on Claude.ai).' Same section: 'even within automation, humans are still very often involved: \"Feedback Loop\" interactions still require user input (even if that input is simply pasting error messages back to Claude).' Limitations: 'We only studied what developers delegate to AI'. Appendix: 'AI-assisted coding currently requires a lot of human reviewing and iteration relative to non-coding tasks, even when Claude does the bulk of the work.'",
+    "leadership_question": "'When you hand a task to the agent, what is left for you: deciding what to build, or pasting errors back until it works?'",
+    "usable_claim": "In a one-week April 2025 sample of coding conversations, Anthropic classified 79% of Claude Code conversations as automation (the AI performs the task) against 49% on its chat product. Even so, about a third of Claude Code conversations (35.8%) were 'Feedback Loop' cases where the person still checked results and fed errors back. Anthropic says it studied only what developers delegate, not code quality, productivity or how developers felt.",
+    "do_not_use": "Do not treat 79% automation as a share of developers' jobs or tasks: it is a share of conversations on one product in one week. Do not cite the enterprise figure without noting the page gives both 13% and 23.8%. Do not use this source for satisfaction, enjoyment or productivity. Do not present the 'UI and simple apps face disruption sooner' line as a finding; the page calls it speculative.",
+    "overlap_with_existing_essays": "Not cited in Overseeing Agents Is the Tiring Part, Seeing Burnout Is Not Fixing It, AI-Assisted Software Engineering or Would Anyone Notice If We Stopped (grep of src/content/essays/leadership found no Economic Index or impact-software-development reference; the '79%' match in verification-gap-ai-code.md is a GitLab survey figure, unrelated)."
+  },
+  "uncertain": [
+    "tasks_kept",
+    "tasks_enjoyed",
+    "satisfaction_measures",
+    "flow_and_focus",
+    "meaning_and_craft",
+    "productivity_vs_experience_gap",
+    "adoption_pressure",
+    "trend_direction",
+    "verification_status"
+  ]
+}

@@ -1,0 +1,87 @@
+fields:
+  source:
+    - name: citation
+      description: "Authors, title, venue, date, URL."
+      detail_level: brief
+    - name: source_tier
+      description: "Peer-reviewed, preprint, vendor or company research, practitioner post, press."
+      detail_level: brief
+    - name: access_status
+      description: "Fully read, abstract only, paywalled, search snippet only."
+      detail_level: brief
+    - name: sponsor_and_incentive
+      description: "Who funded the work or sells something related to the finding."
+      detail_level: brief
+    - name: sample_and_method
+      description: "Who was studied, how many, which roles, how recruited, method, data collection window."
+      detail_level: moderate
+    - name: agentic_vs_assistant
+      description: "Whether findings cover autocomplete, chat assistants or autonomous agents."
+      detail_level: brief
+
+  task_level:
+    - name: tasks_delegated
+      description: "Tasks developers hand to AI, with figures where given."
+      detail_level: moderate
+    - name: tasks_kept
+      description: "Tasks developers want to keep doing themselves, with figures."
+      detail_level: moderate
+    - name: tasks_enjoyed
+      description: "Which tasks developers say they enjoy or find meaningful, and whether AI now does them."
+      detail_level: moderate
+    - name: delegation_boundary
+      description: "Where the line between 'AI does it' and 'I keep it' falls and what sets it: identity, accountability, ease of verification, enjoyment."
+      detail_level: detailed
+    - name: work_added_back
+      description: "New work AI creates: review, supervision, meta-work, correcting missed intent, meetings, approvals."
+      detail_level: moderate
+
+  experience:
+    - name: satisfaction_measures
+      description: "Job satisfaction, enjoyment, fulfilment, frustration: exact wording and figures."
+      detail_level: detailed
+    - name: flow_and_focus
+      description: "Flow, context switching, 'in the zone' time, kept separate from satisfaction."
+      detail_level: moderate
+    - name: meaning_and_craft
+      description: "Identity, pride, ownership, deskilling concern."
+      detail_level: moderate
+    - name: productivity_vs_experience_gap
+      description: "Whether perceived speed and experience move apart in this source."
+      detail_level: moderate
+    - name: adoption_pressure
+      description: "Whether use is voluntary or expected, and any effect on satisfaction."
+      detail_level: brief
+    - name: trend_direction
+      description: "Year-over-year change on the same measure, if any."
+      detail_level: brief
+
+  caveats:
+    - name: limitations_stated
+      description: "Limits the authors state, quoted where possible."
+      detail_level: moderate
+    - name: counter_evidence
+      description: "Findings that cut against 'AI took the part developers enjoyed' or against 'developers keep the craft'."
+      detail_level: moderate
+    - name: verification_status
+      description: "Per claim: checked against a primary source actually opened, or not. [uncertain] if not."
+      detail_level: moderate
+
+  essay_use:
+    - name: exact_quotes
+      description: "Verbatim quotes from the opened source, with location."
+      detail_level: detailed
+    - name: leadership_question
+      description: "A question a leader could ask instead of 'are you faster?' that this source supports."
+      detail_level: brief
+    - name: usable_claim
+      description: "The claim, worded no stronger than the source, that the essay may make."
+      detail_level: moderate
+    - name: do_not_use
+      description: "Figures or readings that must stay out."
+      detail_level: brief
+    - name: overlap_with_existing_essays
+      description: "Whether Overseeing Agents, Seeing Burnout, AI-Assisted Software Engineering or Would Anyone Notice already use this."
+      detail_level: brief
+
+uncertain: []
