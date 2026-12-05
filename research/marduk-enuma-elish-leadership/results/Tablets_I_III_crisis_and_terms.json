@@ -1,0 +1,217 @@
+{
+  "item": "Tablets I-III: the crisis and the terms of command",
+  "source": {
+    "citation": "Johannes Haubold, Sophus Helle, Enrique Jiménez and Selena Wisnom (eds), Enuma Elish: The Babylonian Epic of Creation, Library of Babylonian Literature, Bloomsbury Academic, 2025, open access CC BY-NC-ND 4.0, https://oa-fund.ub.uni-muenchen.de/id/eprint/1536/1/b-9781350297425.pdf. Translation by Sophus Helle (Introduction pp. 5-7; translation pp. 31-55 of the printed book). Passages used: I 105-62 (Marduk's winds, the complaint, Tiamat's army, Qingu and the Tablet of Destinies); II 1-162 (Ea's report, Anshar's rebuke, Ea and Anu sent and turning back, the silent assembly, Ea's counsel, Marduk's conditions); III 1-138 (Anshar's message via Kaka, Lahmu and Lahamu, the feast, the fixing of Marduk's fate); IV 1-34 (the assembly's decree and the constellation test). Essays in the same volume: Johannes Haubold, 'Divine rhetoric: Enuma Elish on communication and emotion' (pp. 198-210 approx.); Gösta Gabriel, 'Marduk's elevation: A masterpiece of political thought' (ch. 6, pp. 181-197 approx.); Karen Sonik, 'A mirror for queens: Gender, motherhood, and power in Enuma Elish' (ch. 8, pp. 222-226 used); Selena Wisnom, 'Soothing the sea: Intertextuality and lament in Enuma Elish' (ch. 10).",
+    "source_tier": "Critical edition and translation (Helle's English translation facing the Akkadian transcription, based on the electronic Babylonian Literature edition), with peer-reviewed scholarly essays by Assyriologists and classicists in the same volume.",
+    "access_status": "Fully read for the target passages: Tablet I lines 79-162, all of Tablet II (1-162), all of Tablet III (1-138) and Tablet IV 1-36 in Helle's translation, with his footnotes; Introduction pp. 5-7 and the literary-history section on dating; Haubold's essay sections 'Breaking the silence' and notes 1-16; Gabriel's sections 'Marduk's rise to power' and 'The treaty (first elevation)'; Sonik's section 'Tiamat, Qingu, and the Tablet of Destinies'; one paragraph of Wisnom on Anzû. Other translations (King 1902, Lambert 2013, Foster, Dalley) were not opened: sacred-texts.com returned 403 and Gutenberg 503.",
+    "exact_quotes": [
+      {
+        "ref": "I 105-6",
+        "translator": "Sophus Helle",
+        "text": "Anu created the four winds, giving birth to them / and handing them to him: ‘Let my son play!’"
+      },
+      {
+        "ref": "I 107-8",
+        "translator": "Sophus Helle",
+        "text": "He fashioned dust and let the tempest carry it, / creating waves and troubling Tiamat."
+      },
+      {
+        "ref": "I 123",
+        "translator": "Sophus Helle",
+        "text": "Make war, avenge them!"
+      },
+      {
+        "ref": "I 145-6",
+        "translator": "Sophus Helle",
+        "text": "Her orders were formidable, no one could oppose them: / she truly created eleven such beings."
+      },
+      {
+        "ref": "I 147-8",
+        "translator": "Sophus Helle",
+        "text": "Among the gods her children, who made up her assembly, / she elevated Qingu: it was him she made greatest among them."
+      },
+      {
+        "ref": "I 149-52",
+        "translator": "Sophus Helle",
+        "text": "To lead the army, command the assembly, / carry weapons, engage, call for combat, / the way of war,? the general’s rank – / with this she entrusted him, seating him upon a throne"
+      },
+      {
+        "ref": "I 154",
+        "translator": "Sophus Helle",
+        "text": "the command of all the gods I have put into your hands."
+      },
+      {
+        "ref": "I 157-8",
+        "translator": "Sophus Helle",
+        "text": "She gave him the Tablet of Destinies and fixed it to his chest: / ‘May your pronouncements be unaltered, your utterance firm.’"
+      },
+      {
+        "ref": "I 159-60",
+        "translator": "Sophus Helle",
+        "text": "After Qingu had been raised up and received dominion, / he fixed the fates of the gods her sons"
+      },
+      {
+        "ref": "II 53-4",
+        "translator": "Sophus Helle",
+        "text": "‘My son, who spurred on this conflict, / now bear the responsibility for all that you, alone, have done!’ (Anshar to Ea)"
+      },
+      {
+        "ref": "II 81-2",
+        "translator": "Sophus Helle",
+        "text": "Ea went to find out Tiamat’s scheme, / but stopped, dumbstruck, and turned back."
+      },
+      {
+        "ref": "II 85-6",
+        "translator": "Sophus Helle",
+        "text": "‘[My father,] Tiamat’s doings are beyond me. / I found out her course, but my spell is no match for her.’"
+      },
+      {
+        "ref": "II 90-1",
+        "translator": "Sophus Helle",
+        "text": "I became afraid of her noise and so turned back. / My father, do not despair, send another against her!"
+      },
+      {
+        "ref": "II 105-6",
+        "translator": "Sophus Helle",
+        "text": "Anu went to find out Tiamat’s scheme, / but stopped, dumbstruck, and turned back."
+      },
+      {
+        "ref": "II 119",
+        "translator": "Sophus Helle",
+        "text": "Anshar was dumbstruck, staring at the ground"
+      },
+      {
+        "ref": "II 121-2",
+        "translator": "Sophus Helle",
+        "text": "All the Igigi and the Anunnaki were assembled, / with sealed lips they sat in silence."
+      },
+      {
+        "ref": "II 131",
+        "translator": "Sophus Helle",
+        "text": "‘Marduk, listen to the counsel of your father’"
+      },
+      {
+        "ref": "II 139-40",
+        "translator": "Sophus Helle",
+        "text": "‘My father, do not seal but part your lips. / I will go and fulfil your heart’s desires.’"
+      },
+      {
+        "ref": "II 156-62",
+        "translator": "Sophus Helle",
+        "text": "‘if I am to be your avenger, / to bind Tiamat and save your lives, / then convene an assembly and pronounce a supreme fate for me. / Sit together in joy, in the Ubshu-ukkinnaku, / and let the working of my words, like yours, fix fates. / What I create shall not be changed, / the command of my lips shall not be altered or reversed.’"
+      },
+      {
+        "ref": "III 7-10",
+        "translator": "Sophus Helle",
+        "text": "Let every one of the gods be brought here, / let there be conversation, let them sit down for a feast. / Let them eat grain, let them drink ale, / and let them fix a fate for Marduk, their avenger."
+      },
+      {
+        "ref": "III 53-4",
+        "translator": "Sophus Helle",
+        "text": "I sent Anu, but he could not face her, / Nudimmud was afraid and so turned back."
+      },
+      {
+        "ref": "III 55-6",
+        "translator": "Sophus Helle",
+        "text": "Marduk, sage of the gods, your son, came forward, / his heart has compelled him to set out against Tiamat."
+      },
+      {
+        "ref": "III 127-8",
+        "translator": "Sophus Helle",
+        "text": "‘What is this enmity, that she has taken action against us? / We did not know the doings of Tiamat.’ (Lahmu, Lahamu and the Igigi)"
+      },
+      {
+        "ref": "III 132-8",
+        "translator": "Sophus Helle",
+        "text": "They kissed one another in the assembly [of the gods,] / they made conversation and sat down for a feast. / They ate grain and drank ale, / they filled their gullets with sweet confections. / As they drank the beer, they felt elated in their bodies, / they were wholly relaxed and their mood grew glad. / They fixed a fate for Marduk, their avenger."
+      },
+      {
+        "ref": "IV 7-8",
+        "translator": "Sophus Helle",
+        "text": "From this day onward, your command shall be unaltered: / to raise high and bring low, this shall be in your hand."
+      },
+      {
+        "ref": "IV 11-12",
+        "translator": "Sophus Helle",
+        "text": "The daises of the gods are in need of support: / where their temples stand, may yours too be established."
+      },
+      {
+        "ref": "IV 13-14",
+        "translator": "Sophus Helle",
+        "text": "You, Marduk, are now our avenger: / we have given you kingship over the entire world, all of it."
+      },
+      {
+        "ref": "IV 17-18",
+        "translator": "Sophus Helle",
+        "text": "Lord! Spare the life of those who trust in you, / but blot out the life of the god who chooses evil."
+      },
+      {
+        "ref": "IV 25-8",
+        "translator": "Sophus Helle",
+        "text": "He commanded, and at his word the constellation was destroyed, / he commanded again and the constellation was created anew. / When the gods his fathers saw the effect of his utterance, / they rejoiced and acclaimed: ‘Marduk is king!’"
+      },
+      {
+        "ref": "Introduction p. 6",
+        "translator": "Sophus Helle (editorial introduction)",
+        "text": "the repetitions effectively safeguard the flow of communication among the Anshar gods, preventing the silence that would signal total social breakdown and building up agreement within the divine circle: the repetitions thus mark stages in an evolutionary process that will eventually yield the ‘institutional scaffolding’ of Babylonian kingship, including counsellors, messengers, and an advising assembly."
+      },
+      {
+        "ref": "Introduction p. 6",
+        "translator": "Sophus Helle (editorial introduction)",
+        "text": "But he also makes an extraordinary demand: in return for defeating Tiamat, he requests universal kingship (II 135–62)."
+      },
+      {
+        "ref": "Haubold essay p. 205",
+        "translator": "Johannes Haubold",
+        "text": "Speech permeates these exchanges, giving rise to more speech, entire new genres of speech, and leaving in its wake the institutions that uphold society as if by a process of verbal sedimentation."
+      },
+      {
+        "ref": "Haubold essay p. 204",
+        "translator": "Johannes Haubold",
+        "text": "And with that, the silence is broken once and for all: there will be no further moments of speechlessness in the poem."
+      },
+      {
+        "ref": "Gabriel essay p. 182",
+        "translator": "Gösta Gabriel",
+        "text": "He does not mention ‘kingship’ (šarrūtu) directly, but rather paraphrases what he wants, demanding the ability to decree destiny by speech alone and stating that this power should be equal to any verdict of the divine assembly, the highest political body."
+      },
+      {
+        "ref": "Gabriel essay p. 184",
+        "translator": "Gösta Gabriel",
+        "text": "The gods grant Marduk kingship only on the condition that he save them."
+      },
+      {
+        "ref": "Gabriel essay p. 184",
+        "translator": "Gösta Gabriel",
+        "text": "I would read the lines slightly differently: Marduk’s reign is not temporary, but conditional."
+      },
+      {
+        "ref": "Sonik essay p. 223",
+        "translator": "Karen Sonik",
+        "text": "And that Qingu acquires the Tablet of Destinies through legitimate means and yet is the wrong god is suggested later, during the confrontation between Marduk and Tiamat."
+      }
+    ]
+  },
+  "claims": {
+    "key_claims": "1) The crisis is set off by Marduk himself. Anu gives the infant Marduk the four winds to play with (I 105-6); the waves trouble Tiamat and the gods living in her cannot rest (I 107-10). Those gods taunt Tiamat for not avenging Apsû and urge war (I 111-24). 2) Tiamat builds an army: she creates eleven kinds of monster (serpents, lahamu-men, ugallu-demons, lion-men, scorpion-men, fish-men, kusarikku-bisons; I 133-46). From among her children she raises Qingu, makes him her lover and general, seats him on a throne, gives him 'the command of all the gods', and fixes the Tablet of Destinies to his chest so that his pronouncements are 'unaltered' (I 147-58). Qingu then fixes the fates of her sons (I 159-62). The 34-line army passage (I 129-62) is repeated verbatim three more times: by Ea to Anshar (II 15-48), by Anshar to Kaka (III 19-52), by Kaka to Lahmu and Lahamu (III 77-110). 3) Anshar blames Ea for provoking Tiamat by killing Apsû (II 49-56); Ea calms him with speech (II 57-72). Anshar sends Ea, who 'stopped, dumbstruck, and turned back' and reports 'my spell is no match for her' (II 77-94). Anshar then sends Anu with instructions to soothe her or speak words of obeisance (II 95-102); Anu turns back with an identical report (II 103-18). Anshar is struck dumb and the whole assembly of Igigi and Anunnaki sits 'with sealed lips' in silence; no god will go (II 119-26). 4) Ea calls Marduk aside and counsels him to go before Anshar (II 127-34). Marduk promises to go and tells Anshar to rejoice (II 135-48); Anshar tells him to go (II 149-52). Marduk then sets his terms (II 155-62): if he is to be their avenger, they must convene an assembly and pronounce a supreme fate for him in the Ubshu-ukkinnaku, the working of his words must fix fates like theirs, what he creates shall not be changed, and the command of his lips shall not be altered or reversed. 5) Anshar has his minister Kaka summon Lahmu and Lahamu and all the gods to a feast at which they will fix a fate for Marduk (III 1-12), with the full message, including Marduk's terms, recited twice (III 13-66 and 71-124). The elder gods wail, then come, kiss, talk, eat grain, drink ale and beer until 'wholly relaxed', and 'fixed a fate for Marduk, their avenger' (III 125-38). 6) The grant itself is spoken at the start of Tablet IV: a throne dais, a decree that his command is unaltered and 'like Anu's', the duty to support the gods' daises, kingship 'over the entire world', and a charge to spare the loyal and destroy the god who chooses evil (IV 1-18). His power is tested on a constellation (IV 19-26) before the gods acclaim 'Marduk is king!' and arm him (IV 27-34). Scholarly framing from the same volume: Helle's introduction says the repetitions build 'the institutional scaffolding of Babylonian kingship, including counsellors, messengers, and an advising assembly' (Introduction p. 6, summarising Haubold). Haubold argues the institutions emerge 'as if by a process of verbal sedimentation' and that the feast is where the assembly is 'formally convened here for the first time with Anshar in the chair' (pp. 205-6). Gabriel reads Marduk's demand as a paraphrase of kingship (he never says šarrūtu) and the assembly's reply as a bilateral treaty whose duties make the kingship conditional but permanent (pp. 182-5).",
+    "passage_references": "Marduk's winds trouble Tiamat: I 105-10. Gods' complaint to Tiamat: I 111-24. Tiamat agrees, gods assemble in her: I 125-32. Eleven monsters: I 133-46. Qingu elevated, made general and lover: I 147-56. Tablet of Destinies given to Qingu: I 157-8. Qingu fixes fates: I 159-62. Army passage repeated: II 15-48 (Ea), III 19-52 (Anshar's message), III 77-110 (Kaka). Ea learns of the threat, silent: II 1-10. Anshar blames Ea: II 49-56. Ea's soothing reply: II 57-70. Anshar sends Ea: II 71-80. Ea turns back: II 81-94. Anshar sends Anu: II 95-104. Anu turns back: II 105-18. Silence of Anshar and the assembly: II 119-26. Ea counsels Marduk: II 127-34. Marduk before Anshar: II 135-48. Anshar's charge: II 149-52. Marduk's conditions: II 155-62 (key lines II 158 supreme fate, II 160 his word to fix fates, II 161-2 unalterable). Conditions restated by Anshar and Kaka: III 58-64 and III 116-22. Earlier failures restated (Anu named before Nudimmud): III 53-4 and III 111-12. Anshar dispatches Kaka and orders the feast: III 1-12. Kaka travels and recites: III 67-124. Lahmu, Lahamu and Igigi react: III 125-8. Gods gather, feast and fix Marduk's fate: III 129-38. Assembly's decree granting command and kingship: IV 1-18 (kingship at IV 14 in Helle; Gabriel cites the same line as IV 15). Constellation test: IV 19-26. 'Marduk is king!': IV 28. Insignia and weapon: IV 29-34. Qingu's Tablet of Destinies later taken, 'that he unrightly held': IV 121.",
+    "proportion_of_poem": "Line totals from Helle's translation: Tablet I ends at line 162, Tablet II at 162, Tablet III at 138, so Tablets I-III are about 462 lines. The crisis-to-grant sequence (I 105 to III 138) is about 358 lines, roughly a third of what Marc Van De Mieroop (ch. 13, p. 319 approx.) calls 'the 1,100-line poem'; Haubold's note 2 counts 1,096 lines. The 34-line army description appears four times (about 136 lines), and Marduk's 8-line conditions appear three times (II 155-62, III 57-64, III 115-22). The failed missions of Ea and Anu take II 71-118 (48 lines). The introduction notes Tablets II and III survive in fewer manuscripts (thirty and sixteen) but are reconstructable because of the repetition. Proportions here are my arithmetic from the line numbers, not a figure the source states.",
+    "translation_variants": "Only variants recorded inside the opened volume could be checked; no other translation was opened. 1) II 160 'let the working of my words, like yours, fix fates': Helle's note 47 gives 'Alt.: instead of yours'. This matters: 'like yours' makes Marduk's word equal to the assembly's; 'instead of yours' would make it replace the assembly. 2) II 158 'pronounce a supreme fate for me' (šūterā ibâ šīmtī): Haubold renders it 'pronounce a superb fate for me' and calls it a formal declaration or Festsprechung (p. 205). 3) II 152 'and with its steadfast front, make her turn back!': note 45 says the line is unclear, alt. 'if her face cannot be repelled, turn around' or 'turn to her back'. 4) II 120 'nodding and shaking his head at Ea': alt. 'he gnashed his teeth at Ea' (note 42). 5) I 151 'the way of war?' is marked uncertain in Helle's text. 6) IV 14-15 kingship line: Helle 'we have given you kingship over the entire world, all of it'; Gabriel (translation modified) 'Let us give you kingship over the whole of the entirety of everything. Sit down in the assembly, your word shall be (the most) exalted there!' and he numbers it IV 15-16, so the tense (granted versus offered) and the line numbering differ between contributors to the same volume. 7) IV 12: Helle 'where their temples stand, may yours too be established' with alt. 'May the place of their temples be established in your place' (note 53); Gabriel argues against Lambert's reading (other gods' shrines are in Marduk's city, not his in theirs). 8) III 3 Kaka's title: Helle 'minister who soothes my mood'; Haubold 'minister who soothes his master's mood' (translation modified). 9) Spelling: Helle uses Qingu (older translations often Kingu) and Kaka (often Kakka elsewhere) [uncertain: older spellings not checked in an opened source]."
+  },
+  "caveats": {
+    "dating_disputes": "From the Introduction (literary history section) of the opened volume: Stephanie Dalley (1997) argued for an Old Babylonian date (18th-17th century BCE), when Babylon first rose to prominence. The majority view places the poem in the late second millennium BCE, in the last years of the Kassite dynasty (ended 1155 BCE) or the following Isin II dynasty (to c. 1022 BCE). W. G. Lambert (1964) tied it to Nebuchadnezzar I (1125-1104 BCE) and his recovery of Marduk's statue from Susa c. 1110 BCE, after the Elamite king Kutir-Nahhunte took it in 1155 BCE; the introduction says 'there is little direct evidence to support his claim' but it has proven popular. Enrique Jiménez's chapter sets the terminus ante quem in the reign of Marduk-nadin-ahhe (1099-1082 BCE). Jiménez's chapter also warns that dating by archaic-looking script and language is riskier than traditionally assumed. I read the introduction's summary and the opening of Jiménez's chapter only, not his full argument.",
+    "counter_evidence": "1) Marduk causes the crisis: his play with Anu's winds is what disturbs Tiamat and her gods (I 105-24). 2) His conditions are about personal power, not structure: an unalterable word equal to the assembly's (II 160-2). Gabriel says the demand amounts to kingship and means 'the assembly could not alter anything created by his command'; the assembly's decree adds 'none among the gods shall transgress your bounds' (IV 10). 3) The assembly is a feast where the gods are drunk and 'wholly relaxed' when they fix his fate (III 136-8), which can be read as acclamation rather than deliberation. 4) Gabriel rejects Jacobsen's influential reading of a move from 'primitive democracy' to monarchy: 'the monarchical principle is embedded in the story from the very beginning' and the narrative is about legitimating a new king, 'not around radical changes in the political system' (p. 181). 5) The grant leads straight to violence: weapons, 'Go and slit Tiamat's throat' (IV 31). Helle's introduction, summarising Haubold, says the epic sets an ideal of good counsel in which emotional excesses 'must be controlled by eloquence if possible and by violence if necessary' (Introduction p. 16). 6) Tiamat's side has its own assembly, general, and fate-fixing (I 132, 147-62), so 'structure' is not unique to Marduk's side; what differs is legitimacy (Sonik).",
+    "alternative_readings": "Political theory: Gabriel reads the first elevation as a treaty, the earliest known contractarian argument, with conditions that make kingship conditional (not temporary, against Maul and A. Zgoll's 'Roman dictator' reading). Rhetoric and communication: Haubold reads Tablets II-III as a history of information flow (rumour, report, minister's recitation, assembly) that ends in institutions. Political propaganda and theology: Wisnom reads the Anu and Ea failures against the Anzû pattern of three failed gods, noting Enlil's conspicuous absence so the poem sidelines him; the Introduction says Marduk's supremacy is 'the poem's constant concern'. Gender and legitimacy: Sonik reads Qingu's elevation as legitimate in form (via marriage to Tiamat) but with the wrong god, answered by Marduk. Performance: the repetitions suit aural performance and build tension (Wisnom 2023, cited in the Introduction). Ritual and cosmogony readings (akītu festival recitation, creation myth) exist in the volume but were not read in detail for this item [uncertain].",
+    "verification_status": "Checked against Helle's translation in the opened PDF text: all quotes and line numbers for I 105-62, II 1-162, III 1-138, IV 1-36; Ea sent first, then Anu (II 71-118); Anshar's later summary names Anu first (III 53-4, 111-12); Marduk's conditions (II 155-62) and their two restatements; the feast (III 129-38); the decree (IV 1-18). Checked against the opened essays: Introduction pp. 5-7 and dating section; Haubold pp. 204-6 and notes 2, 12, 13; Gabriel pp. 181-5; Sonik pp. 222-5; Wisnom paragraph on Anzû. Not checked: any other translation (King, Lambert, Foster, Dalley) [uncertain]; page numbers of essays are approximate from the extracted text [uncertain]; the 'violence if necessary' phrase is the Introduction's paraphrase of Haubold, not checked in his own words. Page numbers come from running heads in the extracted text and may be off by one."
+  },
+  "essay_use": {
+    "relevance_to_leadership_angle": "Strong. The poem makes the crisis the moment structure is built: a messenger system, a minister, an assembly convened 'for the first time with Anshar in the chair' (Haubold), and a decree with written duties (support the gods' shrines, spare the loyal, punish rebels). Marduk's price is authority, but the assembly answers with obligations, which Gabriel reads as a contract. The contrast is clean: Qingu gets command by appointment from one patron (I 147-58); Marduk asks for command from the whole assembly and gets it with conditions. Caution: the conditions he himself sets are about his word being final, not about structure.",
+    "overlap_with_site": "No existing essay covers Marduk or Enuma Elish (checked src/content/essays). Myth of the heroic developer: overlaps on the lone hero, but here the hero insists on a mandate from the group before acting. Gilgamesh and Uruk's walls: overlaps on what a leader leaves behind. Athena and Rod of Asclepius: little direct overlap. New: the failed-volunteers sequence, the price of command negotiated before the fight, and an institution formed by a feast.",
+    "open_questions": "How other translators render II 160 ('like yours' versus 'instead of yours') and II 158; whether Lambert or Foster number IV 14 as IV 15; whether the eBL online edition lists further variants for II 155-62; the full ritual (akītu) reading of the assembly scene; exact page numbers for the essays."
+  },
+  "uncertain": [
+    "translation_variants",
+    "alternative_readings",
+    "verification_status"
+  ]
+}
