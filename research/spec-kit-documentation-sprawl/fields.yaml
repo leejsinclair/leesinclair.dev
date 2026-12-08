@@ -1,0 +1,64 @@
+fields:
+  source:
+    - name: citation
+      description: "Authors, title, venue or site, date, URL."
+      detail_level: brief
+    - name: source_tier
+      description: "Peer-reviewed, preprint, vendor documentation, consultancy opinion, practitioner post, talk, press."
+      detail_level: brief
+    - name: access_status
+      description: "Fully read, abstract only, transcript, paywalled, search snippet only."
+      detail_level: brief
+    - name: sponsor_and_incentive
+      description: "Who funded the work or sells something related to the finding."
+      detail_level: brief
+    - name: evidence_type
+      description: "Controlled experiment, observational study, survey, single-practitioner trial, vendor documentation, or opinion."
+      detail_level: brief
+
+  claims:
+    - name: key_claims
+      description: "The main claims relevant to documentation sprawl or the proposed fix, stated as the source states them."
+      detail_level: detailed
+    - name: figures
+      description: "Numbers with their exact context (sample, unit, comparison)."
+      detail_level: moderate
+    - name: direct_quotes
+      description: "Short exact quotes (under 40 words each) that could be cited, with location."
+      detail_level: moderate
+
+  relevance:
+    - name: evidence_of_sprawl
+      description: "What the source shows about the volume of generated documentation and whether anyone reads or maintains it, incl. generated-markdown-to-code ratios."
+      detail_level: moderate
+    - name: human_review_time
+      description: "Measured or reported time spent reviewing specs or generated text, with any baseline."
+      detail_level: brief
+    - name: effect_on_agent_performance
+      description: "Whether more documentation or context helps or hurts the model, separately from humans."
+      detail_level: brief
+    - name: interface_modality
+      description: "Chat, document editor, IDE file view, GUI with inline comments and diffs; what the source says about which works."
+      detail_level: moderate
+    - name: granularity_mechanism
+      description: "How the source splits documentation so attention goes to the essential parts: deltas, phase gates, progressive disclosure, decision checklists."
+      detail_level: moderate
+    - name: planning_time
+      description: "What the source says about how much time planning should take and whether upfront planning pays off."
+      detail_level: moderate
+    - name: doc_lifecycle_stance
+      description: "Permanent source of truth (spec-as-source), living spec, or temporary brief deleted after shipping."
+      detail_level: brief
+    - name: mitigation_offered
+      description: "Any fix the source proposes or ships."
+      detail_level: moderate
+
+  caveats:
+    - name: counterpoints
+      description: "Where the source cuts against the thesis that the fix is a document interface, split docs, longer planning and docs as source."
+      detail_level: moderate
+    - name: limitations_stated
+      description: "Limitations the source itself states, plus obvious ones (sample size, self-report, vendor)."
+      detail_level: brief
+
+uncertain: []

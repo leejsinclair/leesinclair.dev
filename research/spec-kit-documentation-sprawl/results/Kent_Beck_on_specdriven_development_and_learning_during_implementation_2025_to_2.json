@@ -1,0 +1,31 @@
+{
+  "source": {
+    "citation": "Kent Beck, LinkedIn post, early January 2026, https://www.linkedin.com/feed/update/urn:li:activity:7413956151144542208/ ; quoted in full in Martin Fowler, 'Fragments: January 8', martinfowler.com, 8 January 2026, https://martinfowler.com/fragments/2026-01-08.html",
+    "source_tier": "Practitioner post (social media), quoted by another practitioner",
+    "access_status": "LinkedIn post opened (public view; text consistent with Fowler's quote, exact date not shown). Fowler's fragment fully read and the quote taken from its raw HTML.",
+    "sponsor_and_incentive": "None evident. Beck writes and teaches on TDD and XP (paid Substack 'Tidy First?'); an iterative, feedback-first stance fits his established brand.",
+    "evidence_type": "Opinion"
+  },
+  "claims": {
+    "key_claims": "Beck says the descriptions of spec-driven development he has seen emphasise writing the whole specification before implementation, which assumes nothing learned during implementation would change the spec. He calls that assumption bizarre and says the hope that getting the specification 'right' makes the rest easy is an old, often-repeated story. Fowler agrees, says the learning loop of experimentation is essential to building any worthwhile specification, and suggests the key to using AI in software development is accelerating feedback loops.",
+    "figures": "None.",
+    "direct_quotes": "Beck (via Fowler, 2026-01-08): 'The descriptions of Spec-Driven development that I have seen emphasize writing the whole specification before implementation.' Beck: 'This encodes the (to me bizarre) assumption that you aren't going to learn anything during implementation that would change the specification.' Beck: 'if only we could get the specification \"right\", the rest of this would be easy.' Fowler: 'the learning loop of experimentation is essential to the model building that's at the heart of any kind of worthwhile specification.'"
+  },
+  "relevance": {
+    "evidence_of_sprawl": "None directly. It is a critique of up-front, complete specification rather than of volume.",
+    "human_review_time": "Not addressed.",
+    "effect_on_agent_performance": "Not addressed.",
+    "interface_modality": "Not addressed.",
+    "granularity_mechanism": "Implied preference for small increments with feedback rather than a whole spec written first; no concrete mechanism given in the post.",
+    "planning_time": "Argues against long upfront planning: writing the whole spec before implementation assumes nothing will be learned while building. Fowler adds that experimentation is essential to a worthwhile spec and that AI's value lies in faster feedback loops.",
+    "doc_lifecycle_stance": "Implicitly against a fixed upfront spec; a spec should change as implementation teaches you things (closer to a living spec). Neither author states a lifecycle explicitly. [uncertain]",
+    "mitigation_offered": "None concrete in the post. Fowler points to feedback, one of XP's four core values, and to using AI to accelerate feedback loops."
+  },
+  "caveats": {
+    "counterpoints": "Directly cuts against 'longer planning' as the fix: more upfront specification does not help if implementation will change it. Also weakens 'docs as source' when the spec is written once up front and not revised.",
+    "limitations_stated": "Opinion in a short social-media post, no data. Beck criticises SDD 'descriptions I have seen', not a named tool such as Spec Kit, and does not say what should replace it. Exact posting date on LinkedIn not confirmed (Fowler's fragment dates it to on or before 8 January 2026)."
+  },
+  "uncertain": [
+    "doc_lifecycle_stance"
+  ]
+}
