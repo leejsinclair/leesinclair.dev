@@ -1,0 +1,40 @@
+{
+  "source": {
+    "citation": "Sean Grove (OpenAI, alignment research), 'The New Code', talk at AI Engineer World's Fair 2025, San Francisco (June 2025 [uncertain: exact day]). Video: https://www.youtube.com/watch?v=8rABwKRsec4 (title 'The New Code — Sean Grove, OpenAI', AI Engineer channel). Talk page with edited transcript: https://ai.engineer/talks/specifications-are-the-new-code (page title 'Specifications Are the New Code: Making Intent the Source of AI Engineering').",
+    "source_tier": "Talk (conference keynote-style session, about 21 minutes).",
+    "access_status": "Transcript (full timestamped transcript from the ai.engineer talk page API, labelled an edited transcript; not checked against the video audio).",
+    "sponsor_and_incentive": "Speaker works at OpenAI, which sells models and coding agents that benefit if specifications become the main programming interface; the talk closes with a recruiting call for OpenAI's agent robustness team.",
+    "evidence_type": "Opinion, illustrated with an OpenAI case (Model Spec and the GPT-4o sycophancy rollback)."
+  },
+  "claims": {
+    "key_claims": "Code is only part of an engineer's value; most is 'structured communication' (talking to users, distilling, planning, sharing, verifying), and that is the bottleneck as models improve. In vibe coding we keep the generated code and throw the prompts away, which is like shredding the source and version-controlling the binary. A written specification is the artifact that aligns humans; without one 'you just have a vague idea'. Code is 'a lossy projection from the specification': like decompiling a binary, it does not carry the intentions and values. A sufficiently robust specification, like source code compiled for several architectures, can produce TypeScript, Rust, servers, clients, documentation, tutorials, blog posts and podcasts. The new scarce skill is writing specifications that fully capture intent and values. OpenAI's Model Spec is an example: a living document that is 'just a collection of Markdown files', human-readable, versioned and changelogged, with clause IDs linked to files of challenging prompts that act as success criteria. During the GPT-4o sycophancy incident the spec served as a 'trust anchor' showing the behaviour was a bug. Specs can be made executable: Deliberative Alignment grades model outputs against the spec and reinforces weights, so the document is 'both training material and eval material'. Specs compose, are testable and could get tooling like type checkers (cross-department conflicts), unit tests and linters for ambiguous language. Advice: start the next AI feature with the specification and success criteria, make it executable, test the model against it. Future IDE as an 'integrated thought clarifier' that surfaces ambiguity.",
+    "figures": "'Code is sort of 10 to 20 percent of the value that you bring. The other 80 to 90 percent is in structured communication.' (2:44; his estimate, no data). Model Spec clause example ID 'SY73' with a matching SY73.md of challenging prompts. Talk length about 21 minutes. No measurements.",
+    "direct_quotes": [
+      "\"We keep the generated code and we delete the prompt. And this feels like a little bit like you shred the source and then you very carefully version control the binary.\" (5:08)",
+      "\"Because code itself is actually a lossy projection from the specification.\" (6:22)",
+      "\"If you don't have a specification, you just have a vague idea.\" (6:22)",
+      "\"Code is sort of 10 to 20 percent of the value that you bring. The other 80 to 90 percent is in structured communication.\" (2:44)",
+      "\"the new scarce skill is writing specifications that fully capture the intent and values.\" (8:28)",
+      "\"surprise, surprise, it's actually just a collection of Markdown files.\" (9:31, on the Model Spec)",
+      "\"So the document actually becomes both training material and eval material.\" (13:43)",
+      "\"Whenever you're working on your next AI feature, start with the specification.\" (19:10)"
+    ]
+  },
+  "relevance": {
+    "evidence_of_sprawl": "None directly. The talk argues for capturing more intent in durable written specs, not about the volume of generated documentation. His Model Spec example is a single curated, human-written document set, not per-feature generated markdown. He does flag that ambiguous language confuses both humans and models and proposes linters for it.",
+    "human_review_time": "Not addressed.",
+    "effect_on_agent_performance": "Claims a prompted model with the spec in context 'is going to be somewhat aligned' but the spec 'does detract from the compute available to solve the problem'; training the spec into weights (Deliberative Alignment) avoids that. No figures. This is about model training, not coding agents reading per-feature docs.",
+    "interface_modality": "Markdown in a Git repository (human-readable, versioned, changelogged, open to non-engineers such as legal and policy). Proposes a future IDE as an 'integrated thought clarifier' that pulls out ambiguity while you write the spec.",
+    "granularity_mechanism": "Clause-level IDs, each linked to a separate file of challenging example prompts (unit tests for the spec). Specs 'compose' and 'can be shipped as modules'; a type-checker-like tool would catch conflicts between specs from different departments.",
+    "planning_time": "Not quantified. Argues the upfront communication work (understanding, planning, specifying) is where 80 to 90 percent of value lies and that specs let you 'ship faster and safer'. Asserted, not demonstrated.",
+    "doc_lifecycle_stance": "Permanent source of truth (spec-as-source in spirit): the specification is the source and code is a regenerable, lossy output, like a compiled binary. The Model Spec is described as a living, versioned document with amendments.",
+    "mitigation_offered": "Not a sprawl fix. Proposes executable specs (graded evals and training against the spec), spec tooling (consistency checker, unit tests via example prompts, ambiguity linters) and an 'integrated thought clarifier' IDE."
+  },
+  "caveats": {
+    "counterpoints": "Supports docs-as-source and investing in specification, but his example is one carefully authored, collectively maintained policy document, not a stack of AI-generated per-feature files; nothing in the talk shows generated specs are better than code for review. He concedes natural language struggles with nuance and that 'the world is messy' (cases fall through, requiring precedent). The sycophancy case shows a spec did not prevent a bad release, only helped diagnose it. His executable-spec mechanism is model training at OpenAI, not something an application team can run on its feature docs.",
+    "limitations_stated": "He acknowledges ambiguity in natural-language specs and that policies miss parts of the distribution. Obvious limits: opinion talk, no data; the 10-20 percent figure is an unsourced estimate; speaker's employer benefits from spec-centric AI development; transcript is an edited version from the conference site, so wording may differ slightly from the audio."
+  },
+  "uncertain": [
+    "citation"
+  ]
+}
