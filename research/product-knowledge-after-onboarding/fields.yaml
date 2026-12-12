@@ -1,0 +1,48 @@
+fields:
+  basic:
+    - name: name
+      description: Item name
+      detail_level: brief
+    - name: description
+      description: What the practice or finding is, in plain terms
+      detail_level: moderate
+  evidence:
+    - name: evidence_type
+      description: measured, practitioner advice, or proposal
+      detail_level: brief
+    - name: sample_and_design
+      description: N, design (RCT, observational, qualitative, survey, proposal), population, peer-review status
+      detail_level: moderate
+    - name: key_findings
+      description: Findings with exact figures and short exact quotes, each tied to the source that contains it
+      detail_level: detailed
+    - name: sources_opened
+      description: Full citation and URL for each source actually opened, and what was read (abstract, full text, PDF)
+      detail_level: detailed
+    - name: evidence_domain
+      description: software, education, aviation, medicine, or general knowledge work
+      detail_level: brief
+    - name: counter_evidence
+      description: Studies or caveats that cut against the item
+      detail_level: moderate
+  practice:
+    - name: knowledge_layer
+      description: product or customer knowledge, domain rules, design rationale, or code mechanics
+      detail_level: brief
+    - name: costs
+      description: Time, money, goodwill
+      detail_level: brief
+    - name: failure_modes
+      description: How it goes wrong
+      detail_level: moderate
+    - name: diataxis_fit
+      description: How it sits on reference, tutorials, how-to guides and explanations
+      detail_level: moderate
+    - name: leader_action
+      description: The concrete lever an engineering leader pulls
+      detail_level: moderate
+  essay:
+    - name: essay_relevance
+      description: How strongly this should feature in a leadership essay and why
+      detail_level: brief
+uncertain: []
