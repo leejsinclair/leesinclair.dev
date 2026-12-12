@@ -122,7 +122,7 @@ Engineers have always built intuition by trying something, watching it fail, deb
 
 ### Direct Evidence: Skill Formation Under AI Assistance
 
-Anthropic's 2026 randomised controlled trial on AI and skill formation had 52 software engineers learn a new library, split between AI-assisted and unassisted conditions. Both groups completed the task in similar time, but the AI-assisted group scored **17 percentage points lower on a follow-up comprehension quiz** (50% vs. 67%), with the largest gaps in debugging and smaller but still significant drops in conceptual understanding.
+Anthropic's 2026 randomised controlled trial on AI and skill formation had 52 software engineers learn a new library, split between AI-assisted and unassisted conditions. Both groups completed the task in similar time, but the AI-assisted group scored **15.4 percentage points lower on a follow-up comprehension quiz** (4.15 of 27 points; the paper's first version reported 17), with the largest gaps in debugging and smaller but still significant drops in conceptual understanding.
 
 The effect depended on _how_ AI was used. Participants who asked conceptual questions and used AI to check their own reasoning scored close to the unassisted group. Those who passively delegated ("just make it work") scored worst. Academic work on this same phenomenon has begun calling it **comprehension debt** (Ahmad, 2026).
 

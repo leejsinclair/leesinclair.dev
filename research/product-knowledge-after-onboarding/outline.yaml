@@ -1,0 +1,46 @@
+topic: "Keeping product and domain knowledge flowing to developers after onboarding when AI agents write most of the code"
+context: >
+  Essay for the leadership pillar of leesinclair's site. The reader is an engineering leader whose
+  onboarding (Diátaxis-style reference, tutorials with videos and quizzes, how-to guides, explanations)
+  is already good, but whose developers no longer learn the product by coding. Prior verified research:
+  ../research_notes/Product knowledge transfer without coding/ (five notes files) and
+  ../reports/Product knowledge transfer without coding.md. Reuse it, but re-open every primary source
+  before marking a claim verified.
+time_range: "2024 to December 2026, plus classic research"
+items:
+  - name: "Naur theory building and Storey's triple debt"
+    description: "Naur 1985 (theory lives in people, documentation secondary); Storey arXiv 2603.22106 cognitive and intent debt; Storey blog Feb 2026"
+  - name: "Measured comprehension loss with AI help"
+    description: "Anthropic RCT Jan 2026 (Shen and Tamkin); Bastani et al. PNAS 2025; METR Becker et al. 2025 perception gap"
+  - name: "Comprehension studies of AI-assisted coding 2025-2026"
+    description: "Oertel et al. arXiv 2611.24216; Qiao et al. arXiv 2511.02922; Balepur et al. arXiv 2607.26375; Ahmad arXiv 2604.13277 comprehension debt"
+  - name: "Explanation gates and explain-before-merge"
+    description: "Sankaranarayanan arXiv 2602.20206; Willison's rule; review as knowledge transfer (Bacchelli and Bird 2013; Sadowski et al. 2018)"
+  - name: "Generated comprehension questions on own code"
+    description: "Lehtinen et al. 2021 and 2023 (Aalto QLCs); Goodfellow et al. Strathclyde AutoMCQ 2025/2026"
+  - name: "Learning by teaching and teach-backs"
+    description: "Fiorella review; Kobayashi 2019 meta-analysis; Fiorella and Mayer video teaching"
+  - name: "Retrieval and spaced practice"
+    description: "Roediger and Karpicke 2006; Bjork desirable difficulties; generation effect (Slamecka and Graf; Bertsch et al.)"
+  - name: "Human-written decision records and explanation pages"
+    description: "Nygard ADRs 2011; intent debt; Thoughtworks documentation podcast; agent context files as shared knowledge"
+  - name: "Expert-curated code and product tours"
+    description: "LACY, Kara et al. arXiv 2603.25391 (expert vs AI-only tours); Storey Cognitive Tours arXiv 2611.08456"
+  - name: "Incidents as the classroom"
+    description: "Google SRE book chapter 28 (shadowing, Wheel of Misfortune); Etsy Debriefing Facilitation Guide 2016"
+  - name: "Customer contact: support rotations and discovery"
+    description: "PostHog support hero; Teresa Torres on engineers in discovery and trios interviewing together"
+  - name: "Collaborative domain modelling"
+    description: "Example Mapping (Wynne); EventStorming; Domain Storytelling; Ozkan et al. DDD systematic review"
+  - name: "Scheduled unassisted practice: aviation and medicine"
+    description: "EASA SIB 2013-05R1; IATA 2020 manual flying report; Budzyn et al. Lancet Gastro Hep 2025 deskilling"
+  - name: "Agent tutor modes and guarded AI"
+    description: "Claude Code Learning and Explanatory output styles; ChatGPT study mode; Bastani guardrails"
+  - name: "Pairing, mentoring and cognitive apprenticeship"
+    description: "Ververs, Lam and Prechelt 2025; Feng, Yun and Wang arXiv 2602.00496; Collins, Brown and Newman"
+  - name: "Measuring who understands what"
+    description: "Avelino et al. truck factor 2016; Cury and Avelino arXiv 2507.08160 (GenAI distorts expertise models); leadership norms (LeadDev de Burca, BCG X)"
+execution:
+  batch_size: 6
+  items_per_agent: 3
+  output_dir: ./results
