@@ -6,7 +6,7 @@ tldr:
   summary: "The evidence that AI is thinning out entry-level hiring is descriptive and contested, and the evidence that AI weakens learning is narrower than it is usually reported. Together they are still enough to act on. I want to try small, regular practice inside the team: short challenges and treasure hunts through our own codebase, possibly drafted by AI. The learning research is consistent with the shape of that idea. I could not find a study that has tested it on working engineers."
   points:
     - "Stanford's August 2026 update puts employment of 22 to 25 year olds in AI-exposed occupations 19% below where it would be had it kept pace with less-exposed peers, mostly through reduced hiring. The authors say plainly that this is descriptive and not a causal estimate."
-    - "In Anthropic's trial, the AI group scored 4.15 points lower out of 27 on a comprehension quiz than those coding by hand, which the paper's corrected version puts at 15.4%. Most participants were experienced programmers new to the library, and the test came minutes after the task."
+    - "In Anthropic's trial, the AI group scored 4.15 points lower out of 27 on a comprehension quiz than those coding by hand, which the paper's corrected version puts at 15.4 percentage points. Most participants were experienced programmers new to the library, and the test came minutes after the task."
     - "Working code is weak evidence of understanding. In data gathered before ChatGPT, 27% of 291 students got at least one simple question wrong about a program they had just written themselves."
     - "AI can draft questions about code cheaply, but someone has to check the answers. In one classroom deployment, students flagged 57 generated questions as wrong and were right about one."
 references:
@@ -49,7 +49,7 @@ I take the hiring evidence as a warning. Something has narrowed the entry point,
 
 The Anthropic trial is usually summarised as junior engineers scoring 17% lower with AI. Each part of that needs adjusting.
 
-There were 52 participants, 26 in each group. On a 27-point quiz the AI group scored 4.15 points lower than the hand-coding group. The paper's corrected version puts that at 15.4%, down from the 17% first reported, and it was statistically significant. The AI group finished about two minutes sooner, which was not.
+There were 52 participants, 26 in each group. On a 27-point quiz the AI group scored 4.15 points lower than the hand-coding group. The paper's corrected version puts that at 15.4 percentage points, down from the 17 first reported, and it was statistically significant. The AI group finished about two minutes sooner, which was not.
 
 Anthropic's post calls the participants "mostly junior". The paper's own table shows that 29 of the 52 had seven or more years of coding experience and only four had three years or fewer. They were new to the library, not to programming. I find that more worrying than the headline. If experienced people absorb less of an unfamiliar tool when an assistant does the typing, the problem belongs to everyone who has to learn something new.
 

@@ -5,7 +5,7 @@ dek: "Good onboarding material does not replace the learning developers used to 
 tldr:
   summary: "Developers used to learn a product by building it. Once agents write most of the code, that learning has to be arranged on purpose. Small studies suggest people understand AI-assisted code less well than code they write themselves, and the remedies with the best evidence (explaining, teaching and testing yourself) are measured mostly in students. Make authors explain agent-written changes, have people write the decision records and explanation pages, bring quizzes back on a schedule, use incidents and customers as classrooms, and plan unassisted practice the way aviation does."
   points:
-    - "In a randomised trial of 52 developers learning a new library, those with AI help scored 15.4% lower on a quiz afterwards (4.15 of 27 points), with the biggest gap on debugging. In small groups, those who asked the AI for explanations scored far higher than those who delegated."
+    - "In a randomised trial of 52 developers learning a new library, those with AI help scored 15.4 percentage points lower on a quiz afterwards (4.15 of 27 points), with the biggest gap on debugging. In small groups, those who asked the AI for explanations scored far higher than those who delegated."
     - "Explaining and teaching have the strongest evidence: a meta-analysis of 28 studies found that preparing to teach helped learning, and actually teaching helped more. The studies are mostly of students, not engineers."
     - "A novice experiment found that making people explain AI code before using it cut failure on a later unassisted task from 77% to 39%. It added a median of 14 minutes to a 90-minute build, and hand coders did at least as well."
     - "Aviation guidance from EASA and IATA tells airlines to plan manual flying when workload allows, and IATA says to monitor it without punishment. Software teams can schedule unassisted practice the same way."
@@ -59,7 +59,7 @@ Storey argues that generative AI "may reduce technical debt while simultaneously
 
 The direct evidence is small and mostly points the same way.
 
-In a randomised trial published by Anthropic researchers, 52 developers learned an unfamiliar Python library with or without an AI assistant. On a quiz afterwards the AI group scored 4.15 points lower out of 27, which the paper's corrected version puts at 15.4%. The biggest gap was on debugging, and the AI group was not significantly faster.
+In a randomised trial published by Anthropic researchers, 52 developers learned an unfamiliar Python library with or without an AI assistant. On a quiz afterwards the AI group scored 4.15 points lower out of 27, which the paper's corrected version puts at 15.4 percentage points. The biggest gap was on debugging, and the AI group was not significantly faster.
 
 How people used the AI mattered. Small groups who generated code and then asked about it, or who asked conceptual questions, scored far higher than those who delegated or let the AI debug for them. Each pattern held between two and seven people, so this describes the participants and proves nothing about cause. The authors say their chat setup "should be a lower bound for cognitive offloading", since agentic tools need even less human involvement.
 
