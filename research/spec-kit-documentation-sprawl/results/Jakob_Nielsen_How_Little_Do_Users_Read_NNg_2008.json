@@ -1,0 +1,29 @@
+{
+  "source": {
+    "citation": "Jakob Nielsen, 'How Little Do Users Read?', Nielsen Norman Group (Alertbox), 5 May 2008, https://www.nngroup.com/articles/how-little-do-users-read/. Data from Weinreich, Obendorf, Herder and Mayer, 'Not Quite the Average: An Empirical Study of Web Use', ACM Transactions on the Web, 2008.",
+    "source_tier": "Consultancy opinion and analysis (NN/g) of a peer-reviewed dataset",
+    "access_status": "Fully read",
+    "sponsor_and_incentive": "NN/g sells usability consulting and training; 'write less' advice is part of its long-standing web-writing guidance. The underlying dataset is academic.",
+    "evidence_type": "Observational study (instrumented browsers in naturalistic use), with Nielsen's own reanalysis and assumed reading speed"
+  },
+  "claims": {
+    "key_claims": "On an average web page, users have time to read at most 28% of the words in an average visit, and about 20% is more likely. Time on page grows only slowly with word count: roughly 25 seconds plus 4.4 seconds per extra 100 words, so each added 100 words buys about 18 words of reading. Adding text therefore mostly adds text that will not be read. Advice: keep word counts on a strict diet.",
+    "figures": "Data: 25 users, browsers instrumented during normal use, collected 2005; 59,573 page views supplied, 45,237 analysed after excluding 10,163 visits under 4 seconds, 2,615 over 10 minutes and 1,558 pages under 20 words. Formula fits pages of 30 to 1,250 words; longer pages were erratic. Time on page about 25 s + 4.4 s per 100 words. Assumed reading speed 250 words per minute (literate users), so 4.4 s = 18 words, i.e. about 18% of added text read. Users can read half the text only on pages of 111 words or less. Average page view had 593 words, giving a 28% ceiling if the whole visit were spent reading; 20% is Nielsen's realistic estimate. He also mentions separate research in which people read about 10% of terms-and-conditions text.",
+    "direct_quotes": "Summary: 'On the average Web page, users have time to read at most 28% of the words during an average visit; 20% is more likely.' Real-life reading section: 'when you add verbiage to a page, you can assume that customers will read 18% of it.' Percentage section: 'the total time spent on a page is definitely the upper limit of possible reading time.' Length: 'For longer pages, reading became quite erratic.' Closing advice: 'you'd be wise to put your word count on a strict diet.'"
+  },
+  "relevance": {
+    "evidence_of_sprawl": "Provides a baseline that readers spend little time per page and that extra words return little reading: about 18% of added text gets read. It does not measure generated documentation, specs or repositories, and its pages are web pages up to 1,250 words, far shorter than a typical multi-thousand-word spec.",
+    "human_review_time": "Time on page about 25 s plus 4.4 s per 100 words for 30 to 1,250 word web pages, from 2005 browsing logs. Not review time for specs.",
+    "effect_on_agent_performance": "Not addressed (2008, human readers only).",
+    "interface_modality": "Web pages in a browser. No comparison of interfaces.",
+    "granularity_mechanism": "Implicit only: shorter pages get proportionally more of their text read (half the text at 111 words or less). Elsewhere NN/g recommends scannable layout, but this article's mechanism is simply cutting words.",
+    "planning_time": "Not addressed.",
+    "doc_lifecycle_stance": "Not addressed.",
+    "mitigation_offered": "Write less: put the word count on a strict diet, since added words are mostly unread."
+  },
+  "caveats": {
+    "counterpoints": "Applies to casual web browsing, not to committed readers doing a task. Nielsen notes he deliberately targets 'a small, elite readership with a firm commitment to usability', implying motivated readers behave differently; a developer reviewing a spec they must approve is closer to that case. The finding argues for less text overall, not for a better document interface or splitting long documents.",
+    "limitations_stated": "Small sample (25 users), above-average intelligence, several university employees; data from 2005. Not an eyetracking study, so reading time is inferred from time on page, which is an upper bound and includes time on layout, navigation and images. Assumed reading speed of 250 wpm. Formula is an average and fits only 30 to 1,250 word pages. Nielsen's article is consultancy commentary, not the peer-reviewed paper itself."
+  },
+  "uncertain": []
+}

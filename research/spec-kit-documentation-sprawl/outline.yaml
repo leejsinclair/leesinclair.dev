@@ -1,0 +1,62 @@
+topic: "The spec kit wrote more than anyone will read: AI-driven documentation sprawl from spec-driven development tools, and a fix built on a document-centric interface, specs broken into parts, focused planning time and documentation treated as source code"
+
+angle: >
+  A thought (from the 2026-12-08 scan). Thoughtworks' Radar vol. 35 puts AI-driven
+  documentation sprawl in Caution and names Spec Kit and BMAD. Lee's angle: the fix is not
+  less planning but a different interface. Work in a document, not a chat; break the
+  documentation into parts so the developer spends attention on the essential decisions;
+  give planning real focused time, possibly several days; and treat documentation as the
+  new source code. The piece must not restate "Split the spec by audience, not by
+  completeness" (/thoughts, who a spec is for), "Your AGENTS.md is policy, not
+  documentation" (context files) or "AI is eating its own documentation". Link to them
+  where useful. This site is itself built with Spec Kit: say so plainly.
+
+caveats_to_test:
+  - "Separate evidence about humans reading specs from evidence about agents using context."
+  - "Single-practitioner trials (Eberhardt) are illustrations, not studies."
+  - "Vendor sources (Augment, Kiro/AWS, GitHub, Thoughtworks as consultancy) have incentives. Name them."
+  - "Find counter-evidence to 'several days of planning' (e.g. Beck, Eisele's exit strategy) and record it."
+  - "Open every primary source; mark access_status honestly. Do not use a figure seen only in a summary."
+
+items:
+  - name: "Thoughtworks Technology Radar vol 35 (4 Nov 2026): AI-driven documentation sprawl, Agent instruction bloat, Progressive context disclosure, and the GitHub Spec Kit blip"
+    note: "Open each blip page. Exact wording of the problem and the recommendation, the rings, and the Spec Kit blip's 'overly verbose' remark and ring. Check the cited Anthropic 80% system-prompt claim only if the Radar links a source."
+  - name: "Colin Eberhardt (Scott Logic), Putting Spec Kit through its paces: radical idea or reinvented waterfall? (26 Nov 2025)"
+    note: "Verify 2,577 lines of markdown vs 689 LOC, 33.5 min agent time, ~3.5 h review, iterative baseline 8 min + 15 min, '~10x faster', and quotes. Check the possible Plan/Tasks copy error in the table."
+  - name: "Brenn Hill, Specification Artifacts in Open-Source Pull Request Workflows Do Not Reduce Defects (ESEM 2026, LIPIcs vol. 394, art. 84)"
+    note: "Sample, method, headline result, and the caveat that no repository in the sample commits SDD tool output. Exact wording."
+  - name: "Markus Eisele, When AI Writes the Code, Specifications Need an Exit Strategy (O'Reilly Radar, 17 Aug 2026)"
+    note: "The 'second system' finding, the change brief contents, 'Context is a budget', and the argument for deleting specs after shipping. Counterpoint to docs-as-source."
+  - name: "Amelia Wattenberger (Augment Code), What spec-driven development gets wrong (20 Feb 2026, updated 18 Jun 2026)"
+    note: "Living spec read and written by humans and agents, reviewing decisions not lines, quotes. Vendor incentive (Augment's Intent product). Also her earlier 'Why chatbots are not the future of interfaces' if findable."
+  - name: "Gloaguen, Mündler, Müller, Raychev, Vechev, Evaluating AGENTS.md (arXiv 2602.11988, Feb 2026)"
+    note: "Open the paper, not only the abstract. Generated vs human-written context files: task success and cost figures, exact wording."
+  - name: "GitHub Spec Kit: generated artifacts, spec-driven.md philosophy, and the lean preset"
+    note: "What files a feature produces, the repo's stated claim about specifications becoming executable or the source of truth, and what the lean preset does. Use github.com/github/spec-kit."
+  - name: "Birgitta Böckeler, Understanding Spec-Driven Development: Kiro, spec-kit, and Tessl (martinfowler.com, 2025)"
+    note: "Her remarks on the volume of markdown, review burden, spec-first / spec-anchored / spec-as-source levels, and Tessl."
+  - name: "Sean Grove (OpenAI), The New Code (AI Engineer World's Fair, 2025)"
+    note: "Specifications as the primary artifact; code as a lossy projection. Find a transcript or the official video page and quote exactly."
+  - name: "OpenSpec (Fission AI): change deltas and current specs"
+    note: "How changes are split into ADDED/MODIFIED/REMOVED deltas and archived. Whether the Thoughtworks Radar lists it and in which ring."
+  - name: "AWS Kiro: specs, Quick Spec and review gates (2026)"
+    note: "What Kiro generates, what Quick Spec removes, and any vendor statement on the trade-off between speed and review."
+  - name: "Ink & Switch Patchwork lab notebook and Geoffrey Litt on AI edits as reviewable changes in documents (2024 to 2025)"
+    note: "Evidence or argument for a document interface with staged, diffable AI edits instead of chat. Exact quotes."
+  - name: "Workslop: Stanford Social Media Lab and BetterUp Labs (Harvard Business Review, Sept 2025)"
+    note: "Definition, sample, 40%, 15%, time per instance. Open HBR or BetterUp's own page; note BetterUp's incentive and self-report."
+  - name: "Jakob Nielsen, How Little Do Users Read? (NN/g, 2008)"
+    note: "28% / 20% figures, the page-length context and the caveats about committed readers."
+  - name: "Kent Beck on spec-driven development and learning during implementation (2025 to 2026)"
+    note: "Find Beck's own post. Quote exactly what he says. Counter-argument to long upfront planning. Drop if no primary source."
+  - name: "Amazon six-page narrative memos and silent reading at the start of meetings"
+    note: "Primary source: Bezos shareholder letter (2017 or 2018) or Amazon's own description. What it says about writing taking time and readers actually reading. Supports focused planning time and a document culture."
+  - name: "Donald Knuth, Literate Programming (The Computer Journal, 1984)"
+    note: "The original claim that a program should be written as a document for human readers. Exact wording. Precedent for documentation as source."
+  - name: "This repository (leesinclair.dev): Spec Kit output measured from git"
+    note: "Measured locally on 2026-12-08 with find, wc and git log. Not a web source."
+
+execution:
+  batch_size: 5
+  items_per_agent: 3
+  output_dir: ./results

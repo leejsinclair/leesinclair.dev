@@ -1,0 +1,29 @@
+{
+  "source": {
+    "citation": "The leesinclair.dev repository itself: specs/ folder (four Spec Kit features) and src/ (Astro, TypeScript and CSS), measured 2026-12-08 with find, wc and git log.",
+    "source_tier": "Primary data, self-measured",
+    "access_status": "Fully read (local repository)",
+    "sponsor_and_incentive": "None. The author of the thought owns the repository.",
+    "evidence_type": "Single-project measurement (n=1), not a study"
+  },
+  "claims": {
+    "key_claims": "Four Spec Kit features (001-leadership-hiring-site, 002-editorial-redesign, 002-visual-redesign-2026, 003-essay-publishing) produced 29 markdown files totalling about 34,550 words. The whole site's source (30 .astro, .ts and .css files under src/) is about 3,100 lines. After the features shipped, git shows one later edit to any spec file: a one-line Node version bump in specs/002-visual-redesign-2026/plan.md on 2026-11-21, made as part of a dependency upgrade. The largest single files are 001 spec.md (5,206 words) and 001 tasks.md (3,503 words, 70 task checkboxes).",
+    "figures": "Per feature: 001 = 10 files, 16,263 words, 1,487 lines, 1 commit (2026-08-29); 002-editorial = 2 files, 1,225 words; 002-visual = 9 files, 11,735 words, 2 commits (2026-09-12, then a one-line edit 2026-11-21); 003 = 8 files, 5,327 words, 1 commit (2026-09-07). Total 29 files, ~34,550 words. src/ = 30 files, ~3,096 lines.",
+    "direct_quotes": "Diff of the only later spec edit: '-**Language/Version**: ... Node.js ≥ 22.12' / '+... Node.js ≥ 22.23'. Commit message: 'Raise Node floor to 22.23.4 for astro 7.4'."
+  },
+  "relevance": {
+    "evidence_of_sprawl": "Roughly 34,550 words of spec sit beside about 3,100 lines of code, and the specs were not revised as the site changed (many essays, a later redesign of essay publishing, Astro upgrades), apart from one version number.",
+    "human_review_time": "[uncertain]",
+    "effect_on_agent_performance": "[uncertain]",
+    "interface_modality": "Spec Kit run through Claude Code slash commands (chat/CLI), producing markdown files in the repo.",
+    "granularity_mechanism": "Spec Kit's fixed set per feature: spec, plan, research, data-model, contracts, quickstart, tasks, plus acceptance results in this repo.",
+    "planning_time": "[uncertain]",
+    "doc_lifecycle_stance": "In practice, write-once: specs are kept in the repo but not maintained after the feature shipped.",
+    "mitigation_offered": "None. CLAUDE.md still sends non-trivial features through the Spec Kit cycle; essays and small changes go through other skills."
+  },
+  "caveats": {
+    "counterpoints": "Git history may hide drafting and revision done before the first commit of each feature. The specs may still have been useful while the features were built, which this measurement cannot show. Word counts of markdown and line counts of code are different units.",
+    "limitations_stated": "One project, one author, measured by the author's own tooling. Line count of src/ includes all .astro, .ts, .css and .mjs files under src/."
+  },
+  "uncertain": ["human_review_time", "effect_on_agent_performance", "planning_time"]
+}
