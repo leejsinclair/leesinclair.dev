@@ -176,7 +176,7 @@ def main():
             k: v
             for k, v in data.items()
             if k not in defined and k not in INTERNAL and k not in NESTED_KEYS
-            and not is_uncertain(v)
+            and k not in unc and not is_uncertain(v)
         }
         if extra or unc or skipped:
             out += ["### Other info", ""]
