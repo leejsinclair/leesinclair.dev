@@ -1,0 +1,65 @@
+topic: "Mnemosyne, mother of the Muses: memory as the basis of civilisation, and captured against tacit knowledge as the basis of a lasting business"
+context: >
+  Possible essay for the myths or leadership pillar of Lee Sinclair's site. Lee's prompt: in Greek myth
+  Mnemosyne (Memory) bore the nine Muses, so memory comes before the arts and civilisation; knowledge is
+  likewise the basis of a sustainable business, and some of it can be captured while some cannot.
+  The aim of this research is to decide whether the essay is viable and what its sharpest angle is.
+  Overlap warning: "The Learning Stopped After Onboarding" (src/content/essays/leadership/) already uses
+  Naur and the AI comprehension studies; its research is in research/product-knowledge-after-onboarding/.
+  This essay should be about the firm's memory (what an organisation can and cannot write down, and what
+  it loses when people leave), not an individual developer's learning. Kosmyna et al. (arXiv 2506.08872)
+  was left out for that reason. Check every ancient text in a named translation (Perseus, Loeb, ETCSL,
+  Theoi to find the passage) and open every primary source before marking a claim verified; many items
+  are so far known only second-hand.
+time_range: "Classical and foundational sources, plus 2024 to December 2026 for current material"
+items:
+  # Myth and ancient sources
+  - name: "Hesiod, Theogony: Mnemosyne bears the Muses"
+    description: "Theogony 53-63 and 915-917 (birth of the nine Muses to Zeus at Pieria); 80-103 (the Muses give kings persuasive speech; song brings forgetting of troubles). Named translation (Evelyn-White on Perseus, or Most's Loeb)"
+  - name: "Homer, Iliad 2.484-493: the Muses know, we hear rumour"
+    description: "Invocation before the Catalogue of Ships; memory and knowledge as belonging to the goddesses, the poet as recipient. Also the Odyssey 8 Demodocus passage if relevant"
+  - name: "Pausanias 9.29: the three older Muses"
+    description: "Melete (practice), Mneme (memory), Aoide (song) on Helicon, founded by the Aloadae; the later nine. Check the Greek names and Jones's translation"
+  - name: "Simonides and the art of memory"
+    description: "Cicero, De Oratore 2.351-354 (the collapsed banquet hall, method of loci); Quintilian 11.2; Frances Yates, The Art of Memory (1966)"
+  - name: "Lethe and Mnemosyne: Orphic gold tablets and the Myth of Er"
+    description: "Petelia and Hipponion tablets (drink from Memory's spring, not the first spring); Graf and Johnston, Ritual Texts for the Afterlife; Plato Republic 10.621a (the plain of Lethe and the river Ameles)"
+  - name: "The Trophonius oracle and the chair of Mnemosyne"
+    description: "Pausanias 9.39: the visitor drinks from Lethe and Mnemosyne, then priests seat him on the throne of Mnemosyne, question him and record what he says. Check the Jones translation directly; so far seen only in summaries"
+  - name: "Plato on writing and memory"
+    description: "Phaedrus 274c-277a (Theuth and Thamus: writing a remedy for reminding, not memory); Theaetetus 191c-e (the wax block, a gift of Mnemosyne mother of the Muses)"
+  - name: "Oral tradition and cultural memory"
+    description: "Parry and Lord (The Singer of Tales, 1960); Jan Assmann, cultural memory (Das kulturelle Gedächtnis 1992; English 2011); how societies keep what is not written"
+  - name: "Detienne: truth as not-forgetting"
+    description: "Marcel Detienne, The Masters of Truth in Archaic Greece (1967; Zone Books 1996): aletheia tied to the memory of poet, seer and king. The etymology is contested (Cole 1983; Nagy, Classical Inquiries), so record the dispute"
+  # Knowledge and business
+  - name: "Polanyi, The Tacit Dimension"
+    description: "Michael Polanyi 1966, 'we can know more than we can tell'; also Personal Knowledge (1958). Exact wording and context"
+  - name: "Collins: three kinds of tacit knowledge and the TEA laser"
+    description: "Harry Collins, Tacit and Explicit Knowledge (Chicago 2010): relational, somatic, collective; much tacit knowledge is uncaptured, not uncapturable. TEA laser replication study (Collins 1974, Science Studies)"
+  - name: "Nonaka and Takeuchi: SECI and the bread-maker"
+    description: "The Knowledge-Creating Company (1995) and Nonaka HBR 1991; Matsushita Home Bakery apprenticeship with the Osaka International Hotel baker; critiques (Gourlay 2006)"
+  - name: "Organisational memory"
+    description: "Walsh and Ungson 1991, Academy of Management Review (five retention bins); Brekke and Yu, BI Business Review, August 2026 (working memory not storage; false organisational memory from raw chat logs, opinion)"
+  - name: "Transactive and distributed memory"
+    description: "Wegner 1985/1987 transactive memory; Hutchins, Cognition in the Wild (1995); why losing one person breaks a capability when the documents survive"
+  - name: "Do firms forget? Learning curves and depreciation"
+    description: "Argote, Beckman and Epple 1990, Management Science 36(2) (Liberty ships, knowledge depreciation); Thompson 2007, Management Science 53(6) (forgetting much smaller than reported). Keep both sides"
+  - name: "Lost capability cases: Fogbank and Saturn V"
+    description: "Nuclear Weapons Journal No. 2 (Los Alamos 2009) 'Fogbank: Lost Knowledge Regained'; GAO-09-385; NNSA FAQ August 2009 disputing 'lost'; the Saturn V 'lost plans' story and what NASA actually says"
+  - name: "Retirement and knowledge loss surveys"
+    description: "APQC, The Great Retirement: Knowledge Loss, AI and the Workforce Shift (August 2025), public summary only; other 2024-2026 surveys with stated samples"
+  - name: "The knowledge-based view of the firm"
+    description: "Barney 1991 (resources that are valuable, rare, inimitable); Grant 1996, Strategic Management Journal (knowledge-based theory); Kogut and Zander 1992 (replication and imitation)"
+  - name: "Naur, Programming as Theory Building"
+    description: "Naur 1985: the theory lives in the programmers; revival of a dead program. Check overlap with the onboarding essay, which already uses it"
+  - name: "The tacit-knowledge moat thesis"
+    description: "Tung and Roussiere, California Management Review, 16 March 2026 (Accenture authors, opinion); Talamas, Chatterji and Rock, IESE Insight, 15 October 2026 (tacit machine knowledge copies at software speed)"
+  - name: "AI labs paying experts to write down what they know"
+    description: "TechCrunch 29 October 2025 on Mercor; other 2025-2026 reporting on expert data contracting. Counter-case to the moat: the market is turning tacit knowledge into training data"
+  - name: "Autor and Thompson, Expertise"
+    description: "NBER Working Paper 33941 (June 2025), later JEEA: automation of expert tasks lowers wages, of inexpert tasks raises them; which knowledge keeps its value"
+execution:
+  batch_size: 4
+  items_per_agent: 1
+  output_dir: ./results

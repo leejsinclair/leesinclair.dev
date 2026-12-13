@@ -1,0 +1,55 @@
+fields:
+  basic:
+    - name: name
+      description: Item name
+      detail_level: brief
+    - name: source_and_edition
+      description: Full citation, with edition or translation (translator named) and URL
+      detail_level: brief
+    - name: date
+      description: Date of the source (ancient date range, or publication date)
+      detail_level: brief
+  content:
+    - name: what_it_says
+      description: What the source actually says, checked against the text, in plain terms
+      detail_level: detailed
+    - name: locator_and_quote
+      description: Exact passage reference (e.g. Theogony 53-55, Phaedrus 275a) plus a short verbatim quote from a named translation
+      detail_level: moderate
+  evidence:
+    - name: verification_status
+      description: primary opened (what was read - abstract, full text, translation), secondary only, or paywalled summary
+      detail_level: brief
+    - name: evidence_strength
+      description: ancient text, peer-reviewed empirical, preprint, survey, case report, or opinion/consultancy
+      detail_level: brief
+    - name: conflict_of_interest
+      description: Whether the author sells a related service or product
+      detail_level: brief
+    - name: caveats
+      description: Caveats, disputed readings or etymologies, translation problems
+      detail_level: moderate
+    - name: counter_case
+      description: The strongest evidence or argument against the claim the item supports
+      detail_level: moderate
+  argument:
+    - name: claim_supported
+      description: Which essay claim it supports - memory as the root of civilisation, or captured against uncaptured knowledge - and how strongly
+      detail_level: moderate
+    - name: tacit_type
+      description: For business items, Collins's category (relational, somatic, collective) or explicit but unrecorded; n/a for myth items
+      detail_level: brief
+    - name: myth_to_business_mapping
+      description: The specific bridge this item offers between the myth and the business argument, if any
+      detail_level: moderate
+    - name: leadership_action
+      description: What a technology leader would do differently because of this item
+      detail_level: moderate
+  site:
+    - name: overlap
+      description: Overlap with existing essays and thoughts on the site (notably The Learning Stopped After Onboarding, AI is eating its own documentation)
+      detail_level: brief
+    - name: status_in_ideas_file
+      description: Whether it duplicates or touches entries in article_ideas.md
+      detail_level: brief
+uncertain: []
