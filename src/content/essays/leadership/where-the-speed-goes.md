@@ -82,7 +82,7 @@ DORA analysed 1,110 open-ended survey comments from Google engineers in 2025. It
 
 DX heard the same from developers and called it a "net-zero" dynamic, where "time saved writing code is consumed by increased review, validation, and remediation of AI-generated output."
 
-Sometimes the second reviewer disappears. Raida and Hou studied 25,264 pull requests made by coding agents in popular open-source projects in 2025. In 78.9% of them, one person both reviewed and committed the agent's work. Only 11.3% involved two or more humans. The authors write that human-agent collaboration is "overwhelmingly centered on individual oversight rather than team-based coordination." It is open-source data with no comparison against human-written changes, so it may not hold inside companies.
+Sometimes there is no second reviewer. Raida and Hou studied 25,264 pull requests made by coding agents in popular open-source projects in 2025. In 78.9% of them, one person both reviewed and committed the agent's work. Only 11.3% involved two or more humans. The authors write that human-agent collaboration is "overwhelmingly centered on individual oversight rather than team-based coordination." It is open-source data with no comparison against human-written changes, so it may not hold inside companies.
 
 ## 2. Questions: people ask the model instead of each other
 
