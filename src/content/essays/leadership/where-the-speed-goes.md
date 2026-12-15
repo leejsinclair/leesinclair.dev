@@ -111,7 +111,7 @@ The third place is the cleanest result of the lot. Microsoft ran a randomised tr
 
 The authors' explanation is the most useful sentence I read for this piece: "Email is solitary and each worker is free to develop her own process for inbox management. In contrast, shifting what work gets done in meetings, how long they last, or who takes primary responsibility for writing documents requires coordinating with colleagues and agreeing on new norms." The restructuring good technology adoption needs, they conclude, "did not seem to take place under the individual-level rollout of the tool."
 
-Two caveats belong with it. The study is not about software teams. And even the teams with the most licences had only 39% of colleagues using the tool, so the authors say they may simply be unable to detect team-level effects. The pattern still holds. A person can change their own work. Shared work only changes when the people who share it agree to change it, and handing out licences one at a time doesn't make that happen.
+Two caveats belong with it. The study is not about software teams. And even the teams with the most licences gave, on average, only 39% of colleagues access to the tool, so the authors say they may simply be unable to detect team-level effects. The pattern still holds. A person can change their own work. Shared work only changes when the people who share it agree to change it, and handing out licences one at a time doesn't make that happen.
 
 ## What a leader can do with this
 

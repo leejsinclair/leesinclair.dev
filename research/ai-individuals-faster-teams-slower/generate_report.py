@@ -38,8 +38,12 @@ def file_slug(name):
     return FILES.get(name) or re.sub(r"[^A-Za-z0-9_]", "", name.replace(" ", "_"))[:80]
 
 
+UNCERTAIN_TAG = re.compile(r"\[uncertain\b")
+
+
 def tagged(v):
-    return "[uncertain]" in json.dumps(v, ensure_ascii=False)
+    """True for [uncertain] and its annotated forms, e.g. [uncertain: ...] or [uncertain whether ...]."""
+    return bool(UNCERTAIN_TAG.search(json.dumps(v, ensure_ascii=False)))
 
 
 def prune(v):

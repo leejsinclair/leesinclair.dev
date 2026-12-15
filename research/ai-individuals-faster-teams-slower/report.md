@@ -525,8 +525,6 @@
 
 - **Mechanism:** 
 > Mostly not addressed. The Trends page poses 'Are there new bottlenecks (e.g. delayed PR reviews) limiting broader productivity gains?' as a question for leaders but publishes no review-time metric in the text read. SEMR quotes speculate: an executive says Product Management 'is becoming more and more a bottleneck'; an IC says 'AI can amplify throughput without improving alignment, so teams may ship more while accumulating more tech debt'. Both are opinion, not shown. The review-time mechanism from Jellyfish DATA is in Chen and Stratton (separate paper), not here.
-- **Cost bearer:** 
-> Not measured. Survey quotes point to reviewers ('harder reviews'), future maintainers (tech debt, KTLO) and product management. Telemetry shows AI-only review spreading, so for that slice the cost of review shifts from human reviewers to whoever handles defects later [uncertain: inference, not stated by Jellyfish].
 
 ### Leader levers
 
@@ -541,8 +539,6 @@
 > Trends page (Dec 2026): 'As with all comparisons in this report, the relationship is correlational rather than causal.' July edition: revert-rate relative increase 'is due to a decline in the metric for the baseline (as opposed to an increase in metric for the higher tiers)'. SEMR summary gives no sampling method. Unstated but visible: customer base only (firms that buy engineering analytics); scope and metric definitions change between monthly editions, so figures from different editions are not comparable; the agent PR definition widened from 'opening user id' to 'opening or committing identity'; PRs are not a measure of value; the survey is vendor-run and self-selected.
 - **Counter evidence:** 
 > Cuts against 'teams slower': company-level telemetry shows higher merged-PR throughput at higher adoption tiers, cost per merged PR halving, and bug rate flat or falling as token use rose eightfold. Almost no respondents (four of 636) said AI slows them down. However, throughput is counted in PRs, not delivered outcomes, and nothing here measures review wait or lead time.
-- **Verification status:** 
-> CHECKED in primary pages opened: SEMR 636 respondents, March 2026; code review use case 49.2% (2026) vs about 20% (2025); 64% report 25%+ gain; top adopters 1.8x PR throughput and 21% agent PRs (SEMR page); Trends Feb 2026 scope 200K engineers, 20M PRs, 700+ companies; agent PR share for top adopters 8%, 14%, 42%, 48% across editions; median company 'auto-merges just 0.7%' (Aug/Sep and Nov editions); 35%/67% and 41%/72% agent involvement; cost per PR; bug rate; revert rate. NOT SUPPORTED: 'code review became the number two time sink (49%, up from 20%)'. The 49% is the second most common AI use case, not a time sink [uncertain whether the gated full PDF has a separate time-sink question; not opened]. 'Agents open nearly half of PRs at top adopters' is a Jellyfish banner and the August edition (48%), but varies by edition. NOT CHECKED: The New Stack article (403).
 - **Figure provenance:** 
 > 49.2% / 20% code review: SEMR web summary text and chart (primary). 636 respondents, March 2026: SEMR methodology box and press release (primary). 200K engineers / 20M PRs / 700+ companies: Trends stat block, Feb 17 2026 edition, archived (primary). 37M PRs / 1,000+ companies: Feb-Apr Trends editions and SEMR press release (primary). 0.7% median auto-merge: Trends 'AI-Only Reviews' section, Aug 2026 and Nov 2026 editions, archived (primary); 0.6% Oct, 0.9% Dec live page. 48% / 42% / 14% / 8% agent PRs at top adopters: Trends stat blocks, archived editions (primary). 21% agent PRs and 1.8x: SEMR web page (primary). 'Nearly half of PRs at top AI adopters are now opened by agents': Jellyfish site banner seen in search result titles (search snippet). The New Stack review-burden summary: search snippet only.
 
@@ -703,8 +699,6 @@
 
 ### Mechanism
 
-- **Mechanism:** 
-> Relevant to 'the team step disappears': SHOWN that review of agent PRs is mostly a one-person loop in open source (78.9% same person reviews and commits; 11.3% multi-human). NOT SHOWN that this causes team slowdown, lower quality or lost shared understanding; the paper is descriptive. The authors interpret it as reliance on individual oversight and say projects 'may need to adapt review practices, accountability structures, and collaboration processes'. Note: the same-person pattern likely includes the developer who launched the agent reviewing their own agent's PR, which removes a second pair of eyes [uncertain: inference, not stated by the authors].
 - **Cost bearer:** 
 > Individual developers who oversee agents: 'current agentic PR workflows place substantial responsibility on individual developers.' Maintainers in general per the authors' call for review capacity.
 
