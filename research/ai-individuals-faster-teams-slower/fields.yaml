@@ -1,0 +1,100 @@
+fields:
+  source:
+    - name: citation
+      description: "Authors, title, venue, date, URL."
+      detail_level: brief
+    - name: source_tier
+      description: "Peer-reviewed, preprint, randomised trial, natural experiment, vendor or company research, practitioner post, press."
+      detail_level: brief
+    - name: access_status
+      description: "Fully read, abstract only, paywalled, secondary summary only, search snippet only."
+      detail_level: brief
+    - name: sponsor_and_incentive
+      description: "Who funded or published the work and whether they sell something related to the finding."
+      detail_level: brief
+    - name: sample_and_method
+      description: "Who was studied, how many, which roles, how recruited, method, data collection window."
+      detail_level: moderate
+    - name: date_and_recency
+      description: "Publication date and data collection window; whether it predates agentic tools (2025-2026)."
+      detail_level: brief
+    - name: domain
+      description: "Software engineering or general knowledge work."
+      detail_level: brief
+    - name: agentic_vs_assistant
+      description: "Whether findings cover autocomplete, chat assistants, office copilots or autonomous agents."
+      detail_level: brief
+    - name: unit_of_analysis
+      description: "Individual, team, firm, codebase or simulation. State it for each main finding."
+      detail_level: brief
+    - name: measurement_type
+      description: "Telemetry, randomised trial, natural experiment, self-report survey, simulation or argument."
+      detail_level: brief
+    - name: time_horizon
+      description: "How long after adoption the effect was measured."
+      detail_level: brief
+
+  individual_effect:
+    - name: individual_speed_finding
+      description: "What speeds up for one person, with figures and whether measured or self-reported."
+      detail_level: moderate
+    - name: work_redistribution
+      description: "Where saved time went: review, messaging, rework, weekend work, more output."
+      detail_level: moderate
+
+  team_effect:
+    - name: team_or_org_finding
+      description: "Effect on team or organisation throughput, stability, lead time, coordination or decisions, with figures."
+      detail_level: detailed
+    - name: collaboration_change
+      description: "Measured change in peer interaction, meetings, questions to colleagues, mentoring, or task versus social messages."
+      detail_level: moderate
+    - name: quality_signal
+      description: "Defects, duplication, instability, rework or trust measures that come with the speed gain."
+      detail_level: moderate
+
+  mechanism:
+    - name: mechanism
+      description: "Why individual gains do not reach the team according to this source: batch size, review bottleneck, fewer conversations, workslop, duplicated work, eroding shared understanding, misalignment. Mark whether shown or speculated."
+      detail_level: detailed
+    - name: cost_bearer
+      description: "Who absorbs the cost of the individual speed-up: reviewers, recipients, managers, future maintainers."
+      detail_level: moderate
+
+  leader_levers:
+    - name: high_performer_contrast
+      description: "What teams that avoid the slowdown do differently, per this source."
+      detail_level: moderate
+    - name: leader_actions
+      description: "What the source says leaders did or should do, worded no stronger than the source."
+      detail_level: moderate
+
+  caveats:
+    - name: limitations_stated
+      description: "Limits the authors state, quoted where possible."
+      detail_level: moderate
+    - name: counter_evidence
+      description: "Findings in this source that cut against 'individuals faster, teams slower'."
+      detail_level: moderate
+    - name: verification_status
+      description: "Per claim: checked against a primary source actually opened, or not. [uncertain] if not."
+      detail_level: moderate
+    - name: figure_provenance
+      description: "For each statistic: where it was actually seen (primary text, press release, coverage, search snippet)."
+      detail_level: moderate
+
+  essay_use:
+    - name: exact_quotes
+      description: "Verbatim quotes from the opened source, with location."
+      detail_level: detailed
+    - name: usable_claim
+      description: "The claim, worded no stronger than the source, that the essay may make."
+      detail_level: moderate
+    - name: do_not_use
+      description: "Figures or readings that must stay out, and why."
+      detail_level: brief
+    - name: overlap_with_existing_essays
+      description: "Whether Who Owns the Review Queue?, Would Anyone Notice If We Stopped?, Overseeing Agents Is the Tiring Part, The First Rung or other site essays already use this source."
+      detail_level: brief
+
+uncertain: []

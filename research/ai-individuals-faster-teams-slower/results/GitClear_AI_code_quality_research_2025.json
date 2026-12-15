@@ -1,0 +1,67 @@
+{
+  "citation": "William Harding (Lead Researcher and CEO) / GitClear (Alloy.dev Research), 'AI Copilot Code Quality: 2025 Data Suggests 4x Growth in Code Clones' (report subtitle on the page: '2025 Look Back at 12 Months of Data'), published early 2025 (January 2025 on the report cover per earlier research; press coverage from February 2025), https://www.gitclear.com/ai_assistant_code_quality_2025_research . Follow-up: GitClear, 'The Maintainability Gap: AI Code Quality in 2026', https://www.gitclear.com/the_ai_code_quality_maintainability_gap .",
+  "source_tier": "Vendor or company research. Gated PDF report plus public landing page; not peer reviewed.",
+  "access_status": "Landing page with abstract and the 'Percent of Commits Containing a Cloned Code Block' chart opened and read in full on 15 December 2026 (chart image downloaded and viewed). Full PDF is behind a business-email form and was NOT opened. 2026 'Maintainability Gap' landing page (extended abstract) opened. DevClass coverage (20 February 2025) opened for the 8x and 39.9% figures. Everything in the PDF body is secondary only.",
+  "sponsor_and_incentive": "GitClear sells developer analytics and code review tooling and promotes 'AI Velo & Code Quality Research' and live AI code-quality graphs; the report is a lead-generation asset behind a contact form. It does not sell an AI coding assistant. A finding that AI-era code is degrading supports demand for its measurement products.",
+  "sample_and_method": "Landing page: '211 million changed lines of code, authored between January 2020 and December 2024', 'from repos owned by Google, Microsoft, Meta, and enterprise C-Corps'. DevClass says the data came from 'customers of its own code review tools as well as open source projects'. Lines are classified by operation (added, deleted, updated, moved, copy/pasted, churned). The comparison is by calendar year, with 2023-2024 shaded 'AI Influenced' on the chart; lines are not attributed to AI one by one on any page opened, although the page asks whether there are 'measurable differences in code quality metrics between AI-assisted blocks and non-AI-assisted code'. Repository counts, selection and per-year mix are not given on the landing page. [uncertain] for any detail beyond the landing page.",
+  "date_and_recency": "Published early 2025; data January 2020 to December 2024. Predates the 2025-2026 agentic tools; it covers the autocomplete and chat-assistant era. The 2026 follow-up extends to 623 million changes from 2023 to mid-2026.",
+  "domain": "Software engineering.",
+  "agentic_vs_assistant": "Assistant era (Copilot-style autocomplete and chat), inferred from the 2020-2024 window. No tool-level attribution on the page opened.",
+  "unit_of_analysis": "Codebase / changed lines and commits, aggregated across repositories by year. Not individual developers or teams. (The 2026 page refers to a separate January 2026 GitClear study at developer level.)",
+  "measurement_type": "Telemetry: static classification of git change history, observational year-on-year trend.",
+  "time_horizon": "Five calendar years (2020-2024), comparing pre-AI years with the first two 'AI Influenced' years. Churn measured as code revised within two weeks.",
+  "individual_speed_finding": "Not measured in the 2025 report beyond the statement that 'AI assistants do beget more lines'. The 2026 landing page summarises a separate January 2026 GitClear study: 'heavy AI users out-produce non-users by 4–10x, but most of that gap pre-dated AI', and compared to their past selves heavy users had 'a more modest 25% velocity gain' (only the landing-page summary seen) [uncertain].",
+  "work_redistribution": "Not measured directly. The data shows a shift in the kind of change: less moving (refactoring) and more copy/paste and new lines, plus more short-term churn. That implies future maintenance work rather than measured time.",
+  "team_or_org_finding": "Codebase-level, not team throughput. Landing page abstract: moved lines 'associated with refactoring' fell 'from 25% of changed lines in 2021, to less than 10% in 2024', while copy/pasted (cloned) lines 'rose from 8.3% to 12.3%'. Page strapline: '\"copy/paste\" exceeds \"moved\" code for first time in history.' Chart (read from image, approximate): percent of commits containing a cloned code block about 0.7% (2020), 0.5% (2021), 0.45% (2022), 1.8% (2023), 6.7% (2024), i.e. roughly 3.7x from 2023 to 2024, which matches the '4x' headline. DevClass adds a 39.9% fall in moved lines. 2026 follow-up (623M changes, 2023 to mid-2026): moved code 21% (2022) to 13% (2023) to 3.8% (2026 YTD); copy/paste 9.4% (2022) to 15.7% (H1 2026); block duplication per million changed lines 40.3 (2023) to 73.0 (2026 YTD), +81%; cross-file function calls -35%; two-week churn +15%. No delivery, lead-time or stability measure.",
+  "collaboration_change": "None on the pages opened. A '~30% fall in team code review participation' attributed to this report appears in earlier site research and the Verification Gap essay but was not found on any GitClear page opened here and is unverified [uncertain].",
+  "quality_signal": "Duplication and loss of reuse: cloned-block prevalence up about 4x in 2024 (GitClear's headline, consistent with its chart); copy/paste share 8.3% to 12.3% of changed lines (2021 to 2024, roughly 1.5x as a share); moved/refactored share 25% to under 10%; short-term churn rising (exact churn percentages not on the landing page) [uncertain for churn figures].",
+  "mechanism": "Argued, not shown. GitClear frames codebase-level duplication as a maintainability cost: the 2025 abstract says sustained velocity needs a 'DRY (Don't Repeat Yourself), modular approach'; the 2026 page says 'when a developer changes one copy of a five-line block, they inherit the obligation to find and evaluate every sibling'. The fit to 'individuals faster, teams slower' is duplicated work and eroding reuse: code written faster by one person becomes a shared future maintenance bill. The causal link to AI is temporal correlation only (adoption years vs trend), not line-level attribution.",
+  "cost_bearer": "Future maintainers of the codebase, per GitClear's framing ('the bill arrives when you can least afford it', 2026 page). Not measured.",
+  "high_performer_contrast": "None in the 2025 landing page. The 2026 page says the debt 'concentrates among developers who haven't recognized the failure modes' (only the landing-page summary seen) [uncertain].",
+  "leader_actions": "2025 page poses questions ('What do Technical Leaders need to be on the lookout for 2025?', 'How can you measure the impact of AI on your team's code quality?') without prescriptions on the public page. 2026 page lists five moves: '(1) budget for refactoring and legacy maintenance, (2) put a tripwire on duplicate blocks, (3) review for error-masking explicitly, (4) direct coaching where judgment is thinnest, (5) measure structure, not (just) volume.'",
+  "limitations_stated": "None stated on the public landing page. The page does not separate correlation from causation, does not attribute duplicated blocks to AI line by line, and does not describe repository selection or how the mix changed year to year. GitClear's own figures disagree about the size of the clone rise: '4x' (2025 page), 'roughly 10x over two years' (2026 page describing the 2025 report). The 2026 page says 'eight quality signals' in one place and 'seven' in another.",
+  "counter_evidence": "The data is a population trend, so changes in which repositories and customers are in the sample, or industry events over 2022-2024 (a third-party reviewer cited in earlier site research named tech layoffs), could drive part of it. Copy/paste as a share rose about 1.5x (8.3% to 12.3%), much less dramatic than the 4x or 8x headlines on cloned blocks. Some duplication is deliberate. Nothing here measures team throughput or speed, so it supports a quality cost, not slower teams.",
+  "verification_status": "211M changed lines, January 2020 to December 2024, Google/Microsoft/Meta/enterprise repos, 25% to <10% moved, 8.3% to 12.3% copy/paste, copy/paste exceeding moved for the first time, 4x headline, chart values: verified on GitClear landing page (chart values read from image, approximate). 2026 figures (623M, 21%/13%/3.8%, 9.4%/15.7%, 40.3 to 73.0, -35%, +15%, 'roughly 10x over two years'): verified on the 2026 landing page. 8x duplicated blocks of 5+ lines and 39.9% fall in moved lines: seen only in DevClass coverage, not on any GitClear page [uncertain]. ~30% fall in review participation: not found in any primary [uncertain]. Churn percentages for 2020-2024: not on the landing page [uncertain]. Full PDF: not opened.",
+  "figure_provenance": "211M lines, 25%->10%, 8.3%->12.3%, 'copy/paste exceeds moved': GitClear 2025 landing page (primary abstract). 4x: GitClear page title and strapline; consistent with its own chart (about 1.8% to 6.7% of commits containing a cloned block, 2023 to 2024). 8x: DevClass ('the number of code blocks with 5 or more duplicated lines increased by 8 times during 2024') and secondary posts that repeat it; not on GitClear's public pages, and it conflicts with GitClear's own 4x headline for the same year. Verdict on 8x: drop. 10x: GitClear's 2026 landing page restating the 2025 report over two years (2022 to 2024). 39.9%: DevClass only. 30% review participation: earlier site research, source not traced.",
+  "exact_quotes": [
+    {
+      "quote": "211 million changed lines of code, authored between January 2020 and December 2024, are assessed on quantifiable \"code quality\" metrics. The research finds that the percentage of changed code lines (associated with refactoring) sunk from 25% of changed lines in 2021, to less than 10% in 2024, while lines classified as \"copy/pasted\" (cloned) rose from 8.3% to 12.3% in the same period.",
+      "location": "GitClear 2025 report landing page, Abstract"
+    },
+    {
+      "quote": "Emerging trends: 4x more code cloning, \"copy/paste\" exceeds \"moved\" code for first time in history.",
+      "location": "GitClear 2025 report landing page, strapline"
+    },
+    {
+      "quote": "We observe a spike in the prevalence of duplicate code blocks, along with increases in short-term churn code, and the continued decline of moved lines (code reuse).",
+      "location": "GitClear 2025 report landing page, introduction"
+    },
+    {
+      "quote": "To retain high project velocity over years, research suggests that a DRY (Don't Repeat Yourself), modular approach to building is essential",
+      "location": "GitClear 2025 report landing page, Abstract"
+    },
+    {
+      "quote": "documented that 2024 was the first year on record where within-commit copy/paste exceeded \"moved\" (refactored) code, and that commits containing a duplicated block rose roughly 10x over two years.",
+      "location": "GitClear 'The Maintainability Gap' 2026 landing page, describing the 2025 report"
+    },
+    {
+      "quote": "when a developer changes one copy of a five-line block, they inherit the obligation to find and evaluate every sibling",
+      "location": "GitClear 'The Maintainability Gap' 2026 landing page"
+    },
+    {
+      "quote": "The researchers found that the number of code blocks with 5 or more duplicated lines increased by 8 times during 2024.",
+      "location": "DevClass, 20 February 2025 (secondary; source of the disputed 8x)"
+    }
+  ],
+  "usable_claim": "GitClear, which sells code analytics, classified 211 million changed lines from 2020 to 2024. Moved code, its proxy for refactoring, fell from 25% of changed lines in 2021 to under 10% in 2024, while copy/pasted lines rose from 8.3% to 12.3%, and in 2024 copy/paste overtook moved code for the first time in its data. It reports roughly four times as many commits containing a cloned block in 2024 as in 2023. These are trends over the years AI assistants spread, not lines traced to AI.",
+  "do_not_use": "Drop the '8x' duplication figure: it appears in DevClass and repeats, not on GitClear's public pages, and conflicts with GitClear's own 4x for 2024. Do not use the ~30% review-participation fall without a primary. Do not mix 4x, 8x and 10x; if used, say '4x' with the metric (share of commits with a cloned block, 2023 to 2024). Do not present it as causal or as a team-throughput finding.",
+  "overlap_with_existing_essays": "Already used in 'The Verification Gap' essay (src/content/essays/leadership/verification-gap-ai-code.md): 211M lines, refactored share falling, copy/paste overtaking moved, and the unverified ~30% review-participation figure. 'AI-assisted software engineering' (ai-assisted-software-engineering.md) cites the 2026 GitClear/GitKraken work via LeadDev (+81% duplication). Not used in Who Owns the Review Queue?, Would Anyone Notice If We Stopped?, Overseeing Agents Is the Tiring Part or The First Rung.",
+  "uncertain": [
+    "sample_and_method",
+    "individual_speed_finding",
+    "collaboration_change",
+    "quality_signal",
+    "high_performer_contrast",
+    "verification_status"
+  ]
+}

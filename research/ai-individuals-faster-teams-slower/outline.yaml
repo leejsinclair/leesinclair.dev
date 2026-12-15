@@ -1,0 +1,220 @@
+topic: "AI makes individuals faster but teams slower: does individual AI speed-up fail to reach, or even reverse at, team and organisation level, and why"
+
+angle: >
+  Anchored on Ron Friedman, "AI Makes Individuals Faster but Teams Slower" (Harvard Business
+  Review, 2 December 2026; self-reported survey of 1,021 knowledge workers). Test whether the
+  gap between individual and team effects holds up across independent evidence, identify the
+  mechanisms (review bottleneck, batch size, fewer conversations, workslop, duplicated work,
+  eroding shared understanding), and find what teams that avoid the slowdown do differently.
+  The essay must not restate "Who Owns the Review Queue?" (review capacity), "Would Anyone
+  Notice If We Stopped?" (payoff measurement), "Overseeing Agents Is the Tiring Part"
+  (oversight load) or the 10-02 idea "Shipping solo is eroding the team" (culture). Link to
+  them where useful.
+
+caveats_to_test:
+  - "The HBR article is paywalled; so far it has only been seen through a secondary summary (explainx.ai). Do not attribute anything to Friedman that is not in the HBR text itself."
+  - "Friedman's 'work week extended by more than three hours' and 'doubled email and messaging' claims need their own sources; ActivTrak reports a ~2% shorter workday, which conflicts."
+  - "Keep the unit of analysis visible: individual, team, firm, codebase or simulation. Do not compare across levels without saying so."
+  - "Most hard data is about software teams; the HBR anchor is about general knowledge work."
+  - "Many sources are vendors (Atlassian, Miro, ActivTrak, DX, Jellyfish, LinearB, Faros, CodeRabbit, GitClear) or employ the tool's makers (Microsoft, GitHub, Anthropic). Name the sponsor."
+  - "Figge et al. is a simulation, not field data."
+  - "Unverified figures from the web pass: DX '121,000 developers', GitClear '8x duplication', Hoffmann 'nearly 80% less peer interaction'. Confirm in the primary source or drop."
+  - "Do not use the DEV Community '240 engineers, -21.7% sprint velocity' claim; no traceable source."
+  - "Open every primary source; mark access_status honestly."
+
+items:
+  # Anchor
+  - name: "HBR Friedman AI Makes Individuals Faster but Teams Slower"
+    category: "anchor / practitioner survey"
+    description: >
+      Ron Friedman (social psychologist, founder of Superteams, Inc.), Harvard Business Review,
+      2 December 2026, https://hbr.org/2026/12/ai-makes-individuals-faster-but-teams-slower.
+      Self-reported survey of 1,021 knowledge workers. Reportedly: high-performing "superteams"
+      used AI more constantly but reported less workload and less workslop, and their leaders
+      were three times more likely to discourage AI use that adds unnecessary work; three
+      practices (use AI to challenge ideas, share prompts and practices, question whether extra
+      AI use is worthwhile). Paywalled: try to read the full text; record exactly what is and is
+      not confirmed, and trace the "recent studies" it cites (work week +3 hours, email and
+      messaging doubled). Secondary summary: explainx.ai, 3 December 2026.
+
+  # Software delivery research
+  - name: "DORA 2024 Accelerate State of DevOps"
+    category: "industry research (Google)"
+    description: >
+      2024 DORA report: a 25% increase in AI adoption associated with a 1.5% decrease in delivery
+      throughput and a 7.2% decrease in delivery stability; larger batch sizes as a suspected
+      mechanism; individual-level gains in flow, productivity and job satisfaction. Confirm the
+      figures and the stated mechanism in the report.
+  - name: "DORA 2025 State of AI-assisted Software Development"
+    category: "industry research (Google)"
+    description: >
+      2025 DORA report framing AI as an amplifier of existing team capabilities, with the
+      AI capabilities model. Record what it says about individual versus team and organisation
+      effects, throughput and instability, and which capabilities separate teams that gain.
+  - name: "DORA 2026 insights posts"
+    category: "industry research (Google)"
+    description: >
+      dora.dev insights posts from 2026: the March post on Google engineers (higher AI adoption
+      associated with higher throughput and higher instability; time saved writing code spent on
+      verification), the June 2026 "Finding balance in the era of tokenmaxxing" post (adoption
+      as a team activity, not an individual sport), plus "Balancing AI tensions" and "Managing
+      AI dependency" if relevant. Confirm dates and wording.
+  - name: "Faros AI Productivity Paradox report"
+    category: "vendor telemetry"
+    description: >
+      Faros AI's "AI Productivity Paradox" report (2025): developers on high-AI-adoption teams
+      complete more tasks and merge more PRs, review time rises sharply, and no significant
+      improvement appears at company level. Confirm sample (developers, teams, companies),
+      figures and method.
+  - name: "DX AI-assisted engineering impact reports"
+    category: "vendor telemetry"
+    description: >
+      DX (getdx.com) Q4 2025 and Q1 2026 impact reports and "AI and engineering velocity: a
+      longitudinal analysis" (Nov 2024 to Feb 2026). Web pass: AI usage up 65% while median PR
+      throughput rose only 7.76% across 400+ companies; daily AI users merge 2.4 PRs a week.
+      Confirm figures and sample; a "121,000 developers" figure is unconfirmed.
+  - name: "Jellyfish AI engineering trends and 2026 State of Engineering Management"
+    category: "vendor telemetry and survey"
+    description: >
+      Jellyfish data (reportedly 200k engineers, 20M PRs): code review became the number two
+      time sink (49%, up from 20% in 2025); agents open a large share of PRs at top adopters
+      while the median company auto-merges about 0.7%. Confirm which figures come from telemetry
+      and which from the survey.
+  - name: "LinearB benchmarks on AI pull requests"
+    category: "vendor telemetry"
+    description: >
+      LinearB 2026 engineering benchmarks: wait time before review for AI-assisted and agentic
+      PRs versus unassisted, and PR sizes. Earlier research found the 5.3x wait applies to
+      agentic PRs only and sizes are 75th-percentile values (see research/ai-review-bottleneck/).
+      Confirm and keep groups separate.
+  - name: "Raida and Hou Early Adoption of Agentic Coding Tools arXiv 2607.14037"
+    category: "academic preprint"
+    description: >
+      25,264 agent-made PRs in 2,361 GitHub repositories: 78.9% had one person both review and
+      commit, 11.3% involved two or more humans. Use for the "team step disappears" mechanism.
+      Open-source only.
+  - name: "CodeRabbit State of AI vs Human Code Generation"
+    category: "vendor analysis"
+    description: >
+      CodeRabbit, December 2025: 470 open-source PRs; AI-co-authored PRs reportedly carried
+      about 1.7x more issues and 1.4x more critical issues. A mechanism for longer review.
+      Confirm method and sample.
+  - name: "GitClear AI code quality research 2025"
+    category: "vendor analysis"
+    description: >
+      GitClear 2025 report on 211M changed lines: copy-pasted code overtook moved (refactored)
+      code in 2024. Codebase-level duplication as a team cost. The "8x" duplication figure is
+      disputed; confirm or drop.
+
+  # Individual speed evidence
+  - name: "METR 2025 randomised trial and 2026 redesign"
+    category: "randomised trial"
+    description: >
+      METR's July 2025 RCT (16 experienced open-source developers, 19% slower with AI while
+      believing they were faster) and the 24 February 2026 post on changing the experiment
+      design (-18% returning developers, -4% new, intervals include zero; withholding tasks).
+      See research/ai-productivity-control-group/. What the individual-level speed evidence
+      really says.
+  - name: "Paradis et al. Google RCT arXiv 2410.12944"
+    category: "randomised trial"
+    description: >
+      "How much does AI impact development speed? An enterprise-based randomized controlled
+      trial" (ICSE-SEIP 2025): 96 Google engineers, about 21% faster task completion with a wide
+      confidence interval. The strongest evidence for individual speed-up; counterweight to METR.
+
+  # Collaboration and coordination
+  - name: "Hoffmann et al. Generative AI and the Nature of Work"
+    category: "natural experiment"
+    description: >
+      Hoffmann, Boysel, Nagle, Peng and Xu, CESifo WP 11479 (2024) and MIT IDE version 2 (2025):
+      GitHub Copilot access shifted open-source maintainers toward coding and away from project
+      management, and from collaborative to autonomous work. MIT Sloan coverage says peer
+      interaction fell by nearly 80%; confirm in the PDF. Authors include GitHub and Microsoft
+      staff.
+  - name: "Dillon et al. Shifting Work Patterns with Generative AI"
+    category: "randomised trial"
+    description: >
+      Dillon, Jaffe, Immorlica and Stanton, NBER w33795 / arXiv 2504.11436: RCT of Microsoft 365
+      Copilot with about 6,000 workers at 66 firms. Email time fell about 1.4 hours a week;
+      meeting time did not change. Individual savings without change in coordination work.
+      Microsoft authors.
+  - name: "Dell'Acqua et al. The Cybernetic Teammate"
+    category: "field experiment"
+    description: >
+      Procter & Gamble field experiment (2025, Harvard Business School working paper): 776
+      professionals; individuals with AI matched the performance of two-person teams without AI,
+      and AI broke down functional silos. A counter-case: AI substituting for teaming.
+  - name: "Ju and Aral Collaborating with AI Agents arXiv 2503.18238"
+    category: "randomised trial"
+    description: >
+      2,234 participants; human-AI pairs about 50% more productive per worker, sending more task
+      messages and fewer social or emotional ones; field ad performance similar to human-only
+      teams. Figures differ across versions: cite a specific version.
+  - name: "Anthropic How AI is transforming work at Anthropic"
+    category: "company research"
+    description: >
+      Anthropic's internal study (December 2025): engineers asking colleagues fewer questions,
+      less mentorship and collaboration, more full-stack work done alone. The tool maker studying
+      its own staff.
+  - name: "LeadDev Socol solo shipping erodes team culture"
+    category: "practitioner argument"
+    description: >
+      James Socol, LeadDev (2026): AI lets engineers ship whole features alone, dissolving the
+      everyday collaboration that built team culture as a side effect; Staff+ engineers must now
+      manufacture it. The 10-02 idea in article_ideas.md. Argument, not evidence.
+
+  # General knowledge work and workslop
+  - name: "Atlassian State of Teams 2026"
+    category: "vendor survey"
+    description: >
+      Atlassian, April 2026, 12,000+ knowledge workers and 170+ Fortune 1000 executives: 89% of
+      executives say AI sped up work, about half say cross-team coordination has not improved,
+      6% confident they can show results; "AI fragmentation tax" of about 6.4 hours per person per
+      week, extrapolated to $161B a year for the Fortune 500 (modelled). Also the blog posts
+      "AI's speed paradox" and "How Amdahl's law still applies".
+  - name: "Atlassian State of Developer Experience"
+    category: "vendor survey"
+    description: >
+      Atlassian / DX State of Developer Experience (2025 and 2026 if available): developers
+      report hours saved by AI and roughly as many lost to organisational friction (finding
+      information, new tools, context switching). Confirm figures and year.
+  - name: "Stanford and BetterUp workslop research"
+    category: "academic and vendor survey"
+    description: >
+      Stanford Social Media Lab and BetterUp Labs, HBR September 2025 ("AI-Generated 'Workslop'
+      Is Destroying Productivity") and a January 2026 follow-up: 40% of 1,150 US workers received
+      workslop in the past month, nearly two hours to deal with each instance, trust in senders
+      falls; follow-up has 53% admitting sending it. Friedman's survey uses the term.
+  - name: "ActivTrak 2026 State of the Workplace"
+    category: "vendor telemetry"
+    description: >
+      ActivTrak, March 2026: 443M hours across 1,111 companies; in a subset of 10,584 users, 180
+      days before and after AI adoption, email up 104%, chat up 145%, focus time at a three-year
+      low, weekend work up over 40%, workday about 2% shorter. Likely source of Friedman's
+      "doubled messaging" claim. Before/after design with no control group.
+  - name: "Miro State of Intelligent Collaboration and Acceleration Drift"
+    category: "vendor survey"
+    description: >
+      Miro, November 2026, 9,500+ respondents: 73% say AI sped up their output, 60% see no gain
+      in collaboration, 52% none in decision-making; "acceleration drift" (faster individuals
+      drifting apart). Confirm figures and method.
+  - name: "Figge Anderson and Lewis AI-Human Learning Systems"
+    category: "academic simulation"
+    description: >
+      Strategic Organization (UT McCombs release, 31 July 2026): in a simulation, AI first lifted
+      team productivity, then it fell about 75% from peak by year three as specialisation eroded
+      shared understanding; proposed fixes include more meetings and rotating duties. Simulation,
+      not field data. Confirm journal, date and figures.
+
+  # Background
+  - name: "Background Theory of Constraints Little's law Amdahl's law Brooks's law"
+    category: "background theory"
+    description: >
+      Why speeding up one step does not speed up the system: Goldratt's Theory of Constraints,
+      Little's law (work in progress and lead time), Amdahl's law (Atlassian uses it for AI), and
+      Brooks's law (coordination cost). Use primary or standard references; background, not news.
+
+execution:
+  batch_size: 5
+  items_per_agent: 3
+  output_dir: ./results

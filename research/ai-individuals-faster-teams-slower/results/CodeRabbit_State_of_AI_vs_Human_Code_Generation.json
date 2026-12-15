@@ -1,0 +1,74 @@
+{
+  "citation": "David Loker (Director of AI, CodeRabbit), 'Our new report: AI code creates 1.7x more problems', CodeRabbit blog, 17 December 2025 (datePublished 2025-12-17 in page metadata), https://www.coderabbit.ai/blog/state-of-ai-vs-human-code-generation-report . Underlying report: CodeRabbit, 'State of AI vs Human Code Generation Report' (whitepaper, gated), https://www.coderabbit.ai/whitepapers/state-of-AI-vs-human-code-generation-report . Press release on BusinessWire, 17 December 2025.",
+  "source_tier": "Vendor or company research. Blog post plus a gated whitepaper; not peer reviewed.",
+  "access_status": "Blog post fully read (raw HTML downloaded and converted to text, 15 December 2026). Whitepaper landing page read; the whitepaper itself sits behind a contact form and was NOT opened, so the 'full methodology ... at the end of the report' was not seen. BusinessWire press release returned HTTP 403; its methodology line (Poisson rate ratios, 95% confidence intervals) was seen only as a search snippet. The Register's coverage (17 December 2025) was read for the critical/major split and testability figures.",
+  "sponsor_and_incentive": "CodeRabbit ran and published the study and sells an AI code review product. The post closes 'An AI code review tool could also help. Try CodeRabbit today.' and its FAQ says 'The most effective approach is implementing AI code review as a quality gate on every PR.' The issues were classified 'using CodeRabbit's structured issue taxonomy', so the vendor's own review framework (and probably its tool [uncertain]) produced the outcome measure. A finding that AI code carries more issues directly supports the product.",
+  "sample_and_method": "470 open-source GitHub pull requests: 320 labelled AI-co-authored and 150 labelled human-only. Authorship was inferred: 'we checked for signals that a PR was co-authored by AI and assumed that those that didn't have it were human authored.' The signals are not named in the blog. Issues were classified with CodeRabbit's issue taxonomy, 'normalized to issues per 100 PRs', and compared with 'statistical rate ratios'; the press release (snippet only) says Poisson rate ratios with 95% confidence intervals. Not stated in the blog: how the 470 PRs were selected, which repositories or languages, the collection window, whether PR size was controlled, whether humans or the CodeRabbit tool produced the findings, and which AI tools were involved. [uncertain] for anything beyond the blog text.",
+  "date_and_recency": "Published 17 December 2025. Data collection window not stated in the blog or landing page. The PRs date from the period when co-authorship trailers from agentic tools (for example coding agents that add a co-author line) were common, but the post does not say which tools, so whether it covers agentic or assistant-era code is unknown. [uncertain]",
+  "domain": "Software engineering (open-source GitHub pull requests).",
+  "agentic_vs_assistant": "Not stated. 'AI-co-authored' is detected from co-authorship signals in the PR, which fits agent or assistant tools that add attribution, but the tools are not named. [uncertain]",
+  "unit_of_analysis": "Pull request. All findings (1.7x issues, critical/major ratios, category ratios) are per-PR rates in two PR groups. No individual, team or firm outcome.",
+  "measurement_type": "Observational comparison of code review findings on existing PRs (static review classification), not a randomised trial, not telemetry of delivery outcomes.",
+  "time_horizon": "Point in time at PR review. No measure of what happened after merge (incidents, reverts, rework).",
+  "individual_speed_finding": "None measured. The post asserts that AI 'accelerates output' and that 'AI coding tools dramatically increase output' (Loker, quoted in The Register), but the study measures no speed or throughput. Its opening cites a separate 'recent report' that PRs per author rose 20% year-over-year while incidents per PR rose 23.5% (linked to a Cortex 2026 benchmark PDF, not opened).",
+  "work_redistribution": "Implied, not measured: more issues per PR means more for reviewers to find. The post says 'high-issue outliers were much more common in AI PRs, creating heavy review workloads' and that naming inconsistencies were 'increasing cognitive load for reviewers'. No review time is reported.",
+  "team_or_org_finding": "No team or organisation outcome is measured. The study compares two groups of PRs. The closest the post comes is the claim that 'Code review pipelines weren't created to handle the higher volume of code teams are currently shipping with the help of AI' and that 'Reviewer fatigue has been found to lead to more issues and missed bugs', neither backed by data in this study. The cited Cortex figure (PRs per author +20%, incidents per PR +23.5%) is a different source and was not checked.",
+  "collaboration_change": "Not measured.",
+  "quality_signal": "This is the source's whole content. AI-co-authored PRs: 10.83 issues per PR against 6.45 for human-only PRs (~1.7x). Critical and major findings '~1.4-1.7x' in the blog; The Register reports 1.4x more critical and 1.7x more major issues. Logic and correctness issues 75% more common. Readability issues 'more than 3x' (largest difference). Error handling and exception-path gaps 'nearly 2x'. Security issues 'up to 2.74x'. Excessive I/O '~8x' but 'small in number'. Concurrency and dependency correctness '~2x'. Formatting 2.66x. Naming inconsistencies 'nearly 2x'. In the other direction (The Register only): spelling errors 1.76x more common in human PRs, testability issues 1.32x more common in human PRs. 'No issue category was uniquely AI.'",
+  "mechanism": "Speculated, not shown. The post's account is that AI code carries more issues per PR, so each PR costs reviewers more: 'high-issue outliers ... creating heavy review workloads'. Its reasons for the issues are offered as analysis, not tested: AI 'lacks local business logic', produces 'surface-level correctness', 'doesn't adhere perfectly to repo idioms', degrades security patterns 'without explicit prompts', and 'favors clarity over efficiency'. For the essay this is a candidate mechanism (review bottleneck and rework) for longer review, not a measured one: review time, lead time and merge delay were not measured.",
+  "cost_bearer": "Reviewers, per the post's framing (review workload, cognitive load for reviewers, reviewer fatigue). Downstream, the post links logic and error-handling gaps to 'downstream incidents' and 'real-world outages', which would land on on-call staff and maintainers; this link is asserted, not measured.",
+  "high_performer_contrast": "None. The study has no comparison of teams.",
+  "leader_actions": "The post recommends, without testing: give AI context (repo-specific instructions, configuration schemas); policy-as-code (CI formatters, linters, style guides); correctness rails (require tests for non-trivial control flow, mandate nullability/type assertions, standardise exception handling); stronger security defaults (centralised credential handling, SAST); prompt for efficient patterns; 'AI-aware PR checklists'; and AI code review tooling, which it sells.",
+  "limitations_stated": "Blog, 'Limitations of our study': 'Since it was impossible to directly confirm authorship of each PR of a large enough OSS dataset, we checked for signals that a PR was co-authored by AI and assumed that those that didn't have it were human authored, for the purposes of the study.' And: 'we cannot guarantee all the PRs we labelled as human authored were actually authored only by humans. Our full methodology is shared at the end of the report.' No other limitation is stated in the blog. Unstated but material: vendor's own taxonomy (and likely tool) scored the PRs; unequal groups (320 vs 150); no control for PR size, repository, language or contributor; no window; no post-merge outcome.",
+  "counter_evidence": "Within the source: no category was uniquely AI, and per The Register humans had more spelling (1.76x) and testability (1.32x) issues. The finding is about issues per PR, not per line; if AI PRs are larger, a per-PR ratio partly reflects size, and the post does not say it controlled for that [uncertain]. The Register cites an August 2025 University of Naples paper ('Human-Written vs. AI-Generated Code: A Large-Scale Study of Defects, Vulnerabilities, and Complexity') finding AI-generated Python and Java code 'generally simpler and more repetitive' while human-written code 'exhibits greater structural complexity and a higher concentration of maintainability issues' (not opened). Nothing in the study measures speed, so it cannot by itself support 'individuals faster'.",
+  "verification_status": "470 / 320 / 150, 10.83 vs 6.45, ~1.7x, '~1.4-1.7x more critical and major findings', all category ratios, authorship-inference method and limitation quotes, 17 December 2025, author: verified against the blog post opened in full. 'Normalized to issues per 100 PRs' and 'statistical rate ratios': verified in the blog. Poisson rate ratios with 95% confidence intervals: NOT verified (search snippet of press release only) [uncertain]. 1.4x critical vs 1.7x major split, 1.76x spelling, 1.32x testability, Loker's job title and statement: seen in The Register only, not in the primary [uncertain]. Whitepaper methodology (selection, window, signals, tool vs human scoring, size control): NOT opened [uncertain]. Cortex 20% / 23.5%: NOT opened [uncertain].",
+  "figure_provenance": "1.7x, 10.83, 6.45, 470/320/150, 75%, >3x, ~2x, 2.74x, ~8x, 2.66x: primary text (CodeRabbit blog). '1.4-1.7x more critical and major': primary text as a range covering both severities. '1.4x more critical issues' as a standalone figure (as in the task brief): The Register's coverage, which splits it as 1.4x critical and 1.7x major. 1.76x spelling and 1.32x testability: The Register only. Poisson rate ratios with 95% CIs: press release via search snippet. Whitepaper landing page wording '1.7x more defects across every major category' overstates the blog, which says ~1.7x overall with category ratios ranging from 75% more to ~8x; that phrasing should not be reused. 20% PRs per author / 23.5% incidents per PR: Cortex report as cited in the blog.",
+  "exact_quotes": [
+    {
+      "quote": "We analyzed 470 open-source GitHub pull requests, including 320 AI-co-authored PRs and 150 human-only PRs, using CodeRabbit's structured issue taxonomy. Every finding was normalized to issues per 100 PRs and we used statistical rate ratios to compare how often different types of problems appeared in each group.",
+      "location": "CodeRabbit blog, section 'Our State of AI vs Human Code Generation Report'"
+    },
+    {
+      "quote": "Since it was impossible to directly confirm authorship of each PR of a large enough OSS dataset, we checked for signals that a PR was co-authored by AI and assumed that those that didn't have it were human authored, for the purposes of the study.",
+      "location": "CodeRabbit blog, 'Limitations of our study'"
+    },
+    {
+      "quote": "However, we cannot guarantee all the PRs we labelled as human authored were actually authored only by humans.",
+      "location": "CodeRabbit blog, 'Limitations of our study'"
+    },
+    {
+      "quote": "Across 470 PRs, AI-authored changes produced 10.83 issues per PR, compared to 6.45 for human-only PRs. Even more striking: high-issue outliers were much more common in AI PRs, creating heavy review workloads.",
+      "location": "CodeRabbit blog, finding 1"
+    },
+    {
+      "quote": "AI PRs show ~1.4–1.7× more critical and major findings.",
+      "location": "CodeRabbit blog, finding 2"
+    },
+    {
+      "quote": "No issue category was uniquely AI but most categories saw significantly more errors in AI-authored PRs.",
+      "location": "CodeRabbit blog, 'Top 10 findings from the report'"
+    },
+    {
+      "quote": "Code review pipelines weren't created to handle the higher volume of code teams are currently shipping with the help of AI.",
+      "location": "CodeRabbit blog, recommendation 7"
+    },
+    {
+      "quote": "An AI code review tool could also help. Try CodeRabbit today.",
+      "location": "CodeRabbit blog, 'The bottom line'"
+    },
+    {
+      "quote": "AI-authored PRs contain 1.4x more critical issues and 1.7x more major issues on average than human-written PRs, the report says.",
+      "location": "The Register, 17 December 2025 (secondary)"
+    }
+  ],
+  "usable_claim": "CodeRabbit, which sells AI code review, examined 470 open-source pull requests in December 2025. The 320 it labelled AI-co-authored averaged 10.83 review issues each, against 6.45 for the 150 it treated as human-only, about 1.7 times as many, with roughly 1.4 to 1.7 times as many critical and major findings. Authorship was inferred from co-authorship signals, and the company says it cannot be sure the 'human' group had no AI help. The study counts issues found at review; it does not measure review time or what happened after merge.",
+  "do_not_use": "Do not call it independent, peer-reviewed or a measure of production bugs. Do not use the landing page's '1.7x more defects across every major category'. Do not present the ~8x I/O or 2.74x security figures as general facts (small counts, vendor taxonomy). Do not state Poisson/95% CI method, the 1.4x critical vs 1.7x major split, or the Cortex 20%/23.5% figures as checked. Do not claim it shows longer review times or team slowdown: neither was measured.",
+  "overlap_with_existing_essays": "Not used in any site essay (grep of src/content/essays for 'CodeRabbit' finds only Who Owns the Review Queue?, which cites a different arXiv preprint about CodeRabbit review comments, not this report). Prior research file exists at research/trust-ai-agent-output/results/CodeRabbit_State_of_AI_vs_Human_Code_Generation.json but What It Takes to Trust Agent Output does not cite it.",
+  "uncertain": [
+    "sample_and_method",
+    "date_and_recency",
+    "agentic_vs_assistant",
+    "counter_evidence",
+    "verification_status"
+  ]
+}
