@@ -7,7 +7,7 @@ tldr:
   points:
     - "Anders traced Promethean shame to a friend who hid his hands at a technology exhibition. Some engineers report something similar: in one interview study, nine of 21 described impostor feelings tied to relying on AI. The wider evidence shows misjudgement and control, not shame."
     - "The Promethean gap is the more useful idea. Anders meant the distance between making and imagining, doing and feeling, knowing and conscience, and he said rank offers no protection from it."
-    - "Agents widen that gap. A 2026 trial found people learning a library with AI scored 15.4% lower on a quiz straight afterwards, and Elish shows blame settling on the nearest human when responsibility does not follow control."
+    - "Agents widen that gap. A 2026 trial found people learning a library with AI scored 4.15 points lower out of 27 on a quiz straight afterwards, and Elish shows blame settling on the nearest human when responsibility does not follow control."
     - "Anders refused the excuse of 'mere co-acting'. Leaders can make that practical: one named owner per change, consequence checks scaled to the blast radius, and protected time for hands-on work."
 references:
   - "Anders, G. (2025). The Obsolescence of the Human (C. J. Müller, Trans.; C. J. Müller & C. Dries, Eds.). University of Minnesota Press. First published 1956 as Die Antiquiertheit des Menschen, vol. 1. Publisher page read. Lines from this translation are quoted as given in Dawsey's review, not checked in the book."
@@ -51,9 +51,9 @@ In the introduction to the 1956 volume, Anders named the _prometheisches Gefäll
 
 Anders did not think the gap was a defect in itself. Some distance between our faculties is normal, even useful. The danger comes when it grows so large that they lose sight of each other.
 
-In 2004, long before language models, Andreas Matthias described a "responsibility gap" for machines whose behaviour their makers could no longer predict. He saw "an additional layer of machine-generated code that gets between the programmer and his product." Agent-written code is that layer, except that it can be read before it ships. Whether anyone reads and understands it comes down to time and skill, and skill is the weak point.
+In 2004, long before today's coding agents, Andreas Matthias described a "responsibility gap" for machines whose behaviour their makers could no longer predict. He saw "an additional layer of machine-generated code that gets between the programmer and his product." Agent-written code is that layer, except that it can be read before it ships. Whether anyone reads and understands it comes down to time and skill, and skill is the weak point.
 
-In a 2026 trial by Anthropic researchers, 52 programmers learning an unfamiliar Python library scored 4.15 points lower out of 27 (15.4%) on a quiz straight afterwards if they had used an AI assistant, and they were not significantly faster. The authors draw the conclusion themselves: people may not have the skills to check and debug AI-written code if using AI stopped them learning those skills in the first place.
+In a 2026 trial by Anthropic researchers, 52 programmers learned an unfamiliar Python library. Those who used an AI assistant scored 4.15 points lower on a 27-point quiz taken straight afterwards (15.4 percentage points), and they were not significantly faster. The authors draw the conclusion themselves: people may not have the skills to check and debug AI-written code if using AI stopped them learning those skills in the first place.
 
 Lisanne Bainbridge saw the same trap in industrial automation in 1983. Automated plants were watched by former manual operators who were "riding on their skills, which later generations of operators cannot be expected to have." The gap widens from both ends: agents produce more while the people checking them practise less.
 

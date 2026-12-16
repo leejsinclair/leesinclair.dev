@@ -83,12 +83,13 @@ def key(text):
 def access_label(value):
     """Reduce the free-text access_status to a plain label, judged on its
     first sentence, which describes the item's main source."""
-    t = str(value).lower()
-    if t.startswith("abstract only"):
-        return "Abstract only"
-    if t.startswith("search snippet"):
-        return "Search snippets only"
     first = re.split(r"\.\s+(?=[A-Z])|;", str(value))[0].lower()
+    # The first clause may name its source ("German 1980 edition: search
+    # snippets only"), so look for these phrases anywhere in it.
+    if "abstract only" in first:
+        return "Abstract only"
+    if "snippet" in first and "read in full" not in first:
+        return "Search snippets only"
     gaps = ("not opened", "abstract only", "snippet", "partly read", "relevant",
             "publisher page", "summarised fetch", "short excerpts")
     if "read in full" in first and not any(g in first for g in gaps):
