@@ -1,0 +1,83 @@
+topic: "Günther Anders and AI: Promethean shame and the Promethean gap as a lens on engineers measuring themselves against coding agents, and on the responsibility gap leaders inherit"
+
+angle: >
+  Prompted by Paul Budde, "The philosopher who saw the AI crisis coming 70 years ago"
+  (Independent Australia, 16 December 2026). Anders's The Obsolescence of the Human, vol. 1
+  (1956), appeared in full English for the first time in the University of Minnesota Press
+  translation by Christopher John Müller, edited by Müller and Christian Dries (23 December 2025). Two
+  concepts carry the essay: Promethean shame (people judging themselves by the standard of
+  their products) and the Promethean gap or gradient (what we can make outruns what we can
+  imagine, feel and answer for). Test what Anders actually wrote against the translation and
+  scholarship, then test each concept against evidence about engineers working with coding
+  agents and about who carries responsibility for agent-written code. Lean on Anders's own
+  remedy (widening "moral fantasy") so the piece is not just pessimism. Must not restate
+  "Overseeing Agents Is the Tiring Part", "The Verification Gap", "Checking Isn't Catching",
+  "AI-Assisted Software Engineering" or "The Myth of the Heroic Developer"; link where useful.
+
+caveats_to_test:
+  - "Budde gives no Anders quotations or page numbers. Several lines that read like Anders ('judging humans according to machine capabilities', 'efficiency becomes the measure of human worth') are Budde's paraphrase. Do not attribute them to Anders."
+  - "Budde's work, populism and identity material sits closer to vol. 2 (1980) than vol. 1 (1956). Keep volumes and dates apart."
+  - "'Gap' is one rendering of 'prometheisches Gefälle'. Others: gradient, slope, discrepancy, differential. Find the word the 2025 translation uses, with page."
+  - "'Supraliminal' (überschwellig) and the 'born rather than made' opening of the shame essay were not confirmed in the scan. Verify against the translation or the 2016 Prometheanism text."
+  - "Translation date differs by listing (23 December 2025 vs April 2026). Check the publisher page."
+  - "The 'Müller (2022), The world without us, ABC Religion & Ethics' citation in Budde's reading list was first not found. Resolved in deep research: the piece exists (3 November 2022) and says nothing about AI or the Promethean gap."
+  - "Recent pieces applying Promethean shame to LLMs (Oneto Nunes, ISCTE 2025; Kravcenko, SSE Riga 2025) are opinion. Use only to show the idea is in circulation."
+  - "Fortune (2023, Eisikovits) on AI and the bomb does not mention Anders. Do not cite it for him."
+  - "Analogy discipline: agents are fallible, engineers direct them, and the stakes are not nuclear. Record where each concept stops fitting."
+  - "Open every primary source; mark access_status honestly. METR 2025, Lee et al. CHI 2025, Bainbridge 1983 and Jonas 1979 came from memory in the scan."
+
+items:
+  # Anders: texts, edition and concepts
+  - name: "Anders biography and publication history; the 2025 University of Minnesota Press translation (Müller, translator; Müller and Dries, editors)"
+    note: "Born Günther Stern, 1902-1992; married to Hannah Arendt (dates). Die Antiquiertheit des Menschen vol. 1 (1956), vol. 2 (1980). Publisher page: date, ISBNs (9781517912642 hb, 9781517912659 pb), subtitle, editors' introduction on translation choices. Check every biographical claim in Budde."
+  - name: "Promethean shame (prometheische Scham), including 'human engineering'"
+    note: "What the shame essay actually says: the opening anecdote, the definition, the shame at being born rather than made, and 'human engineering' (people reshaping themselves to fit devices). Verbatim lines with page in the 2025 translation or the 2016 Prometheanism text."
+  - name: "The Promethean gap / gradient (prometheisches Gefälle) and the four gaps"
+    note: "Making vs imagining, doing vs feeling, knowledge vs conscience, device vs body. Which English word the 2025 edition uses, where the concept is introduced (vol. 1 or Burning Conscience), and its nuclear origins."
+  - name: "The 'supraliminal' (überschwellig)"
+    note: "Effects too large for imagination or feeling to register. Confirm the term exists in Anders and where; if unconfirmed, drop it."
+  - name: "'The World as Phantom and Matrix' (radio and television essay, vol. 1)"
+    note: "Mediated reality as phantom and matrix. Check Budde's link to social media and deepfakes. Lower priority for the engineering essay; establish only what it says."
+  - name: "'We, Sons of Eichmann' (1964), Burning Conscience (Eatherly correspondence, 1961) and the ethics of 'moral fantasy'"
+    note: "Responsibility dissolved by division of labour and mediated work; Anders's remedy 'widen your moral fantasy' (Burning Conscience p. 13 per Wikipedia; verify). The constructive side for leaders."
+  - name: "Anders vol. 2 (1980): the obsolescence of work"
+    note: "Where Budde's employment and identity claims belong. Find the essay title and argument; note that the libcom English version is unofficial."
+
+  # Scholarship and reviews
+  - name: "Müller (2016), Prometheanism: Technology, Digital Culture and Human Obsolescence (Rowman & Littlefield)"
+    note: "Earlier English of the shame essay plus commentary. Cross-check renderings ('gradient', 'slope') against 2025."
+  - name: "Müller (2019), 'From radioactivity to data mining: Günther Anders in the Anthropocene', Thesis Eleven 153"
+    note: "Special issue 'Utopia Inverted' (eds Müller and Mellor). How Müller carries Anders into data and digital systems."
+  - name: "Schwarz (2019), 'Günther Anders in Silicon Valley: Artificial intelligence and moral atrophy', Thesis Eleven 153, pp. 94-112"
+    note: "Uses 'Promethean discrepancy'. Moral imagination must be cultivated or responsibility atrophies. Closest scholarly bridge to AI."
+  - name: "Müller (2022) 'The world without us' (ABC Religion & Ethics, 3 November 2022) and CBC Ideas, 'Are we born obsolete?' (September 2025)"
+    note: "The ABC piece exists (checked in deep research). Use the CBC documentary for Müller's own plain-language framing."
+  - name: "Reviews of the 2025 translation: Dawsey (Against the Current 244, 2026) and Babich (Political Theology, 2026)"
+    note: "Page-cited quotes from the translation (OH 12, 76, 228, 247; Babich p. 19, p. 231). Dawsey's critique that Anders separates technology from capitalism; Fuchs (tripleC) as further counter-reading."
+  - name: "Budde (2026), Independent Australia: claim-by-claim check"
+    note: "Every factual claim about Anders, the edition and AI, checked against the items above. Note what is paraphrase, what is extension, what is wrong."
+
+  # Evidence: engineers measuring themselves against agents
+  - name: "Tavantzis, Lambiase and Russo (2026), 'Out of Place in My Own Work: How Generative AI Displaces Software Engineers', ESEM 2026"
+    note: "21 interviews; identity shift, erosion of intrinsic meaning, review as main role. Closest empirical counterpart to Promethean shame. Does not cite Anders."
+  - name: "Anthropic (January 2026), 'How AI assistance impacts the formation of coding skills' (arXiv 2601.20245)"
+    note: "RCT, 52 mostly junior engineers; quiz ~50% vs ~65%, biggest gap on debugging; those using AI to understand did better. Evidence for the making-vs-understanding gap. Vendor research."
+  - name: "Counter-evidence: METR (July 2025) RCT and 'Professional Software Developers Don't Vibe, They Control' (arXiv 2512.14012)"
+    note: "Experienced developers misjudge their speed with AI (measurement, not shame); experienced developers keep control rather than defer. Tests where the shame analogy breaks."
+  - name: "Lee et al. (2025), 'The Impact of Generative AI on Critical Thinking', CHI 2025"
+    note: "Knowledge workers' reduced critical effort and confidence shifts. Evidence for the gap between output and understanding beyond software."
+
+  # Responsibility and oversight
+  - name: "Responsibility gaps: Matthias (2004) and Santoni de Sio and Mecacci (2021), 'Four Responsibility Gaps with Artificial Intelligence'"
+    note: "Culpability, moral accountability, public accountability and active responsibility gaps. Which maps onto leaders and agent-written code."
+  - name: "Elish (2019), 'Moral Crumple Zones', Engaging Science, Technology, and Society 5: 40-60"
+    note: "Blame lands on the nearest human with limited control. Map to the engineer who approves agent PRs."
+  - name: "Bainbridge (1983), 'Ironies of Automation', Automatica"
+    note: "Automation leaves people monitoring jobs they become less able to do. Engineering bridge between Anders's gap and agent oversight."
+  - name: "Hans Jonas (1979), The Imperative of Responsibility"
+    note: "Contemporary constructive ethics of technological responsibility, as contrast to Anders's pessimism. Check how scholars relate the two."
+
+execution:
+  batch_size: 4
+  items_per_agent: 1
+  output_dir: ./results
