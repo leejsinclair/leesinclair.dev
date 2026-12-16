@@ -1,0 +1,75 @@
+fields:
+  source:
+    - name: citation
+      description: "Author, title, venue or publisher, date, edition or translation, URL."
+      detail_level: brief
+    - name: item_type
+      description: "Concept, primary work, translation, scholarship, review, empirical study, opinion."
+      detail_level: brief
+    - name: source_tier
+      description: "Primary text (German or translation), peer-reviewed scholarship, preprint, vendor research, review, press or opinion."
+      detail_level: brief
+    - name: access_status
+      description: "Opened and read in full, partly read, abstract only, paywalled, search snippet only."
+      detail_level: brief
+    - name: volume_and_date_attribution
+      description: "Which work a claim comes from: vol. 1 (1956), vol. 2 (1980), Burning Conscience (1961), 'We, Sons of Eichmann' (1964), or other. Popular pieces merge these."
+      detail_level: brief
+
+  content:
+    - name: core_claim
+      description: "What the source argues or finds, in plain words, no stronger than the source."
+      detail_level: detailed
+    - name: original_german_term_and_rendering
+      description: "German term, the 2025 translation's English word, alternative renderings, with pages. Anders items only."
+      detail_level: moderate
+    - name: exact_quotes
+      description: "Verbatim quotes from the opened source with page or location, and whose translation."
+      detail_level: detailed
+    - name: verified_page_reference
+      description: "Page in the 2025 translation (OH) or 2016 Prometheanism, and whether checked in the book or only via a review."
+      detail_level: brief
+    - name: sample_and_method
+      description: "Empirical items: who was studied, how many, method, dates, sponsor."
+      detail_level: moderate
+
+  accuracy:
+    - name: popular_claim_vs_source
+      description: "How Budde or other popular accounts state it, and whether the source supports that. Flag paraphrase presented as quotation, mistranslation and overstatement."
+      detail_level: moderate
+    - name: citation_status
+      description: "Per claim: verified against an opened source, found only via search, or unverifiable. Mark [uncertain] where not verified."
+      detail_level: moderate
+
+  application:
+    - name: relevance_to_engineering_work
+      description: "How the item bears on engineers measuring themselves against coding agents, or on the gap between what agents produce and what engineers understand."
+      detail_level: moderate
+    - name: analogy_fit
+      description: "Where the Anders concept maps onto coding agents and where it fails (fallible agents, engineers directing them, non-nuclear stakes)."
+      detail_level: moderate
+    - name: relevance_to_leadership
+      description: "What it says about responsibility, oversight, accountability and team practice."
+      detail_level: moderate
+    - name: leader_action_implication
+      description: "A concrete practice the item supports, e.g. review for understanding, protecting skill formation, explicit ownership of agent-written code, consequence reviews that widen 'moral fantasy'."
+      detail_level: brief
+    - name: counter_reading
+      description: "The strongest objection to applying this item to AI or to the essay's argument."
+      detail_level: moderate
+
+  essay_use:
+    - name: usable_claim
+      description: "The claim, worded no stronger than the source, that the essay may make."
+      detail_level: moderate
+    - name: essay_quotability
+      description: "Whether a short verbatim line exists that can be quoted with a page."
+      detail_level: brief
+    - name: do_not_use
+      description: "Readings, figures or attributions that must stay out."
+      detail_level: brief
+    - name: overlap_with_existing_essays
+      description: "Whether Overseeing Agents, The Verification Gap, Checking Isn't Catching, AI-Assisted Software Engineering or The Myth of the Heroic Developer already covers this."
+      detail_level: brief
+
+uncertain: []
