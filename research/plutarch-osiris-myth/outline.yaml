@@ -1,0 +1,55 @@
+topic: "We know Egypt's great myth from a Greek: Plutarch's De Iside et Osiride as the fullest surviving Osiris narrative, what Egyptian sources attest, what Plutarch added, and what new papyri confirm"
+
+angle: >
+  A myths essay. Start from BMCR 2026.11.09 (Ian S. Moyer reviewing Panagiota Sarischouli,
+  Decoding the Osirian myth, De Gruyter 2024). The best-known Egyptian myth is told as a
+  connected story mainly by a Greek philosopher writing around AD 100 for a Delphic priestess.
+  Egyptian sources allude to it for two thousand years before him but rarely narrate it whole.
+  Test episode by episode which parts of Plutarch's chapters 12 to 19 have Egyptian support and
+  which do not, what he reinterprets (Typhon, Platonic dualism), and what recently published
+  papyri (P. Oxy. LXXXV 5481, P. Carlsberg) add, especially the Byblos episode. The answer to
+  state early: much of Plutarch's plot is Egyptian, his meaning is his own, and new papyri are
+  confirming episodes once thought Greek. Be exact about what each source says.
+
+caveats_to_test:
+  - "Is Plutarch really 'the most comprehensive surviving version'? That is the reviewer's wording; check against Griffiths or another scholar, and against the Great Hymn on Amenmose's stela."
+  - "Byblos 'previously unattested in Egyptian tradition': confirm from the edition of P. Oxy. 5481 or P. Carlsberg, and check whether the papyri are Greek or demotic, their date, and exactly what they contain."
+  - "Number of pieces of Osiris: Plutarch 14; Egyptian lists vary (14, 16, 42). Check sources."
+  - "Plutarch's dates (c. AD 46-120), De Iside's date and dedicatee Clea: check."
+  - "Whether Plutarch read Egyptian is a scholarly hypothesis (Thissen, Stadler), not a fact."
+  - "Open every primary source; mark access_status honestly; quote ancient texts from a named translation."
+
+items:
+  - name: "BMCR 2026.11.09 Moyer on Sarischouli"
+    note: "bmcr.brynmawr.edu/2026/2026.11.09/. The anchor. Exact wording on Plutarch as the most comprehensive version, the papyri, Byblos, Plutarch's knowledge of Egyptian, the criticisms. Publication date if shown."
+  - name: "Sarischouli 2024 book"
+    note: "De Gruyter page (degruyterbrill.com), open access status, table of contents, abstract, any preview. Her stated conclusions on Egyptian versus Greek elements (pp. 283-84, 289-93 per the review)."
+  - name: "Plutarch De Iside et Osiride 12-19"
+    note: "Babbitt's Loeb translation (1936) on LacusCurtius (penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/A.html). Episode list with chapter numbers and exact quotes: Rhea and the five epagomenal days, Osiris civilising Egypt and the world, Typhon's chest and 72 conspirators, the chest at Byblos inside the tree, Isis at the Byblos court, finding the body, Typhon dismembering it into fourteen parts, the phallus eaten by fish, Horus against Typhon. Also ch. 1-2 and 9-11 for Clea and Plutarch's own aims, and where he warns against taking the myth literally (ch. 11, 20)."
+  - name: "Pyramid Texts on Osiris"
+    note: "An opened translation (Allen 2005 via a reliable host, or Faulkner 1969, or an open scholarly page quoting specific spells, e.g. PT 532, 482, 219). Which spells allude to Osiris being struck down by Seth at Nedyt or Gehesti, Isis and Nephthys searching and mourning, the conception of Horus. Exact quotes."
+  - name: "Great Hymn to Osiris stela of Amenmose"
+    note: "Louvre C 286 collection page and Lichtheim's translation (Ancient Egyptian Literature II) via an opened source. What it narrates: Isis searching, reviving Osiris, conceiving Horus, Horus's triumph. Date (18th Dynasty). Whether scholars call it the fullest Egyptian account."
+  - name: "Contendings of Horus and Seth"
+    note: "P. Chester Beatty I, Ramesside. Opened translation or museum page. What it narrates (the court case after Osiris's death) and that it does not narrate the murder. Tone (comic, bawdy)."
+  - name: "Late Egyptian sources on the dismemberment"
+    note: "Papyrus Jumilhac (Louvre E 17110), Dendara Osiris chapels and the Khoiak mysteries, Papyrus Salt 825, and lists of nomes holding relics (14, 16 or 42 pieces). An opened scholarly source (UCLA Encyclopedia of Egyptology, museum page, peer-reviewed article)."
+  - name: "P. Oxy. LXXXV 5481 Isis Romance"
+    note: "Greek papyrus, ed. P. J. Parsons, The Oxyrhynchus Papyri LXXXV (EES, 2020). Oxford SDS portal record, EES pages, the volume blurb (Isis writes to Arianis for help finding Osiris's body), and D'Alessio, ZPE 219 (2021) 61-64. Date, genre (romance or novel, not a cult text), what it contains, whether Byblos is named. Check López Martínez 2026 (Zenodo 18299162) for framing."
+  - name: "Carlsberg Papyri 11 texts 5-7 Isis Thot und Arian"
+    note: "Quack, 'Isis, Thot und Arian auf der Suche nach Osiris', in Quack and Ryholt, The Carlsberg Papyri 11: Demotic Literary Texts from Tebtunis and Beyond (CNI 36, Museum Tusculanum 2019), pp. 77-138. Note: 'P. Carlsberg XI 5-7' in the review means texts 5-7 of this volume. Date, provenance, contents, whether Byblos is named, and whether Quack links Arian to the Greek Arianis. Any open review of the volume (BMCR, JEA, BiOr) or Quack's own open papers."
+  - name: "Beinlich 1983 Osiris in Byblos"
+    note: "Open PDF at archiv.ub.uni-heidelberg.de/propylaeumdok/2727/. What Egyptian evidence for a Byblos link existed before the new papyri, Brunner's view, Beinlich's argument. Exact quotes (German, with gloss)."
+  - name: "Diodorus Siculus 1.21-22"
+    note: "Oldfather's Loeb on LacusCurtius. The other full Greek narrative, from Hecataeus of Abdera. Number of pieces (26, with a variant 16), the phallus, Isis's burial of the parts. Compare with Plutarch to separate his additions from the shared Hellenistic tradition."
+  - name: "Quack 2004 prenatal union of Isis and Osiris"
+    note: "Open PDF archiv.ub.uni-heidelberg.de/propylaeumdok/652/. Ptolemaic papyrus MMA 35.9.21 as an Egyptian parallel to Plutarch ch. 12. What exactly it shows."
+  - name: "Abydos mysteries and why Egypt rarely narrated the myth"
+    note: "Stela of Ikhernofret (Berlin 1204) in an opened translation, and an opened scholarly source (UCLA Encyclopedia of Egyptology 'Osiris' or 'Myth' entries, e.g. Smith 'Osiris and the Deceased', or Baines on the absence of narrative myth). The argument that Egyptian decorum kept the murder out of direct narration, and that the myth was performed and alluded to."
+  - name: "Plutarch's sources and modern judgement"
+    note: "Griffiths 1970 (Plutarch's De Iside et Osiride, University of Wales Press) via an opened review or preview; Moyer or another open scholarly treatment of Plutarch on Egypt; Plutarch's dates and the dedicatee Clea; Manetho and Hecataeus as sources; Plutarch's own statement about Typhon as disorder and Osiris as reason (ch. 49 or thereabouts)."
+
+execution:
+  batch_size: 7
+  items_per_agent: 1
+  output_dir: ./results

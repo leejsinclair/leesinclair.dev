@@ -1,0 +1,59 @@
+fields:
+  source:
+    - name: citation
+      description: "Authors or translator, title, edition, venue or site, date, URL."
+      detail_level: brief
+    - name: evidence_tier
+      description: "Ancient text in named translation, peer-reviewed edition or article, scholarly reference work, museum record, book review, secondary press."
+      detail_level: brief
+    - name: access_status
+      description: "Fully read, partly read, abstract only, paywalled, search snippet only."
+      detail_level: brief
+    - name: exact_quotes
+      description: "Verbatim quotes from the opened source, with chapter, line or page."
+      detail_level: detailed
+    - name: date_and_recency
+      description: "Date of the text or object, and publication date of the edition or study."
+      detail_level: brief
+
+  claims:
+    - name: key_claims
+      description: "What the source says, in its own terms."
+      detail_level: detailed
+    - name: episodes_attested
+      description: "Which episodes of the Osiris story the source contains (birth, reign, murder, chest or coffin, Byblos, search, dismemberment, number of pieces, phallus, conception of Horus, Horus against Seth, judgement), with location."
+      detail_level: detailed
+    - name: dating_and_context
+      description: "How the text or object is dated and where it comes from."
+      detail_level: moderate
+
+  plutarch:
+    - name: plutarch_additions_or_interpretation
+      description: "What Plutarch adds, explains or reinterprets (Greek names, Typhon, Platonic reading, euhemerism, Stoic allegory), with chapter numbers."
+      detail_level: moderate
+    - name: native_parallel_or_gap
+      description: "For each Plutarch episode covered, whether an Egyptian source has it, and how close the match is."
+      detail_level: moderate
+    - name: relevance_to_angle
+      description: "How it supports or complicates the reading that Egypt's central myth reaches us mainly through a Greek, and that new papyri are confirming parts of it."
+      detail_level: moderate
+
+    - name: genre_and_function
+      description: "Hymn, ritual or liturgical text, funerary text, magical historiola, romance or novel, history, philosophical treatise. Say what that genre can and cannot prove."
+      detail_level: brief
+    - name: numeric_variants
+      description: "Counts that differ by source (pieces of the body 14, 16, 26, 42; 72 conspirators; days), with location."
+      detail_level: brief
+
+  caveats:
+    - name: limitations_stated
+      description: "Limits the authors state, quoted where possible."
+      detail_level: moderate
+    - name: source_discrepancies
+      description: "Conflicts between sources (number of pieces, dates, translations, readings of fragmentary text)."
+      detail_level: moderate
+    - name: verification_status
+      description: "Per claim: checked against a primary source actually opened, or not. [uncertain] if not."
+      detail_level: moderate
+
+  uncertain: []
