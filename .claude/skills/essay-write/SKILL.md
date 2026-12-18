@@ -34,22 +34,25 @@ notes go in the pull request and the final report.
 
 4. **Humanize.** Run the `humanizer` skill over the draft and apply the Content style
    rules in `CLAUDE.md` (no em dashes). Do not change facts, figures or quotes.
-5. **Review.** Run the `essay-review` skill on the file, edited in place. Where it would
+5. **Outside read.** Run the `essay-readability` skill: Gemini critiques and re-edits the
+   draft in the browser, and its structure and cuts are merged back without changing facts.
+   If the browser or Gemini is unavailable, skip it and note that.
+6. **Review.** Run the `essay-review` skill on the file, edited in place. Where it would
    flag a passage and ask, leave the passage in and note it. Then have the
    `content-integrity-reviewer` agent check the piece against the research report, and fix
    what it finds: overclaims, figures that do not match their source, and a dek or TL;DR
    that no longer matches the body.
-6. **Site wiring and checks.** Follow the `essay-add` skill from its homepage-card step
+7. **Site wiring and checks.** Follow the `essay-add` skill from its homepage-card step
    onward: no hand-written card, move the research folder into `research/`, run
    `npm run check` and `npm run build`, and open the new page and the homepage in a real
    browser (or say plainly that no browser check was done). In `article_ideas.md`, strike
    through the idea and add "Written up <date> as <title>" with the file path, the way
    earlier entries do.
-7. **Publish.** Run the `pr-create` skill with exactly the new piece, its research folder
+8. **Publish.** Run the `pr-create` skill with exactly the new piece, its research folder
    and the `article_ideas.md` change, leaving any other work in the tree alone. The pull
    request body lists the sources opened, the defaults taken in step 2, anything noted in
-   step 5, and whether the browser check happened. Do not merge.
-8. **Report.** The pull request URL, the file path, the word count, and the same notes.
+   steps 5 and 6, and whether the browser check happened. Do not merge.
+9. **Report.** The pull request URL, the file path, the word count, and the same notes.
 
 If a step fails in a way you cannot fix (the research finds no primary source that can be
 verified, or the build will not pass), stop there. Leave the work uncommitted, open no pull

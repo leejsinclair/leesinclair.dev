@@ -32,6 +32,9 @@ trending discussions, append brief article ideas to `article_ideas.md`. Always r
      - `hbr.org` (URLs carry `/2026/11/`). Most articles are paywalled, so a figure from HBR
        needs the full text before it is logged, and sponsored pages (`/sponsored/`) are
        vendor content.
+     - `knowledge.wharton.upenn.edu` (Knowledge at Wharton) and `ccl.org` (the Center for
+       Creative Leadership's Leading Effectively articles) for research-backed management
+       pieces. Follow a reported finding to the study before logging it.
      - `sloanreview.mit.edu` (MIT Sloan Management Review). One of its pages said it would
        cease publishing on 30 November 2026, so check before relying on it for new items;
        the archive is still useful for research-backed pieces.
@@ -48,6 +51,9 @@ trending discussions, append brief article ideas to `article_ideas.md`. Always r
        `charity.wtf` (Charity Majors), `martinfowler.com` (dated "Fragments" posts) and
        `highscalability.com` (architecture breakdowns). These post irregularly, so they
        will often have nothing new.
+     - Background, not news: `staffeng.com/guides`, `rework.withgoogle.com` (managers) and
+       `dora.dev/capabilities/transformational-leadership` are undated reference material.
+       Use them to check or deepen an angle found elsewhere; do not log one as a new idea.
      - `arxiv.org` with a query like "arxiv 2610 software engineering developers study" (2610
        is October 2026, 2611 is November, and so on) or "psychological safety", "code
        review", "documentation", "architecture decision records", "hiring" for non-AI angles.

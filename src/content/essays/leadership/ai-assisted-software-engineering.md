@@ -7,7 +7,7 @@ tldr:
   points:
     - "A 2025 randomised trial found developers using AI tools took 19% longer on real tasks, despite believing afterwards they'd been 20% faster."
     - "A longitudinal study found time shifting from creation towards verification, plus negative developer experience nearly doubling (14% to 27%) even as perceived productivity stayed high."
-    - "In Anthropic's 2026 trial of 52 engineers, those who delegated passively to AI scored worst on comprehension, while those who asked questions and checked their own reasoning scored close to the unassisted group. The difference is coachable."
+    - "In Anthropic's 2026 trial of 52 engineers, the AI-assisted group learned less. Within it, the few who asked for explanations scored far higher than those who handed the work over, a habit worth coaching even though the groups were small."
     - "Leaders should measure local time savings before reinvesting them, and track capability and wellbeing alongside delivery speed, not instead of it."
 references:
   - "Ahmad, M. O. (2026). Comprehension debt in GenAI-assisted software engineering projects. 30th International Conference on Evaluation and Assessment in Software Engineering (EASE 2026), Glasgow. arXiv:2604.13277."
@@ -20,6 +20,7 @@ references:
   - "Larson, W. (2019). An Elegant Puzzle: Systems of Engineering Management. Stripe Press."
   - "LeadDev (2026). Code maintainability plummets in the AI coding era, summarising GitClear/GitKraken research and DORA reporting. leaddev.com/ai/code-maintainability-plummets-in-the-ai-coding-era"
   - "Kimura, N. (2026). Review of When Help Hurts: Verification Load and Fatigue with AI Coding Assistants, CHI 2026. ACM DL: doi.org/10.1145/3772318.3791176"
+  - "Shen, J. H., & Tamkin, A. (2026). How AI Impacts Skill Formation. arXiv:2601.20245 (v3, November 2026)."
   - "Vella, A., & Blincoe, K. (2026). The Impact of AI Coding Assistants on Software Engineering: A Longitudinal Study. arXiv:2605.23135."
   - "Vella, A. (2026). The Middle Loop. annievella.com/posts/the-middle-loop/"
 ---
@@ -122,9 +123,9 @@ Engineers have always built intuition by trying something, watching it fail, deb
 
 ### Direct Evidence: Skill Formation Under AI Assistance
 
-Anthropic's 2026 randomised controlled trial on AI and skill formation had 52 software engineers learn a new library, split between AI-assisted and unassisted conditions. Both groups completed the task in similar time, but the AI-assisted group scored **15.4 percentage points lower on a follow-up comprehension quiz** (4.15 of 27 points; the paper's first version reported 17), with the largest gaps in debugging and smaller but still significant drops in conceptual understanding.
+Anthropic's 2026 randomised controlled trial on AI and skill formation had 52 software engineers learn a new library, split between AI-assisted and unassisted conditions. Both groups completed the task in similar time, but the AI-assisted group scored **15.4 percentage points lower on a follow-up comprehension quiz** (4.15 of 27 points; the paper's first version reported 17). An exploratory breakdown, not tested for significance, put the widest gap on debugging questions.
 
-The effect depended on _how_ AI was used. Participants who asked conceptual questions and used AI to check their own reasoning scored close to the unassisted group. Those who passively delegated ("just make it work") scored worst. Academic work on this same phenomenon has begun calling it **comprehension debt** (Ahmad, 2026).
+How people used the AI seemed to matter. Within the AI group, participants who asked conceptual questions or requested explanations scored far higher than those who handed the coding over. Those groups had between two and seven people each, and the authors draw no causal link. Academic work on this same phenomenon has begun calling it **comprehension debt** (Ahmad, 2026).
 
 That changes the leadership takeaway: the risk lies in _passive_ AI use.
 
@@ -219,6 +220,6 @@ Stability earns its own row. DORA's 2024 report estimated that every 25% rise in
 - **Focus on system constraints.** Treat any real velocity gains as capacity to reinvest in architecture, testing, slack, and capability. They are not a mandate for more output.
 - **Elevate the middle loop.** Explicitly teach and evaluate prompt intent, context boundary definition, and output verification as core engineering competencies.
 - **Protect engineering mastery.** Ensure senior engineers mentor juniors through complex problem-solving rather than delegating foundational understanding entirely to automated tools.
-- **Design for active, not passive, AI use.** In Anthropic's trial, comprehension held up when engineers interrogated AI output and dropped when they accepted it passively. That distinction is coachable, and worth making explicit in onboarding and review norms.
+- **Design for active, not passive, AI use.** In Anthropic's trial, the few engineers who questioned the AI and asked it to explain scored far higher than those who delegated. The groups were small, but the habit costs nothing to encourage, so make it explicit in onboarding and review norms.
 
 > AI should make the organisation more capable, not merely more output-dense, and leadership shouldn't take the "more output" part on faith either.

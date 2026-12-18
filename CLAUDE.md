@@ -48,6 +48,7 @@ way. In working order:
 | Writing an essay from an idea, end to end | `/essay-write` (research, draft, humanize, review, pull request) |
 | Putting an essay you wrote on the site  | `/essay-add`                                             |
 | Tightening an essay already on the site | `/essay-review`, and `/humanizer` for AI writing tells   |
+| Outside readability edit from Gemini    | `/essay-readability` (browser; `/essay-write` runs it)    |
 | Building a non-trivial feature          | `/speckit-*` (see below)                                 |
 | Sending work for review                 | `/pr-create`                                             |
 
