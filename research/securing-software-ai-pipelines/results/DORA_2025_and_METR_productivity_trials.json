@@ -1,0 +1,138 @@
+{
+  "name": "Two pieces of delivery evidence. (1) DORA '2025 State of AI-assisted Software Development' report (DORA's annual report, formerly titled 'Accelerate State of DevOps'; the 2025 edition is the first renamed around AI). Current PDF is stamped v. 2025.2; the initial release was v. 2025.1 and a printed edition is v. 2025.2.p. (2) METR, 'Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity' (arXiv 2507.09089), plus METR's follow-up post 'We are Changing our Developer Productivity Experiment Design' (24 February 2026).",
+  "owner_or_author": "DORA: DORA research programme at Google Cloud (report authors are Google Cloud researchers; the report lists platinum, gold and research-partner sponsors on its inside cover, shown as logos and not read as text). METR 2025 trial: Joel Becker, Nate Rush, Elizabeth Barnes, David Rein (METR, a research non-profit). METR 2026 update: Joel Becker, Nate Rush, Tom Cunningham, David Rein, Khalid Mahamud (METR).",
+  "date": "DORA: survey fielded 13 June to 21 July 2025; report released September 2025 (v. 2025.1); errata page last updated 24 November 2025 listing v. 2025.2 and v. 2025.2.p. METR trial: tasks done February to June 2025 (mostly February and March); blog post 10 July 2025; arXiv v1 12 July 2025, v2 25 July 2025. METR update: experiment started August 2025 (public data runs 12 August 2025 to 23 February 2026); post dated 24 February 2026.",
+  "item_type": "Study. DORA is a cross-sectional survey study with Bayesian regression modelling; METR 2025 is a randomised controlled trial; METR 2026 is an interim update on an abandoned follow-up trial.",
+  "status_and_date_last_verified": "Checked 19 December 2026. DORA 2025: current English PDF at services.google.com is stamped 'v. 2025.2' on every page; dora.dev errata page lists v. 2025.1, v. 2025.2 and v. 2025.2.p. METR 2025: arXiv v2 is current, no journal reference listed; METR has marked the 2025 blog post as out of date (per earlier verified research, 12 October 2026). METR February 2026 post: live, no revision notes shown; no redesigned METR productivity RCT found as of 12 October 2026 (earlier research, not rechecked today).",
+  "mechanism": "DORA: online survey of technology professionals plus more than 100 hours of qualitative interviews. AI adoption is a latent factor (the errata describe 'ai_adoption' as a factor made of three indicators); outcomes such as software delivery throughput and instability are self-reported. Relationships are estimated with Bayesian regression guided by an explicit causal diagram (DAG) and reported as standardised estimates with 89% credible intervals. Throughput in 2025 is measured by lead time for changes, deployment frequency and failed deployment recovery time; instability by change fail rate and rework rate. The report says it speaks 'in terms of comparisons', not effects. METR 2025: 16 experienced open-source maintainers supplied 246 real issues from their own repositories; each issue was randomly assigned to AI-allowed (any tool, mainly Cursor Pro with Claude 3.5/3.7 Sonnet) or AI-disallowed; outcome is self-reported implementation time including post-review work, cross-checked with screen recordings, with developers' own pre-task time forecasts as a control. METR 2026: same task-level randomisation with 57 developers on 143 repos and 800+ tasks at $50/hour; METR judged the estimate unreliable because developers selected out of the no-AI condition.",
+  "pipeline_position": "Delivery outcomes rather than a pipeline stage. DORA measures the commit-to-production path (lead time, deployment frequency, change fail rate, rework, recovery). METR measures developer time per issue in the IDE through to merged pull request, including time after review.",
+  "models_used": "DORA: no specific models; respondents' general AI use. METR 2025: 'primarily Cursor Pro with Claude 3.5/3.7 Sonnet'; labelled recordings show Claude 3.7 Sonnet (with and without thinking), Claude 3.5 Sonnet, GPT-4o, Gemini 2.5 Pro and o1. METR 2026: late-2025 agentic tools 'such as Claude Code and Codex'.",
+  "agent_permissions_and_tokens": "Not applicable. Neither study examines credentials, token scopes or agent permissions.",
+  "untrusted_input_exposure": "Not applicable. Neither study measures exposure of AI tools to attacker-controlled text.",
+  "human_in_the_loop_point": "METR: developers reviewed and cleaned AI output themselves and their pull requests went through normal repository review (time after review was counted). DORA: not specific; the report recommends training teams to 'critically guide, evaluate, and validate AI-generated work'.",
+  "what_it_catches_or_causes": "Neither study measures security vulnerabilities. DORA reports AI adoption is associated with higher software delivery instability (change fail rate and rework rate), which is the nearest proxy for defects reaching production. It also reports that 30% of respondents have little or no trust in AI-generated code. METR reports a slowdown for experienced developers on mature repositories in early 2025 and a perception gap: developers believed they were faster when they were slower.",
+  "measured_results": "DORA 2025 (v. 2025.2): 'a total of 4,867 respondents answered our survey' (p. 103), rounded to 'nearly 5,000' elsewhere. 90% of respondents use AI at work; more than 80% believe it has increased their productivity; 30% report 'a little' (23%) or 'no trust at all' (7%) in the quality of AI-generated output, and 24% report 'a great deal' or 'a lot' of trust (pp. 4, 31). Direction of relationships with AI adoption (pp. 4, 39-43): positive with software delivery throughput ('a key shift from last year'), positive with product performance, valuable work, code quality, individual effectiveness, team and organisational performance; positive with software delivery instability (an undesirable direction); no relationship with friction or burnout. Effect sizes for throughput and instability are shown only graphically (Figure 1, standardised, 89% credible intervals, axis -0.05 to 0.20) and were not read as numbers. The report found 'no evidence' that AI adoption weakens the harm of instability on product performance and burnout (p. 41). For comparison it restates DORA 2024: 'an estimated 1.5% reduction in software delivery throughput and an estimated 7.2% increase in software delivery instability for every 25% increase in AI adoption' (p. 35). Separately, a quality internal platform is associated with 'a small but credible increase in software delivery instability'. METR 2025: AI allowed increased completion time by 19% (95% interval +2% to +39%, as worded in METR's 2026 post) on 246 issues (136 AI-allowed, 110 AI-disallowed); developers forecast a 24% reduction beforehand and estimated a 20% reduction afterwards; economics experts forecast 39% and ML experts 38% reductions; raw unadjusted difference 34%. Developers accepted fewer than 44% of AI generations and spent about 9% of time reviewing and cleaning AI output. METR 2026 (data August 2025 to February 2026): returning developers (n=10) -18%, interval -38% to +9%; new developers (n=47) -4%, interval -15% to +9% (negative means less time with AI; both intervals include zero). 30% to 50% of surveyed developers withheld some tasks because they did not want to do them without AI.",
+  "benchmark_used": "DORA: the 2025 DORA survey (4,867 respondents) and interviews. METR 2025: 246 real issues from 16 developers' own mature open-source repositories (average 23,000 stars, 1.1 million lines of code). METR 2026: 800+ tasks across 143 repositories from 57 developers; public dataset at github.com/METR/Measuring-Late-2025-AI-on-OSS-Devs.",
+  "disclosure_and_fix_status": "Not applicable (no vulnerabilities or incidents). Corrections: DORA errata list typo, figure caption and label fixes between v. 2025.1 and v. 2025.2 (including 'stabilty' corrected to 'instability' on p. 70/71 and the ai_adoption factor description on p. 115); none changes a headline finding as listed. METR: arXiv v2 changed the factor count (abstract says 20, v2 body says 21) and added a footnote on a second experienced Cursor user.",
+  "provenance_and_attestation_support": "Not applicable.",
+  "added_latency": "METR 2025: AI allowed added 19% to completion time for experienced maintainers on mature repositories (early-2025 tools); about 4% of AI-allowed time was spent waiting on generations. METR 2026: no reliable estimate; point estimates suggest less time with AI but intervals include zero. DORA: does not measure latency directly; AI adoption is associated with higher throughput (shorter lead time, more frequent deployment, faster recovery, combined).",
+  "false_positive_or_noise_rate": "Not measured as such. Nearest proxies: METR 2025 developers accepted fewer than 44% of AI generations; DORA reports 30% of respondents with little or no trust in AI-generated code quality.",
+  "true_positive_suppression_risk": "Not applicable.",
+  "fix_acceptance_rate": "METR 2025: developers accepted fewer than 44% of AI generations (Appendix C.1.4). DORA: not measured.",
+  "blocking_vs_advisory": "Not applicable.",
+  "default_enablement_and_licence": "Not applicable. METR provided Cursor Pro subscriptions to 13 developers in 2025. DORA report is free to download.",
+  "maintainer_or_reviewer_load": "METR 2025: about 9% of AI-allowed time went to reviewing and cleaning AI output; AI-allowed issues had 47% more lines of code per forecast hour (possible scope creep, rated unclear by the authors). METR 2026: output quality differed between arms (code quality, documentation, tests) and some developers did not finish AI-disallowed tasks. DORA: AI adoption associated with higher rework rate and change fail rate (instability), and no reduction in friction or burnout.",
+  "friction_or_speedup_evidence": "The two sources point in different directions and measure different things. DORA 2025 (self-reported, cross-sectional, mid-2025): AI adoption now goes with higher delivery throughput, reversing 2024, but still with higher instability, and DORA found no evidence that faster delivery offsets the harm of that instability. METR 2025 (randomised, early-2025 tools, expert maintainers on large repositories): 19% slower with AI while believing they were 20% faster. METR 2026 (randomised but heavily self-selected, late-2025 agentic tools): point estimates of 18% and 4% less time with AI, both intervals including zero; METR believes developers are 'likely' more sped up in early 2026 but calls its data 'only very weak evidence for the size of this increase'. For a security-versus-delivery trade-off, the defensible reading is: AI speed gains are plausible but unproven by controlled trial for current tools, while the survey evidence links AI adoption to more failed changes and rework.",
+  "new_attack_surface": "Not assessed by either study. DORA's instability finding (more failed deployments and unplanned rework associated with AI adoption) is consistent with, but does not demonstrate, more defects reaching production. [uncertain]",
+  "failure_modes": "DORA: localised productivity gains 'often lost to downstream chaos' where platforms, workflows and team alignment are weak; AI turns up 'at the keyboard' while instability, friction and burnout sit in the wider system. METR 2025 factors judged likely to contribute to slowdown: over-optimism about AI usefulness, high developer familiarity with repositories, large and complex repositories, low AI reliability, implicit repository context AI lacks. METR 2026 measurement failures: developers selecting out of the no-AI arm, task withholding, unreliable timing when several agents run in parallel, quality differences between arms.",
+  "over_trust": "METR 2025 is the clearest evidence: developers who were 19% slower estimated AI had reduced their completion time by 20%, and experts forecast 38% to 39% reductions. DORA reports the opposite tendency in part of its sample: 30% report little or no trust in AI-generated code, which DORA frames as healthy 'trust but verify' scepticism, while more than 80% believe AI increased their productivity.",
+  "low_friction_mitigations": "DORA recommendations (not trial-tested): strong delivery pipeline and technical practices, a quality internal platform, a clear and communicated AI policy (shown to moderate AI's relationship with throughput, Figure 34), working in small batches and value stream management, and training teams to evaluate and validate AI output rather than simply encouraging usage. From METR: do not rely on developer self-reports of speedup; measure outcomes against units of work defined before AI is applied.",
+  "primary_source": "DORA, '2025 State of AI-assisted Software Development', v. 2025.2 PDF: https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf (errata: https://dora.dev/research/2025/errata). METR 2025: https://arxiv.org/abs/2507.09089 and https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/. METR 2026: https://metr.org/blog/2026-02-24-uplift-update/.",
+  "access_status": "DORA: full PDF (v. 2025.2, 142 pages) downloaded and text extracted on 19 December 2026; executive summary, outcomes chapter (pp. 33-43), metric definitions (p. 13), trust (p. 31), demographics (p. 103) and methodology read. Figures read only as text labels, so standardised effect sizes in Figure 1 were not read numerically. Errata page read via summary. METR 2025: fully read in earlier project research (research/ai-productivity-control-group/, 12 October 2026); arXiv abstract page reopened today. METR 2026: fully read earlier; reopened today and key sentences re-quoted.",
+  "method": "DORA: cross-sectional online survey (13 June to 21 July 2025) plus more than 100 hours of qualitative data; latent-factor measurement; Bayesian regression with a stated causal DAG and adjustment set; 89% credible intervals; the report explicitly frames results as comparisons rather than effects because the data are a single snapshot. METR 2025: within-developer, task-level randomised controlled trial; log-linear regression of implementation time on AI-allowed with developer forecast as covariate; 95% intervals with HC3 standard errors; robustness checks and 143 hours of labelled screen recordings. METR 2026: same design repeated August 2025 onwards with lower pay; abandoned as unreliable due to selection; supplemented with participant surveys and interviews.",
+  "sample_size": "DORA 2025: 4,867 survey respondents ('nearly 5,000'), plus more than 100 hours of qualitative data. METR 2025: 16 developers, 246 issues (136 AI-allowed, 110 AI-disallowed). METR 2026: 57 developers (10 returning, 47 new), 143 repositories, 800+ tasks.",
+  "independent_or_vendor": "DORA: run by Google Cloud, which sells AI coding and platform products, with industry sponsors; vendor-run research with an incentive to show AI pays off when organisations invest in platforms and capabilities, though it reports unfavourable findings (instability, no burnout or friction benefit). METR: independent research non-profit with no declared commercial interest in coding tools; its stated interest is AI R&D acceleration; the 2025 authors say they expected to see a speedup.",
+  "exact_quotes": [
+    {
+      "quote": "AI adoption now improves software delivery throughput, a key shift from last year. However, it still increases delivery instability. This suggests that while teams are adapting for speed, their underlying systems have not yet evolved to safely manage AI-accelerated development.",
+      "location": "DORA 2025 v. 2025.2, Executive summary, Key findings, p. 4"
+    },
+    {
+      "quote": "Drawing on qualitative data and a global survey conducted between June 13 and July 21, 2025",
+      "location": "DORA 2025 v. 2025.2, Executive summary, Key findings, p. 4"
+    },
+    {
+      "quote": "The majority of survey respondents (90%) use AI as part of their work and believe (more than 80%) it has increased their productivity. Yet a notable portion (30%) currently report little to no trust in the code generated by AI",
+      "location": "DORA 2025 v. 2025.2, Executive summary, p. 4"
+    },
+    {
+      "quote": "This year, a total of 4,867 respondents answered our survey",
+      "location": "DORA 2025 v. 2025.2, Demographics and firmographics, p. 103"
+    },
+    {
+      "quote": "Yet our data shows AI adoption not only fails to fix instability, it is currently associated with increasing instability.",
+      "location": "DORA 2025 v. 2025.2, Exploring AI's relationship to key outcomes, Software delivery instability, p. 41"
+    },
+    {
+      "quote": "We found no evidence of such a moderating effect. On the contrary, instability still has significant detrimental effects on crucial outcomes like product performance and burnout, which can ultimately negate any perceived gains in throughput.",
+      "location": "DORA 2025 v. 2025.2, p. 41"
+    },
+    {
+      "quote": "AI's relationship with software delivery throughput has turned from negative to positive",
+      "location": "DORA 2025 v. 2025.2, Changes in last year's patterns suggest adaptation, p. 42"
+    },
+    {
+      "quote": "The same 2024 DORA research found an estimated 1.5% reduction in software delivery throughput and an estimated 7.2% increase in software delivery instability for every 25% increase in AI adoption.",
+      "location": "DORA 2025 v. 2025.2, p. 35"
+    },
+    {
+      "quote": "Last year, we spoke in terms of \"effects\". This year, however, we will speak in terms of comparisons.",
+      "location": "DORA 2025 v. 2025.2, footnote 20 to the outcomes chapter, p. 48"
+    },
+    {
+      "quote": "DORA uses two factors to measure software delivery instability: Change fail rate ... Rework rate",
+      "location": "DORA 2025 v. 2025.2, Understanding your software delivery performance, p. 13"
+    },
+    {
+      "quote": "Surprisingly, we find that allowing AI actually increases completion time by 19%--AI tooling slowed developers down.",
+      "location": "METR, arXiv 2507.09089, Abstract (reopened 19 December 2026)"
+    },
+    {
+      "quote": "Before starting tasks, developers forecast that allowing AI will reduce completion time by 24%. After completing the study, developers estimate that allowing AI reduced completion time by 20%.",
+      "location": "METR, arXiv 2507.09089 v2, Abstract (verified in earlier project research)"
+    },
+    {
+      "quote": "We caution readers against overgeneralizing on the basis of our results.",
+      "location": "METR, arXiv 2507.09089 v2, Section 4.1 Key Caveats (verified in earlier project research)"
+    },
+    {
+      "quote": "Our early 2025 study found the use of AI causes tasks to take 19% longer, with a confidence interval between +2% and +39%.",
+      "location": "METR, 'We are Changing our Developer Productivity Experiment Design', 24 February 2026, intro (reopened 19 December 2026)"
+    },
+    {
+      "quote": "Among newly-recruited developers the estimated speedup is -4%, with a confidence interval between -15% and +9%.",
+      "location": "METR, 24 February 2026, intro (reopened 19 December 2026)"
+    },
+    {
+      "quote": "For the subset of the original developers who participated in the later study, we now estimate a speedup of -18% with a confidence interval between -38% and +9%.",
+      "location": "METR, 24 February 2026, intro (verified in earlier project research)"
+    },
+    {
+      "quote": "we have observed a significant increase in developers choosing not to participate in the study because they do not wish to work without AI, which likely biases downwards our estimate of AI-assisted speedup.",
+      "location": "METR, 24 February 2026, intro (verified in earlier project research)"
+    },
+    {
+      "quote": "we believe it is likely that developers are more sped up from AI tools now — in early 2026 — compared to our estimates from early 2025. However, because of the selection effects in our experiment, our data is only very weak evidence for the size of this increase.",
+      "location": "METR, 24 February 2026, intro (verified in earlier project research)"
+    },
+    {
+      "quote": "We have data from 57 developers, across 143 repos, and 800+ tasks.",
+      "location": "METR, 24 February 2026 (reopened 19 December 2026)"
+    }
+  ],
+  "standards_mapping": "No direct OWASP, SSDF or SLSA mapping. DORA's instability measures (change fail rate, rework rate, failed deployment recovery time) relate loosely to SSDF RV (respond to vulnerabilities) and PW (produce well-secured software) outcomes, but DORA does not measure security. [uncertain]",
+  "urls": [
+    "https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf",
+    "https://dora.dev/research/2025/errata",
+    "https://research.google/pubs/dora-2025-state-of-ai-assisted-software-development-report/",
+    "https://arxiv.org/abs/2507.09089",
+    "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+    "https://metr.org/blog/2026-02-24-uplift-update/",
+    "https://github.com/METR/Measuring-Late-2025-AI-on-OSS-Devs",
+    "research/ai-productivity-control-group/results/METR_2025_randomised_trial.json (earlier verified project research)",
+    "research/ai-productivity-control-group/results/METR_February_2026_experiment_design_update.json (earlier verified project research)"
+  ],
+  "stack_layer": "Not layer-specific: delivery performance overall.",
+  "cve_handling": "[uncertain] Not researched: field added on 2026-12-19, after this item was researched.",
+  "time_to_remediate": "[uncertain] Not researched: field added on 2026-12-19, after this item was researched.",
+  "patch_correctness_and_regression_risk": "[uncertain] Not researched: field added on 2026-12-19, after this item was researched.",
+  "upgrade_and_breaking_change_handling": "[uncertain] Not researched: field added on 2026-12-19, after this item was researched.",
+  "uncertain": [
+    "new_attack_surface",
+    "standards_mapping",
+    "cve_handling",
+    "time_to_remediate",
+    "patch_correctness_and_regression_risk",
+    "upgrade_and_breaking_change_handling"
+  ]
+}
