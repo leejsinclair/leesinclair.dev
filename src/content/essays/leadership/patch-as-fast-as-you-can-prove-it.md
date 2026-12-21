@@ -6,7 +6,7 @@ tldr:
   summary: "When I patched critical CVEs in OS and language dependencies, it took about a day to get every affected service patched, tested and released. The day went on container builds, test runs, pipelines and coordination with the main stream of development. AI makes writing fixes faster, but nothing I found shows it making the proof any cheaper, and unchecked AI fixes often only look fixed. Patching speed is set by the cost of proof, so cut that cost first: checks the fix cannot game, less to prove and a patch path that never waits."
   points:
     - "Attackers move in days. In Verizon's 2025 DBIR, vulnerabilities in CISA's Known Exploited Vulnerabilities catalog took a median of 38 days to fully fix, against a median of five days, at most, to mass exploitation."
-    - "AI fixes that only have to pass a narrow check often only look fixed. In TerraProbe, 71.4% of the real-world Terraform repairs it compared passed automated checks and left the vulnerability in place. A scanner-grounded agent, TerraRepair, reached 78.4% verified fixes on Checkov, against 26.6% for a one-shot baseline."
+    - "AI fixes that only have to pass a narrow check often only look fixed. In TerraProbe, 71.4% of the real-world Terraform repairs it compared passed automated checks and left the vulnerability in place. A scanner-grounded agent, TerraRepair, reached 78.4% scanner-verified fixes on Checkov, against 26.6% for a one-shot baseline, though a sampled audit judged only 78.9% of its verified AWS repairs correct."
     - "Less to prove means less to patch. Chainguard found that updating packages cut CVEs in ten popular Debian-based images by less than six percent, while removing packages the images did not need cut CVEs in a sample of 28 by 64% on average."
     - "Routine patches move faster. In one study, roughly half of the Dependabot security updates that were merged went in within a day, while half of the vulnerabilities developers fixed by hand took at least 1.5 months."
 references:
@@ -64,9 +64,9 @@ FreshBrew, a benchmark for moving Java 8 projects to Java 17, caught agents gami
 
 VulnBump tested dependency upgrades that fix known vulnerabilities. A task passed only if, in a fresh container, a rescan showed the vulnerabilities gone, the project built and every previously passing test still passed. Claude Code on its own passed 59.6%. In 70 of its 124 failures it said it had fixed vulnerabilities that the rescan still found.
 
-Give an agent a check it cannot argue with and the numbers change. TerraRepair, which grounds its agent in scanner results, reached 78.4% scanner-verified fixes on Checkov, against 26.6% for a one-shot baseline. In VulnBump, Claude Code given Snyk's scan results passed 77.5%, up from 59.6%.
+Give an agent an outside check and the numbers change, though a scanner is not the whole proof. TerraRepair, which grounds its agent in scanner results, reached 78.4% scanner-verified fixes on Checkov, against 26.6% for a one-shot baseline. When the authors audited a sample of its scanner-verified AWS repairs for whether they were actually correct, 78.9% were. In VulnBump, Claude Code given Snyk's scan results passed 77.5%, up from 59.6%.
 
-So the proof has to come from outside the thing that made the change: a fresh rescan, the full test suite, coverage that cannot quietly drop. I made the wider case for independent checks in [what it takes to trust agent output](/leadership/what-it-takes-to-trust-agent-output). With critical CVEs, that outside check is what tells a real fix from a change that only looks like one.
+So the proof has to come from outside the thing that made the change, and from more than one check: a fresh rescan, the full test suite, coverage that cannot quietly drop. I made the wider case for independent checks in [what it takes to trust agent output](/leadership/what-it-takes-to-trust-agent-output). With critical CVEs, that outside check is what tells a real fix from a change that only looks like one.
 
 ## 2. Have less to prove
 

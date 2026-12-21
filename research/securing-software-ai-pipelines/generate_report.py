@@ -107,6 +107,7 @@ def load_results():
     ordered = []
     for item in OUTLINE["items"]:
         if "skipped" in item:
+            files.pop(slugify(item["name"]), None)  # keep dropped research out of the report
             continue
         path = files.pop(slugify(item["name"]), None)
         if path is None:
