@@ -1,0 +1,143 @@
+fields:
+  basic_info:
+    - name: name
+      description: "Current name of the tool, study, incident or framework, plus former names."
+      detail_level: brief
+    - name: owner_or_author
+      description: "Company, authors or body responsible."
+      detail_level: brief
+    - name: date
+      description: "Release, publication or incident date, and data collection window where relevant."
+      detail_level: brief
+    - name: item_type
+      description: "Tool, study, benchmark, incident, framework or guidance."
+      detail_level: brief
+    - name: status_and_date_last_verified
+      description: "Preview, beta, GA, renamed or retired, and the date this was checked."
+      detail_level: brief
+
+  how_it_works:
+    - name: mechanism
+      description: "How it works (or how the attack or failure worked)."
+      detail_level: moderate
+    - name: pipeline_position
+      description: "Where it sits or strikes: IDE, pre-commit, PR, CI, release, runtime."
+      detail_level: brief
+    - name: models_used
+      description: "AI models or techniques involved, if stated."
+      detail_level: brief
+    - name: agent_permissions_and_tokens
+      description: "Credentials and tools the AI component holds (token scope, secrets, write access, network egress)."
+      detail_level: moderate
+    - name: untrusted_input_exposure
+      description: "Whether the AI reads attacker-controllable text (issues, PR bodies, commits, dependency files, MCP tool output)."
+      detail_level: moderate
+    - name: human_in_the_loop_point
+      description: "Where a person must approve (patch, merge, write), if anywhere."
+      detail_level: brief
+
+  security_effect:
+    - name: what_it_catches_or_causes
+      description: "Vulnerability classes caught, or harm caused."
+      detail_level: moderate
+    - name: measured_results
+      description: "Each number with exact wording, unit, comparison group and date (detection rate, fix rate, vulnerability rate, secrets exposed)."
+      detail_level: detailed
+    - name: benchmark_used
+      description: "Benchmark or dataset behind the numbers (OWASP Benchmark, BaxBench, Veracode task set, internal repos)."
+      detail_level: brief
+    - name: disclosure_and_fix_status
+      description: "For incidents and AI-found vulnerabilities: CVE IDs, disclosed vs patched counts, time to patch."
+      detail_level: moderate
+    - name: provenance_and_attestation_support
+      description: "Whether it produces, relies on or defeats SLSA, Sigstore or npm provenance."
+      detail_level: brief
+
+  delivery_impact:
+    - name: added_latency
+      description: "Time added to the developer loop or pipeline."
+      detail_level: brief
+    - name: false_positive_or_noise_rate
+      description: "Measured false-positive or noise rate, and how measured."
+      detail_level: moderate
+    - name: true_positive_suppression_risk
+      description: "How often AI triage or filtering hides real vulnerabilities."
+      detail_level: moderate
+    - name: fix_acceptance_rate
+      description: "Share of AI-proposed fixes developers accept or merge."
+      detail_level: brief
+    - name: blocking_vs_advisory
+      description: "Does it block merges or deploys, or only advise?"
+      detail_level: brief
+    - name: default_enablement_and_licence
+      description: "On by default or opt-in; paid tier required?"
+      detail_level: brief
+    - name: maintainer_or_reviewer_load
+      description: "Effect on human throughput: reports per maintainer, patch backlog, PR size, review time."
+      detail_level: moderate
+    - name: friction_or_speedup_evidence
+      description: "Evidence that it slows or speeds delivery, with source."
+      detail_level: moderate
+
+  risks_and_limits:
+    - name: new_attack_surface
+      description: "New attack surface it creates."
+      detail_level: moderate
+    - name: failure_modes
+      description: "Known ways it fails."
+      detail_level: moderate
+    - name: over_trust
+      description: "Evidence of developers over-trusting its output."
+      detail_level: brief
+    - name: low_friction_mitigations
+      description: "Controls that address the risk with little delivery cost (SHA pinning, scoped tokens, safe outputs)."
+      detail_level: moderate
+
+  evidence_quality:
+    - name: primary_source
+      description: "The primary page or paper, with URL."
+      detail_level: brief
+    - name: access_status
+      description: "Fully read, abstract only, paywalled, or search snippet only."
+      detail_level: brief
+    - name: method
+      description: "How the evidence was produced."
+      detail_level: moderate
+    - name: sample_size
+      description: "Sample size and unit (developers, PRs, repos, tasks, incidents)."
+      detail_level: brief
+    - name: independent_or_vendor
+      description: "Independent, academic, government, or vendor-reported, and the vendor's incentive."
+      detail_level: brief
+    - name: exact_quotes
+      description: "Verbatim quotes from the opened source, with location."
+      detail_level: detailed
+
+  framing:
+    - name: standards_mapping
+      description: "OWASP LLM or Agentic Top 10 IDs, SSDF practices or SLSA levels it addresses or violates."
+      detail_level: brief
+
+  patching_and_remediation:
+    - name: stack_layer
+      description: "Layers it concerns: infrastructure/IaC and cloud, network and edge devices, OS and container images, libraries and dependencies, language runtime and framework, application code."
+      detail_level: brief
+    - name: cve_handling
+      description: "How CVEs are identified, prioritised (KEV, EPSS, CVSS, reachability, VEX) and resolved, or how the item affects that."
+      detail_level: moderate
+    - name: time_to_remediate
+      description: "Measured time from disclosure or detection to fix deployed, with unit, population and date."
+      detail_level: moderate
+    - name: patch_correctness_and_regression_risk
+      description: "How often fixes are correct, break builds or tests, or regress behaviour; how correctness was checked."
+      detail_level: moderate
+    - name: upgrade_and_breaking_change_handling
+      description: "How it handles breaking changes when upgrading versions (libraries, runtimes, base images), and what human effort remains."
+      detail_level: moderate
+
+  sources:
+    - name: urls
+      description: "All sources consulted, primary first."
+      detail_level: brief
+
+uncertain: []
