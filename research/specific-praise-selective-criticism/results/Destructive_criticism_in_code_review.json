@@ -1,0 +1,67 @@
+{
+  "name": "Gunawardena et al. 2022, 'Destructive Criticism in Software Code Review Impacts Inclusion', compared with Baron 1988",
+  "authors": "Sanuri Dananja Gunawardena, Peter Devine, Isabelle Beaumont, Lola Piper Garden and Kelly Blincoe (University of Auckland); Emerson Murphy-Hill (Google). Comparison study: Robert A. Baron (Rensselaer Polytechnic Institute).",
+  "date_and_venue": "Proceedings of the ACM on Human-Computer Interaction, vol. 6, CSCW2, November 2022, 29 pages, DOI 10.1145/3555183. Baron: Journal of Applied Psychology, vol. 73, no. 2, 1988, pp. 199-207, DOI 10.1037/0021-9010.73.2.199.",
+  "source_type": "Peer-reviewed study: online questionnaire with a randomised vignette experiment inside it. Baron 1988 is a peer-reviewed article reporting two laboratory studies and one workplace survey.",
+  "funding_or_interest": "Supported by a Google Faculty Research Award to Kelly Blincoe, and one author worked at Google. The paper studies developers in general, not Google staff. Baron's funding was not seen.",
+  "summary": "Developers imagined receiving a code review comment. Each saw one constructive comment (specific and considerate) and one destructive comment (nonspecific and inconsiderate). They rated the destructive comment as much less appropriate, less valid and less likely to improve the code, and expected to be in a worse mood and less motivated, above all to work with that reviewer again. Vague negative comments were common in the past year; rude ones were less so. Women objected more than men to destructive comments. The study bundles vagueness with rudeness, so it cannot say how much harm comes from vagueness alone. Baron found a similar pattern with students in 1988: destructive criticism led to more anger and tension, lower goals and lower self-efficacy.",
+  "key_figures": [
+    "Sample: 93 people (43 women, 43 men, 3 non-binary, 4 undisclosed). 76 professionals and 19 students, with 6 in both groups. Median experience 5 years, mean 7.6.",
+    "Ratings run from -2 to +2, destructive against constructive, all p<0.001. Would help improve the code: -0.47 vs 1.34 (d = -1.48). Valid: 0.43 vs 1.41 (d = -0.89). Appropriate: -1.25 vs 1.35 (d = -2.65).",
+    "Expected motivation, same scale, all p<0.001. The task: -0.13 vs 1.11 (d = -1.25). The project: -0.30 vs 1.16 (d = -1.58). Working with that developer: -1.16 vs 1.14 (d = -2.39), the largest motivation effect.",
+    "Expected negative mood: 84 of 89 people after destructive criticism, 18 of 89 after constructive criticism (p<0.001).",
+    "Received at least once in the past year, among 87 people who get code review feedback: nonspecific negative feedback 48 (55%), inconsiderate negative feedback 19 (22%).",
+    "Admitted giving at least once in the past year: nonspecific 23 of 86 (27%), inconsiderate 1 person.",
+    "Written replies: 50 asked for more information, 41 of them in reply to the destructive comment. 50 agreed with the criticism, 42 of them in reply to the constructive comment.",
+    "Gender, mean ratings: destructive comment is appropriate, women -1.55, men -0.95. 'I don't mind getting inconsiderate feedback as long as the feedback helps to improve the code quality', women -0.98, men -0.05. Both differences significant in the regressions. No significant difference between women and men in how often they received either type.",
+    "When writing reviews, 67 of 88 (76%) said code quality and avoiding a negative reaction matter equally; 20 of 88 (23%) put code quality first.",
+    "Baron 1988 (abstract): Study 1, 83 undergraduates; Study 2, 106 undergraduates; Study 3, 108 employees of a large food-processing company. No effect sizes seen."
+  ],
+  "exact_quotes": [
+    "'negative feedback that is both nonspecific and inconsiderate' (definition of destructive criticism, credited to Baron; Gunawardena et al., Section 1)",
+    "'more than half of respondents having received nonspecific negative feedback and nearly a quarter having received inconsiderate negative feedback in the past year' (abstract)",
+    "Destructive example: 'This is seriously obtuse'. Constructive example: 'You don't need to protect instanceOf against null pointers' (Section 3.1.2)",
+    "Survey examples: nonspecific, 'This is a hack'; inconsiderate, 'You have to be stupid to do this' (Section 3.1.3)",
+    "Participant: 'Negative is alright - but not both negative and nonspecific. It doesn't help either party.' (Section 4.1.4)",
+    "Participant: 'it should be communicated in a considerate way and the reviewer should explain why the code is bad so that the person can learn' (Section 4.1.4)",
+    "Participant who disagrees: ''this is a hack' is not negative at all in my books' (Section 4.1.4)",
+    "'we do not know if our results will hold in more realistic settings' (Section 5.1)",
+    "Baron's constructive criticism: 'feedback that was specific, considerate, and did not attribute poor performance to internal causes' (1988 abstract)"
+  ],
+  "method_and_sample": "Gunawardena et al.: anonymous online questionnaire, open for two months, 93 complete responses. Counts are people unless stated. Recruited by convenience sampling through social media, meetup groups and a University of Auckland software engineering student community. Each person read two scenarios with real open source code. One carried a constructive comment and one a destructive comment, both based on real review comments, with the assignment randomised. They rated each and could write a reply. Separate questions covered past experience, opinions and demographics. Group differences were tested with regression. Baron: Studies 1 and 2 gave undergraduates constructive or destructive criticism of work they had done, and Study 2 also had a no-feedback group; Study 3 asked employees to rate 14 possible causes of conflict.",
+  "feedback_type": "Written code review comments, imagined in the vignettes and recalled in the frequency questions. Not a manager's performance review. Baron: criticism of students' work on lab tasks.",
+  "feedback_direction": "Weaknesses only. Both versions are negative feedback; praise was not tested.",
+  "outcome_measured": "Self-reported and hypothetical: mood, motivation, perceived helpfulness, validity and appropriateness, plus the reply they would write. No change in code, learning or performance was measured. Baron measured anger, tension, intended ways of handling conflict, self-set goals and self-efficacy; the 1988 title names task performance, but the abstract gives no performance result.",
+  "causal_or_associational": "The comparison of the two comment types was randomised, so it is causal for imagined reactions to the package of vague plus rude. It does not separate the two. Gender and frequency results are associational. Baron's Studies 1 and 2 are experiments; Study 3 is a survey of opinion.",
+  "limitations": "Stated by the authors: people imagined their reactions and may overestimate them; results may not hold in real settings; self-selected convenience sample; possible social desirability bias; possible missing confounders such as a code of conduct or sensitivity to criticism; only 3 non-binary participants; signs of poor fit in four of the regression models, including the one for 'appropriate' that shows a gender difference. Other limits: vagueness and rudeness always came together, which matters most for this essay. The constructive comment also differed in both ways. The gender models cover only the destructive comment, so they do not show that women react more strongly to criticism in general. Frequency relies on memory over a year. The reply counts do not add up in the paper (114 in total, but 61 plus 62 by type), so avoid percentages from that section.",
+  "counter_evidence": [
+    "Within the study: some developers preferred blunt comments as easier to act on, and one did not see 'This is a hack' as negative.",
+    "Liu, 'Managing by Feedback' (working paper, 31 October 2026, not peer reviewed) separates tone from content, using about 200 million GitHub review messages and teams that assign reviewers by rule. Toxic feedback cut later code output by 42.9% among those still coding and lowered quality. Non-toxic criticism had no significant effect on quantity and a much smaller negative effect on quality. This suggests rudeness, more than criticism, does the harm.",
+    "The same paper cuts against 'be specific'. Constructive feedback, defined as specific or actionable, led developers to rewrite 49.2% more lines of the reviewed work, but they were 4.6 percentage points less likely to produce new code over the next four weeks and the acceptance rate of new code fell. Positive feedback raised later code quality by 6.4%, and the largest gain came from positive feedback that was not constructive.",
+    "Egelman et al. 2020 surveyed 1,317 developers at one company (Google, according to Gunawardena et al.) and found negative interpersonal review experiences 'relatively rare in practice', but with negative repercussions.",
+    "You et al. 2026 (FSE Companion) used language models to label review threads from 30 open source projects and 45 companies. Harmful comments were rare. Specificity labels were only moderately accurate (best F1 0.67).",
+    "Raver et al. 2012 report, in two experiments, that the effect of destructive criticism on task outcomes depends on how competitive the recipient is."
+  ],
+  "bearing_on_the_claim": "Specific praise: not tested. Selective criticism: qualifies it. The number of faults was not varied, so the study does not contradict raising only one or two. It does show that 'selective' must not become 'vague': the bad comment named no fault the author could fix, and it drew most of the requests for more information. The fair reading is fewer criticisms, each one specific. It is not proof that vagueness alone does harm, because the vague comment was also rude. Giving a reason: not tested; support is limited to participants' remarks and to people replying to ask why. Baron has the same bundling problem.",
+  "applies_to_software_teams": "Yes, directly, for code review comments between developers. It has to be carried over to a manager's written performance review. Baron does not cover software teams.",
+  "manager_implication": "Raise fewer faults, but make each one specific enough to act on, about the work and not the person. If the reader would have to reply 'what do you mean?', the comment is not finished. Expect the cost of a careless comment to fall on the working relationship first. Do not assume you would know: 55% said they had received vague negative comments, but only 27% said they had given any. The two groups are not matched, so this is a hint about self-awareness and not a measure of it.",
+  "urls": [
+    "https://doi.org/10.1145/3555183",
+    "https://storage.googleapis.com/gweb-research2023-media/pubtools/6564.pdf",
+    "https://doi.org/10.1037/0021-9010.73.2.199",
+    "https://jinciliu.github.io/files/JC_Feedback.pdf",
+    "https://doi.org/10.1145/3377811.3380414",
+    "https://doi.org/10.1145/3803437.3805264",
+    "https://kblincoe.github.io/publications/2026_FSE_Multitudes.pdf",
+    "https://doi.org/10.1111/j.1464-0597.2011.00462.x"
+  ],
+  "access_status": [
+    "Gunawardena et al. 2022: author's version read in full, apart from the replication package and the last lines of the conclusion. Figures were read from the text, not the charts.",
+    "Baron 1988: abstract only (OpenAlex). Now confirmed to exist. Statements about its gender results in Gunawardena et al. are a secondary report and are not used here.",
+    "Liu 2026: working paper read in part (abstract, introduction, part of the data section, conclusion). Read the results section before relying on it.",
+    "Egelman et al. 2020: abstract only (OpenAlex); company name from Gunawardena et al.",
+    "You et al. 2026: read in part (abstract, background, methods, part of the results).",
+    "Raver et al. 2012: abstract only (Crossref)."
+  ],
+  "uncertain": []
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Loftus and Tanlu, 'Because of \"Because\": Examining the Use of Causal Language in Relative Performance Feedback'",
+  "authors": "Serena Loftus (Tulane University) and Lloyd J. Tanlu (Northeastern University at publication; Washington and Lee University by the authors' 2021 article).",
+  "date_and_venue": "The Accounting Review, vol. 93, no. 2, March 2018, pp. 277-297 (Crossref online date 1 June 2017). DOI 10.2308/accr-51830. Working paper: SSRN 2482799 (2014), DOI 10.2139/ssrn.2482799.",
+  "source_type": "Peer-reviewed laboratory experiment. The authors also wrote two practitioner summaries.",
+  "funding_or_interest": "[uncertain] No funder is listed in OpenAlex, but the paper's acknowledgements were not seen. No outside interest was found.",
+  "summary": "People did a word-unscrambling task, were told how they compared with others, then did more rounds. Some got feedback worded with causal language ('the reason why... is because'); others got the same information without it. Among those who started low and got negative feedback, causal wording led to more improvement. Among those who started high and got positive feedback, causal wording led to less improvement. The authors' explanation is that causal language helps people make sense of the feedback, which is useful when they are behind and possibly distracting when they are already doing well.",
+  "key_figures": "Participants: 108 undergraduate business students at a large public state university (CIPD evidence table; the authors' 2021 article also says 108). An undated Tulane magazine piece by Loftus says 111; the reason for the difference is not known. Effect sizes as listed in the CIPD 2022 evidence table: low performers, d = 0.27, 95% CI -0.26 to 0.80; high performers, d = 1.18, 95% CI 0.34 to 2.01. So the benefit for low performers is small and its interval includes zero, while the harm for high performers is large but imprecise. CIPD notes 'Not all effect sizes were reported'. It is not clear whether CIPD took these figures from the paper or calculated them, and the paper's own means, test statistics and p-values were not seen. Do not present d = 0.27 as the authors' own figure.",
+  "exact_quotes": [
+    "'the high use of causal language in the resulting negative performance feedback leads to a greater improvement in subsequent performance, compared to low use of causal language' (The Accounting Review, abstract)",
+    "'when initial relative performance is high, greater use of causal language in delivering positive feedback results in a smaller improvement in performance' (The Accounting Review, abstract)",
+    "Causal wording: 'The reason why your result is lower than the median is because you generated less words than other participants' (authors, Strategic Finance, February 2021)",
+    "Non-causal wording: 'Your score is lower than the median. You generated less words than other participants' (authors, Strategic Finance, February 2021)",
+    "'we found no evidence that causal language improved the performance of high performers' (authors, Strategic Finance, February 2021)",
+    "'The use of causal language alone can't save a flawed performance management system and its benefits are dependent on the quality of the feedback provided' (Loftus, Freeman Business magazine)"
+  ],
+  "method_and_sample": "2x2 between-subjects laboratory experiment: causal language (high or low) by feedback valence (negative or positive). 108 people, undergraduate business students at a large public state university. They completed several rounds of word unscrambling, received feedback relative to other participants, then completed more rounds. Causal wording was varied by the researchers. Valence was not randomly assigned: it followed from each person's actual performance. The count is of people, so each of the four cells averages about 27 (our arithmetic; actual cell sizes not seen). Pay and session details were not seen.",
+  "feedback_type": "Lab-task feedback: a short scripted message on performance relative to other participants. Not a manager's review.",
+  "feedback_direction": "Both, with opposite results: causal wording helped with negative feedback and reduced improvement with positive feedback. Each person received only one direction.",
+  "outcome_measured": "Change in performance on the word-unscrambling task after feedback. The 2014 working-paper abstract also reports affect (mood): better with causal wording in negative feedback, no significant effect in positive feedback. The published abstract does not mention affect.",
+  "causal_or_associational": "Causal for the wording, since it was manipulated. The comparison between low and high performers is not randomised, and the authors say they cannot rule out that the two groups interpret feedback differently.",
+  "limitations": "Stated by the authors (Strategic Finance, 2021): valence was tied to actual performance, so low and high performers may simply read feedback differently; results may not generalise to tasks that do not need word-unscrambling skills or that need a lot of creativity; the study cannot say what happens when employees get used to a manager's style. Other limits: students, one session, a small sample, and an imprecise effect for low performers. The manipulation is also narrow. Both groups got the same facts, and the 'reason' only linked the score to the output ('because you generated less words'). It did not explain why the work was weak, why it mattered or how to improve. High performers also had less room to improve, as the authors note.",
+  "counter_evidence": "Within the study: the CIPD table's interval for low performers (-0.26 to 0.80) includes zero, so the evidence for the helpful half is weaker than the abstract sounds, and causal wording appeared to hurt high performers. No direct replication was found. Lampe, Schaffer and Schaupp (2026) offer a field parallel: their abstract reports that employees were more likely to improve when feedback on weaknesses used more causal language. That study used company data, not an experiment on wording. CIPD (2022, Finding 13) repeats the Loftus and Tanlu result and grades it level A, which reflects the randomised design, not the size or certainty of the effect.",
+  "bearing_on_the_claim": "Specific praise: not tested; it only shows that adding causal wording to praise did not help and may have hurt. Selective criticism: not tested; the number of faults was not varied. Giving a reason: qualified support, for negative feedback only. It tests causal phrasing around the same facts, not whether a fuller explanation helps, so it should not be cited as proof that explaining why a fault matters improves performance.",
+  "applies_to_software_teams": "Has to be carried over. Students unscrambling words in a lab; no software teams, managers or real reviews. The authors themselves caution about highly creative tasks.",
+  "manager_implication": "When writing criticism, connect the judgement to its cause explicitly ('X happened because Y') instead of leaving two separate statements for the reader to join. The authors suggest avoiding causal language in positive feedback. That is a stretch from one lab task, so treat it as a reason not to over-explain praise, not as a rule. The wording cannot rescue poor feedback.",
+  "urls": [
+    "https://doi.org/10.2308/accr-51830",
+    "https://doi.org/10.2139/ssrn.2482799",
+    "https://prodcm.sfmagazine.com/articles/2021/february/causal-language-and-effective-performance-evaluations",
+    "https://freemanmag.tulane.edu/?p=8773",
+    "https://www.cipd.org/globalassets/media/knowledge/knowledge-hub/evidence-reviews/performance-feedback-scientific-summary_tcm18-111387.pdf",
+    "https://doi.org/10.1111/1911-3846.70067"
+  ],
+  "access_status": [
+    "The Accounting Review paper: abstract only (Crossref record). Full text not read; no authorised open copy was found.",
+    "SSRN working paper 2482799: abstract only (Crossref record); SSRN page returned 403.",
+    "Strategic Finance, February 2021, by the authors: read in full. The public www.sfmagazine.com address now redirects away; the text was read on the publisher's prodcm host.",
+    "Freeman Business magazine (Tulane), by Loftus: read in full.",
+    "CIPD, Performance feedback: scientific summary, September 2022: secondary report; read Finding 13 (causal language) and the appendix table row on p. 27, not the whole report.",
+    "Lampe, Schaffer and Schaupp 2026: abstract only (Crossref record)."
+  ],
+  "uncertain": [
+    "funding_or_interest"
+  ]
+}

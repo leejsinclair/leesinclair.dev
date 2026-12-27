@@ -1,0 +1,72 @@
+{
+  "name": "The Effects of Feedback Interventions on Performance: A Historical Review, a Meta-Analysis, and a Preliminary Feedback Intervention Theory",
+  "authors": "Avraham N. Kluger (School of Business Administration, The Hebrew University of Jerusalem) and Angelo DeNisi (School of Management and Labor Relations, Rutgers University)",
+  "date_and_venue": "1996, Psychological Bulletin, 119(2), 254-284. DOI 10.1037/0033-2909.119.2.254. The literature search was run in February 1992, so the evidence is older than the paper.",
+  "source_type": "Peer-reviewed meta-analysis with a historical review and a proposed theory (Feedback Intervention Theory, FIT)",
+  "funding_or_interest": "Part-funded by the Rutgers University Research Council and the Recanati Fund of the School of Business Administration, Hebrew University. No commercial sponsor stated. The authors were also testing their own theory in the moderator analyses.",
+  "summary": "Feedback helped performance on average, by about 0.4 of a standard deviation, but more than a third of the measured effects were negative. Whether the feedback was positive or negative did not reliably explain the difference. What mattered more was where the feedback pointed attention: feedback that kept people on the task (the correct solution, change since last time) did better, and feedback that pulled attention to the self (praise, discouraging messages, threats to self-esteem) did worse. The authors call the theory preliminary and say the moderators leave a large share of the variation unexplained.",
+  "key_figures": [
+    "131 papers, 607 effect sizes, 12,652 participants, 23,663 observations; average 39 participants per effect (p. 258)",
+    "Sample-weighted mean d = .41; over 38% of effects negative (p. 258). The abstract words this as 'over 1/3'. The unit is effect sizes, not studies, people or feedback conversations",
+    "Observed variance .97 against expected sampling error variance .09 (p. 258)",
+    "91 effects came from one author's learned-helplessness experiments (Mikulincer), mean d = -.39. Without them the mean is .47 and 33% of effects are still negative (p. 258)",
+    "After all exclusions (470 effects): mean d = .38, 32% negative (p. 273)",
+    "17 time-series field effects, reported separately, were all positive (quasi-d mean 1.69, which the authors say cannot be interpreted as a real d) (p. 258)",
+    "Table 2 (p. 273), mean d with against without each feature, after exclusions: praise .09 (K = 80) vs .34 (358); discouraging feedback -.14 (49) vs .33 (388); correct solution .43 (114) vs .25 (197); change from previous trials ('velocity') .55 (50) vs .28 (380); verbal .23 (194) vs .37 (221); computer-delivered .41 (87) vs .23 (337); goal setting .51 (37) vs .30 (373)",
+    "Table 2, top against bottom quartile: threat to self-esteem .08 (102) vs .47 (170); task complexity .03 (107) vs .55 (114). Complexity, computer delivery and goal setting only reached p < .05, short of the authors' .01 threshold, and they ask for extra caution",
+    "Table 1 (p. 270): feedback sign correlated .24 with d in all data, .09 without the Mikulincer studies and -.01 after all exclusions. Written feedback was not a significant moderator (.09 in all data, .06 after exclusions)",
+    "Laboratory share: Table 1 gives the lab-field variable (lab = 1, field = 0) a mean of .93 across 562 rated effects, so roughly 93% of rated effects were laboratory and 7% field. This percentage is read off the table mean; the authors do not state it in prose, and 'field' includes students in their normal setting as well as workers",
+    "Workplace share by topic: Ekecrantz (2015) re-read the 131 studies and counted 32 (24%) on productivity, safety and satisfaction in the workplace. This counts studies, not effects, and a workplace topic does not guarantee a field setting"
+  ],
+  "exact_quotes": [
+    "\"FIs improved performance on average (d = .41) but that over 1/3 of the FIs decreased performance. This finding cannot be explained by sampling error, feedback sign, or existing theories.\" (Abstract, p. 254)",
+    "\"actions taken by (an) external agent(s) to provide information regarding some aspect(s) of one's task performance\" (Definition, p. 255)",
+    "\"The weighted mean (weighted by sample size) of this distribution is 0.41, suggesting that, on average, FI has a moderate positive effect on performance. However, over 38% of the effects were negative\" (Meta-analysis, p. 258)",
+    "\"both praise and FI designed to discourage were postulated to increase attention to meta-task processes and were found to attenuate FI effects\" (Discussion, p. 275)",
+    "\"while a repeated negative FI can be detrimental to performance, it is not necessarily detrimental to performance\" (Discussion, p. 277)",
+    "\"researchers and practitioners alike confuse their feelings that feedback is desirable with the question of whether FI benefits performance\" (Contributions, p. 277)"
+  ],
+  "method_and_sample": "Meta-analysis of controlled comparisons. About 3,000 papers and technical reports were considered and 131 (5%) qualified. To qualify, a study needed a feedback group not confounded with another treatment, a control or quasi-control group with no feedback, a measure of performance, at least 10 participants, and enough statistics to compute d. Simple before-and-after studies were excluded. Two graduate students rated each effect on the possible moderators. Mostly published English-language work; the authors estimate the included papers are 10-15% of the empirical literature. Participants were mostly laboratory participants, 'usually students' in the authors' description. Ekecrantz found the average age of the 131 studies was 27.7 years by 2007.",
+  "feedback_type": "Any deliberate information from an outside agent about task performance: scores and knowledge of results, correct/incorrect signals, correct answers, praise, spoken, written, graphical and computer messages. Excluded: feedback people get from the task itself, personal remarks unrelated to the task, and feedback people sought out. It is not a study of written performance reviews. Mean ratings in Table 1 were .56 for verbal and .24 for written feedback.",
+  "feedback_direction": "Both. Feedback sign was not a significant moderator once one author's learned-helplessness studies were removed. However, feedback designed to discourage did harm (d = -.14), and feedback designed to praise did little (d = .09).",
+  "outcome_measured": "Task performance only, such as reading errors, memory, test scores, puzzles, motor tasks, reaction time, arithmetic, maintenance jobs and following regulations. Mostly objective measures; about 10% of rated effects used performance ratings (Table 1). Motivation, fairness and mood were not outcomes.",
+  "causal_or_associational": "The average effect rests on controlled comparisons (78% of effects rated as true randomised experiments, from the Table 1 mean), so it supports a causal reading for these tasks. The moderator findings compare across studies and are correlational. The authors say the moderators are not independent and 'call for caution', and that their theory has support only as an overall pattern.",
+  "limitations": "Stated by the authors: few well-controlled studies exist; effects are not independent (many per paper); one author's studies changed several moderator results; field time-series studies may be under-represented and look systematically more positive; low power for interactions; no reliability correction; the theory risks being unfalsifiable as it stands; attention, its key mechanism, was never measured. Only six effects concerned process feedback (how someone does the task), so that could not be tested. Others that matter here: very little workplace field data, a 1992 search cut-off, short simple tasks, and no coding of specificity, number of criticisms or explanations. 'A third were negative' counts effects below zero, not statistically significant harm, although the authors show sampling error cannot account for the spread.",
+  "counter_evidence": [
+    "No like-for-like workplace update was found: no later meta-analysis located here repeats the Kluger and DeNisi question (feedback against no feedback, on job performance) across workplaces and reports the share of negative effects. The search was not exhaustive. The nearest candidates follow.",
+    "Sleiman et al. (2020, Journal of Organizational Behavior Management): 71 articles, 96 applications with workers in applied settings, 1998-2018, from four journals. Average Tau-U .78, described as large, among applications meeting design standards; 92.31% of 26 such applications showed a functional relation. Much more favourable, but Tau-U is not comparable with Cohen's d, and it covers behaviour-analytic interventions rather than annual reviews. Figures are from a search summary of the abstract; check before quoting.",
+    "Smither, London and Reilly (2005, Personnel Psychology): 24 longitudinal studies of multisource (360-degree) feedback in organisations. Corrected mean improvement d = .15 from direct reports, .05 from peers, .15 from supervisors. Closer to workplace appraisal and much smaller than .41, but most studies had no control group and the outcome was later ratings.",
+    "Cochrane review of audit and feedback to health professionals (Ivers et al., 2025): 292 studies; median absolute improvement in desired practice 2.7% (IQR 0.0 to 8.6), mean 6.2%. Real workplaces and controlled trials, but clinical practice data rather than a manager's comments.",
+    "Hysong (2009) tested the theory on 19 randomised health care audit-and-feedback studies: d = .40. Correct-solution information (.78 vs .23) and written delivery (.49 vs .10) went with larger effects, verbal delivery (.10 vs .41) with smaller ones. Praise and discouragement could not be tested.",
+    "Stajkovic and Luthans (2003, Personnel Psychology): 72 behavioural management studies in organisations, overall d = .47, with money, feedback and social recognition each having a significant effect on task performance. Recognition helping at work sits awkwardly with the weak praise result here. The feedback-only figure was not obtained.",
+    "Wisniewski, Zierer and Hattie (2020): 435 education studies, d = .55 (.48 without outliers), 17% of effects negative; high-information feedback .99 against .24 for simple reinforcement or punishment. Sometimes presented as the update, but it covers education, not workplaces.",
+    "Ekecrantz (2015) argues the 131 studies are too mixed to be cited as evidence on student learning. The same caution applies to citing them as evidence on management."
+  ],
+  "bearing_on_the_claim": "Specific praise: qualifies. Praise was linked to weaker effects, but specific and general praise were not separated, so it does not test specific praise. It does suggest that praise aimed at the person is a poor bet. Selective criticism: indirect only. Discouraging and self-esteem-threatening feedback did worse, yet negative feedback as such was not reliably worse, so the paper gives no reason to avoid criticism and says nothing about how many points to raise. Giving a reason: not tested. The nearest finding is that supplying the correct solution went with larger effects, which is about showing what right looks like, not why.",
+  "applies_to_software_teams": "Has to be carried over. No software team evidence was identified, little of the data is from workplaces, and the effect was close to zero for the most complex tasks (d = .03), a marginal result that is a warning for knowledge work.",
+  "manager_implication": "Do not assume feedback helps because it was given. Keep comments on the work, say what better looks like, note change since last time, tie it to a goal, and avoid judgements of the person. Treat this as a reasonable inference from mainly laboratory evidence. Safe wording for the essay: 'In a 1996 review of 131 studies, mostly laboratory work, feedback improved performance on average, but more than a third of the effects were negative.' Avoid 'a third of feedback at work makes people worse' and 'a third of studies'.",
+  "urls": [
+    "https://doi.org/10.1037/0033-2909.119.2.254",
+    "https://mrbartonmaths.com/resourcesnew/8.%20Research/Marking%20and%20Feedback/The%20effects%20of%20feedback%20interventions.pdf",
+    "https://www.diva-portal.org/smash/get/diva2:1257137/FULLTEXT01.pdf",
+    "https://leeds-faculty.colorado.edu/dahe7472/Smither%20performance.pdf",
+    "https://www.frontiersin.org/articles/10.3389/fpsyg.2019.03087/full",
+    "https://www.cochrane.org/evidence/CD000259_audit-and-feedback-effects-professional-practice",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4170834",
+    "https://digitalcommons.unl.edu/managementfacpub/167",
+    "https://doi.org/10.1080/01608061.2020.1823300",
+    "https://www.cipd.org/globalassets/media/knowledge/knowledge-hub/evidence-reviews/performance-feedback-scientific-summary_tcm18-111387.pdf"
+  ],
+  "access_status": [
+    "Kluger and DeNisi 1996: full text obtained from a third-party copy (mrbartonmaths.com). Read the definition, meta-analysis, method, results, discussion, limitations and implications, and checked Tables 1 and 2 on the page images; the historical and theory sections were only partly read. The DOI page was not opened. Cite the DOI, not the copy.",
+    "Ekecrantz 2015 (Utbildning & Larande, 9(2)): full text obtained, relevant sections read",
+    "Smither et al. 2005: full text obtained, abstract and overall results read",
+    "Wisniewski et al. 2020: open-access full text obtained, results read",
+    "Cochrane CD000259 (2025): abstract on the Cochrane page, read through an automated page summary",
+    "Hysong 2009: open-access article, read through an automated page summary; check figures before quoting",
+    "Stajkovic and Luthans 2003: abstract only; full-text downloads failed",
+    "Sleiman et al. 2020: search summary of the abstract only; the publisher blocked access",
+    "CIPD/CEBMa 2022 evidence review: findings section read. It relies on Kluger and DeNisi for the overall average effect and offers no newer workplace estimate"
+  ],
+  "uncertain": []
+}

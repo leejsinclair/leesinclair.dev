@@ -1,0 +1,75 @@
+{
+  "name": "Sach, 'The Impact of Feedback on the Motivation of Software Engineers' (the thesis at core.ac.uk 82977691), with newer studies of feedback to software engineers",
+  "authors": "Rien Sach, The Open University (UK). The related 2012 paper is by Rien Sach and Marian Petre. Main newer study: Jinci Liu, National University of Singapore.",
+  "date_and_venue": "PhD thesis, The Open University, 2013. DOI 10.21954/ou.ro.000098d5 (ORO record 39125). Some later citations say 2014. Related paper: Sach and Petre, 'Feedback: How does it impact software engineers?', CHASE 2012 workshop at ICSE, pp. 129-131, DOI 10.1109/CHASE.2012.6223008. Newer: Liu, 'Managing by Feedback', working paper dated 31 October 2026.",
+  "source_type": "PhD thesis (four empirical studies), with one part published as a three-page workshop paper. Liu 2026 is a working paper, not peer reviewed as far as the PDF shows.",
+  "funding_or_interest": "Sach's thesis was funded by The Open University (acknowledgments, p. iii). Liu acknowledges support from Google Cloud Research, the Mannerfelt Foundation and IFAU.",
+  "summary": "Sach asked software engineers what feedback they got and what it did to them. In the scenario study, positive feedback mostly affected job satisfaction and negative feedback mostly affected behaviour. Across the four studies, the effect depended on what the recipient valued, how they saw the person giving the feedback and which medium they preferred. The feedback engineers called most valuable was not the same as the feedback they said had most impact; survey respondents valued feedback from experienced engineers most but said a manager's feedback would affect them more. The newer and much larger study is Liu 2026, which uses GitHub code reviews and measured output instead of self-reports. It finds that toxic comments cut later output, respectful criticism does much less harm, positive comments raise later code quality and retention, and specific or actionable comments bring more revision of the reviewed work but lower quality in the next work.",
+  "key_figures": {
+    "sach_and_petre_2012": "16 software engineers (people), scenario-based study. Motivation and productivity were linked in 'just 20%' of positive feedback scenarios (abstract).",
+    "liu_2026_data": "Full sample: 525,841 GitHub teams, 46,159,639 cases (pull requests), 203,692,177 messages, 364,889 reviewers, 2017 to 2023. Causal estimates use the automatic-assignment sample: 3,457 teams, 4,228,687 cases, 24,453,479 messages, 35,072 reviewers.",
+    "liu_2026_toxic": "Over the next four weeks, 7.4 percentage points less likely to write any new code; 42.9% fewer lines among those who did code; share of new lines accepted down 9.1 points (13%). Only 0.21% of messages are toxic.",
+    "liu_2026_respectful_criticism": "No statistically significant effect on code quantity; a negative but smaller effect on quality.",
+    "liu_2026_positive": "Share of new lines accepted up 4.4 points (6.35%); probability of changing employer within a year down 8 points; no detectable change in quantity.",
+    "liu_2026_constructive": "Constructive means specific or actionable. 49.18% more lines rewritten on the reviewed case; 4.6 points less likely to write new code in the next four weeks; share of later code accepted down 10.39%. The largest quality gain came from positive feedback that was not constructive.",
+    "liu_2026_reviewer_differences": "Feedback quantity and text predict about 22% of out-of-sample variation in reviewer value-added. This is a prediction result, not a share of performance caused by feedback.",
+    "emanuel_harrington_pallais_2026": "Sitting near teammates raised coding feedback by 18.3% and improved code quality, while experienced engineers wrote less code (abstract). This is about the amount of feedback, not its wording.",
+    "sach_2013_scenarios": "Figure 6.2, p. 132, and p. 139. 16 engineers' answers to hypothetical scenarios. Positive scenarios affected job satisfaction in 89% of answers, motivation in 64% (41 of 64) and behaviour in 22%. Negative scenarios affected behaviour in 73%, motivation in 40% (19 of 48) and job satisfaction in 31%. The percentages count answers, not people. Where motivation was affected, productivity was too in 20% (8 of 41) of positive and 47% (9 of 19) of negative answers.",
+    "sach_2013_diary": "p. 122-123. 76 reported pieces of feedback: 48 positive, 14 negative, 13 neutral (these sum to 75, as printed). 47 of 76 had a positive impact. Fewer than 40% of end-of-day summaries said feedback had affected how the person felt by then. For some engineers repeated praise became boring or lost its value.",
+    "sach_2013_value_vs_impact": "p. 224. Survey respondents valued feedback from experienced or senior engineers most, but said feedback from a line or senior manager would affect them more. Sach suggests this is because managers influence pay, role and progression, and offers it as an interpretation."
+  },
+  "exact_quotes": [
+    "Sach 2013, abstract: 'positive feedback typically increased the engineers' job satisfaction, and that negative feedback typically led to a change in their behaviour.'",
+    "Sach 2013, abstract: 'the feedback software engineers report as the most valuable is not the same as feedback reported as having the most impact.'",
+    "Sach and Petre 2012, abstract: 'Motivation and productivity were found to be linked in just 20% of positive feedback scenarios.'",
+    "Liu 2026, p. 3: 'The harm is specific to toxicity rather than to criticism.'",
+    "Liu 2026, p. 3: 'The benefit of positive feedback does not depend on specific or actionable information.'",
+    "Liu 2026, p. 26: 'Distinguishing criticism of the work from toxicity toward the worker is particularly important.'",
+    "Liu 2026, p. 2, footnote 3: '\"What's wrong with you to write such bad code?\" is classified as toxic, whereas \"This is bad code\" is classified as non-toxic criticism.'",
+    "Liu 2026, section 3.1.1: feedback counts as toxic if it contains insults, profanity, aggression or discriminatory language (paraphrase)."
+  ],
+  "method_and_sample": {
+    "sach_2013": "Four studies. Preliminary interviews: 3 people (p. 41). Workplace study at Red Gate, Cambridge, 2011: 24 interviewed, 15 of them kept the diary (p. 85). Scenario study: 16 engineers at Red Gate, 12 of whom had been in the earlier study (p. 130). Online survey: 157 participants, recruited through conferences, a BCS mailing list, Open University forums and word of mouth (p. 156, 158).",
+    "liu_2026": "Observational data from public GitHub organisation repositories. Reviewers assigned by preset team rules, with each reviewer's tendency towards a feedback type used as an instrument. Language models labelled each message as toxic, positive and constructive, or not.",
+    "neves_de_souza_2024": "Two surveys of remote developers in iSys, DOI 10.5753/isys.2024.3820: a small first survey (about 11 people, inferred from 'eight respondents, 72%') and 29 developers from a single team.",
+    "alami_2025": "Interviews with 20 software engineers about code review feedback, 15 of whom took part in a second phase. arXiv 2512.05309, preprint.",
+    "ribeiro_2023": "Master's dissertation (UFPE, Brazil): literature review, interviews with 10 leaders and a survey of 83 remote team members about feedback practice.",
+    "rahmanova_2022": "Master's thesis (FAU Erlangen-Nuremberg): literature review plus 13 existing practitioner interviews, 8 of which touched on positive feedback."
+  },
+  "feedback_type": "Sach: any workplace feedback, across sources and media, reported by the recipient or presented in scenarios; not written appraisals specifically. Liu: written code review comments. None of these studies tests a manager's written performance review.",
+  "feedback_direction": "Both, with different results. Sach: positive goes with satisfaction, negative with behaviour change. Liu: positive raises later quality and retention; respectful criticism has little effect on output; toxic comments do clear harm.",
+  "outcome_measured": "Sach: self-reported or anticipated job satisfaction, behaviour, motivation and perceived value, not measured performance. Liu: lines of code, share of code accepted without revision, and job changes from LinkedIn histories.",
+  "causal_or_associational": "Sach: self-report, so it shows how engineers describe the effect of feedback, not cause ('Our study suggests' in the 2012 abstract). Liu claims causal effects from quasi-random reviewer assignment with an instrumental variable; the reviewer value-added and career results are descriptive or predictive.",
+  "limitations": "Sach: the thesis calls its results indicative and not strictly representative (p. 234). The two workplace studies come from one company, 12 of the 16 scenario participants had been in the earlier study, the scenario answers are hypothetical, and only 14 diary entries were negative. All self-reported and more than ten years old. 'Changed behaviour' does not mean improved performance. Liu: working paper; public GitHub teams that assign reviewers automatically are larger and more active than others; feedback given off GitHub is not seen; toxicity follows one fixed classifier; accepted lines are a partial measure of quality; reviewers are treated as managers in function only. Liu also says the outcomes do not establish whether the extra revision is worth its cost overall. No study found compares specific with vague feedback in a manager's review of an engineer.",
+  "counter_evidence": "Liu cuts against a simple 'be specific' rule: the gain from praise did not need specific content, and specific or actionable comments were followed by lower acceptance of later code. That measures short code review comments over four weeks, where 'positive' is often 'Looks good to me', so it does not show that specific praise fails in a review. Alami et al. point the other way on preference: engineers reported 'a potentially higher tendency to adopt' LLM-written review comments that were clear, concise, neutral in tone and actionable (abstract; 20 people). Sach's own finding is a warning about relying on what engineers say they value.",
+  "bearing_on_the_claim": {
+    "specific_praise": "Sach supports praise as good for satisfaction. The parts read do not test specificity, though they do report that repeated praise can lose its value. Liu supports praise but contradicts the idea that it has to be specific.",
+    "selective_criticism": "Indirect support only. Negative feedback is what engineers say changes their behaviour, so leaving it out has a cost. Liu suggests that respectful criticism is mostly safe and that extra correction can draw effort from the next work. Neither tests how many faults to raise.",
+    "giving_a_reason": "Not tested in any of these sources."
+  },
+  "applies_to_software_teams": "Yes, directly: all participants are software engineers or developers. What has to be carried over is the setting, from everyday feedback and code review to a written performance review.",
+  "manager_implication": "Do not expect praise and criticism to do the same job. Praise mostly supports satisfaction and staying; criticism is what engineers report acting on. Keep criticism on the work and respectful in tone. Do not judge a review only by whether the engineer says it was valuable, because valued and influential feedback were different in Sach's studies. How the engineer sees you, and the medium you use, also affects how it lands.",
+  "urls": [
+    "https://doi.org/10.21954/ou.ro.000098d5",
+    "https://oro.open.ac.uk/39125",
+    "https://core.ac.uk/download/82977691.pdf",
+    "https://doi.org/10.1109/CHASE.2012.6223008",
+    "https://jinciliu.github.io/files/JC_Feedback.pdf",
+    "https://doi.org/10.1093/qje/qjag027",
+    "https://journals-sol.sbc.org.br/index.php/isys/article/download/3820/3020/24043",
+    "https://arxiv.org/abs/2512.05309",
+    "https://repositorio.ufpe.br/bitstream/123456789/52438/1/DISSERTA%c3%87%c3%83O%20Ana%20Beatriz%20Cavalcanti%20Ribeiro.pdf",
+    "https://oss.cs.fau.de/wp-content/uploads/2022/12/rahmanova_2022.pdf"
+  ],
+  "access_status": [
+    "Sach 2013 thesis: full PDF opened in the browser. Read the abstract, acknowledgments, contents, participant sections of all four studies, summaries of the diary and scenario studies, the start of the survey summary, section 9.3, the recommendations (9.5) and most of the limitations (9.6). The rest was not read.",
+    "Sach and Petre 2012: abstract only (OpenAlex).",
+    "Liu 2026: PDF opened; read the abstract, introduction, feedback measures, main results, conclusion and Table 1. Remaining sections and appendices searched, not read in full.",
+    "Emanuel, Harrington and Pallais 2026 (Quarterly Journal of Economics DOI): abstract only (OpenAlex).",
+    "Neves de Souza et al. 2024: PDF opened; read in part.",
+    "Alami et al. 2025: PDF opened; abstract and parts of the method read.",
+    "Ribeiro 2023: abstract only (OpenAlex).",
+    "Rahmanova 2022: PDF opened; read the abstract and the passages citing Sach. Its percentages for Sach (89%, 64%) were confirmed in the thesis."
+  ],
+  "uncertain": []
+}
