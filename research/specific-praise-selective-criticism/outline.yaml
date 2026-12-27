@@ -1,0 +1,69 @@
+topic: "Specific praise, selective criticism, and a reason why: how a manager's written feedback helps or hurts performance"
+
+angle: >
+  From article_ideas.md, 2026-12-28. "Be specific" is half right. Working question: when a
+  manager writes a review, what should they be specific about, how many faults should they
+  raise, and does explaining why make a difference? Leadership essay for engineering managers
+  and directors. No AI in the angle. It is about the words, not the rating, so it must not
+  turn into the calibration ideas (12-04, 12-07).
+
+time_range: "No limit. This is a long-running research area; note what is recent and what is a classic."
+
+caveats_to_test:
+  - "Only the abstract of Lampe, Schaffer and Schaupp has been read. The paper is listed as open access but the publisher blocked an automated download. Do not quote sample, effect sizes or method without opening it."
+  - "Sample sizes conflict: 1,718 employees (HBR listing) against 5,000 employee reviews (Great Place To Work). Settle which counts people and which counts reviews."
+  - "Written reviews, spoken feedback, code review comments and lab-task feedback are different things. Record which one was studied."
+  - "Performance, learning, motivation, perceived fairness and mood are different outcomes. Record which one was measured."
+  - "Look for evidence against the idea, especially that specific criticism helps, or that explanations make no difference."
+  - "Items marked 'from memory' were not found in a search. Confirm that they exist and say this before using them."
+
+items:
+  # Batch 1: the core claim
+  - name: "Lampe Schaffer and Schaupp 2026, From Words to Actions"
+    category: "The core study"
+    description: "Contemporary Accounting Research, 20 July 2026, doi 10.1111/1911-3846.70067; working paper SSRN 3825100 (2021). Find the sample, how specificity and causality were measured, how performance was measured, effect sizes, supervisor credibility results and stated limits. Also check the authors' HBR article of December 2026."
+  - name: "Kluger and DeNisi 1996, feedback interventions meta-analysis"
+    category: "Does feedback work"
+    description: "Psychological Bulletin. 607 effect sizes, average d = .41, over a third of effects negative. Check what counted as feedback, how much was workplace data, and any later workplace meta-analysis that updates it."
+  - name: "Goodman and Wood, feedback specificity and learning"
+    category: "Specificity"
+    description: "Goodman, Wood and Hendrickx; Goodman and Wood; Goodman, Wood and Chen 2011. Lab studies reporting that specific feedback helps practice performance but reduces exploration, and helps people learn from good performance while hurting learning from poor performance."
+  - name: "Loftus and Tanlu, causal language in feedback"
+    category: "Explaining why"
+    description: "Because of 'Because', The Accounting Review. Lab experiment: causal language helped after low performance and helped less with positive feedback. Closest independent test of the 'reason why' part."
+  - name: "Explanations and perceived fairness"
+    category: "Explaining why"
+    description: "Organisational justice research on giving reasons for unwelcome decisions, such as Shaw, Wild and Colquitt 2003 (from memory). Whether a reason changes acceptance or only perceived fairness."
+  - name: "How many points of criticism to raise at once"
+    category: "Selective criticism"
+    description: "Any direct evidence on the number of weaknesses or goals raised in one review, including feedback overload and multiple-goal research. The essay's 'one or two that matter' advice depends on this, so say plainly if no study supports a number."
+
+  # Batch 2: where it applies and what cuts against it
+  - name: "Destructive criticism in code review"
+    category: "Software teams"
+    description: "Gunawardena et al., CSCW 2022, survey of 93 practitioners on hypothetical scenarios. Defines destructive criticism as negative, inconsiderate and nonspecific. Compare with Baron 1988 (from memory). Note that here vagueness is the fault, which complicates the core claim."
+  - name: "Feedback software engineers find valuable"
+    category: "Software teams"
+    description: "Multi-study thesis (core.ac.uk 82977691) on feedback to software engineers: positive feedback raised satisfaction, negative feedback changed behaviour, and the most valued feedback was not the most impactful. Identify author, date and samples, and look for newer studies."
+  - name: "Narrative comments in performance appraisal"
+    category: "Written reviews"
+    description: "Research review on appraisal comments (core.ac.uk 215384677), Doyle's thesis on multisource narrative comments, and the Cornell-led finding that narrative-only reviews are seen as fairest. What is known about written comments as opposed to ratings."
+  - name: "Uneven feedback quality across employees"
+    category: "Written reviews"
+    description: "Evidence that some groups, women in particular, receive vaguer or more critical written feedback. Prefer peer-reviewed work; Snyder's 2014 Fortune analysis is journalism. Matters because 'be selective' could hide useful criticism from some people."
+  - name: "Trust and source credibility in feedback"
+    category: "Conditions"
+    description: "Whether feedback only works from a supervisor the employee trusts or works closely with. Lampe reports a relationship effect in interviews; find independent studies on source credibility."
+  - name: "The case for focusing on strengths, and its critics"
+    category: "Counter-evidence"
+    description: "Buckingham and Goodall, The Feedback Fallacy (HBR 2019, from memory), against replies and evidence that people want or benefit from corrective feedback. Keep opinion separate from data."
+
+  - name: "AI-written performance feedback"
+    category: "Out of scope"
+    skipped: "The idea is logged as having no AI in it. Include only if Lee asks."
+    description: "Tong et al. 2021 (Strategic Management Journal, 265 employees), the 2026 Frontiers in Psychology vignette study (N = 192), and Lampe's own warning."
+
+execution:
+  batch_size: 6
+  items_per_agent: 1
+  output_dir: ./research/specific-praise-selective-criticism/results

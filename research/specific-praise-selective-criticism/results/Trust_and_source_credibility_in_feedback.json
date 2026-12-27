@@ -1,0 +1,84 @@
+{
+  "name": "Trust and source credibility in feedback (body of research). Main sources: Zyberaj 2026 meta-analysis; Kinicki et al. 2004; Steelman and Rutkowski 2004; Podsakoff and Farh 1989; Earley 1986; Guo et al. 2024.",
+  "authors": "Jetmir Zyberaj (sole author; University of Bamberg repository copy). Angelo Kinicki, Gregory Prussia, Bin (Joshua) Wu and Frances McKee-Ryan. Lisa Steelman and Kelly Rutkowski. Philip Podsakoff and Jiing-Lih Farh. P. Christopher Earley. Wenjing Guo, Yuan Jiang, Wei Zhang and Haizhen Wang. Also: Shaun Pichler; Arvid Bloom and Jacob Hautaluoma; Olivier Rascle and colleagues; David Yeager and colleagues; Shankar Naskar (University of Virginia's College at Wise).",
+  "date_and_venue": [
+    "Zyberaj 2026, Current Psychology 45, article 1221, DOI 10.1007/s12144-026-09323-y (accepted 17 March 2026)",
+    "Kinicki et al. 2004, Journal of Applied Psychology 89, 1057-1069, DOI 10.1037/0021-9010.89.6.1057",
+    "Steelman and Rutkowski 2004, Journal of Managerial Psychology 19(1), 6-18, DOI 10.1108/02683940410520637",
+    "Podsakoff and Farh 1989, Organizational Behavior and Human Decision Processes 44(1), 45-67, DOI 10.1016/0749-5978(89)90034-4",
+    "Earley 1986, 'Trust, Perceived Importance of Praise and Criticism, and Work Performance', DOI 10.1177/014920638601200402",
+    "Pichler 2012, Human Resource Management 51(5), 709-732, DOI 10.1002/hrm.21499",
+    "Guo et al. 2024, Leadership & Organization Development Journal, DOI 10.1108/lodj-05-2023-0227",
+    "Bloom and Hautaluoma 1987, Journal of Social Psychology, DOI 10.1080/00224545.1987.9713712",
+    "Rascle et al. 2019, Psychology of Sport and Exercise 43, 105-113, DOI 10.1016/j.psychsport.2019.01.010",
+    "Yeager et al. 2014, 'Breaking the Cycle of Mistrust' (school field experiments; read from the Stanford SPARQ copy)",
+    "Naskar 2026, Management Research Review 49(13), 186-203, DOI 10.1108/MRR-05-2024-0365"
+  ],
+  "source_type": "Peer-reviewed studies: two meta-analyses (Zyberaj, Pichler), workplace surveys, one longitudinal workplace study, laboratory and scenario experiments, and field experiments in schools and one factory.",
+  "funding_or_interest": "[uncertain] Zyberaj states 'There is no funding for this research' (open access fee paid through Projekt DEAL). Rascle et al. list public and charitable grants (French foreign ministry, British Council, Carnegie Trust). Not checked for the studies read only as abstracts. No commercial sponsor was seen.",
+  "summary": "Employees who see their supervisor as credible and trustworthy are more likely to accept feedback and say they want to act on it. That link is well supported. It weakens with each step toward action, and evidence that reaches actual performance is thin. No study found shows that feedback ONLY works from a trusted supervisor. The defensible version is that credibility and trust make feedback, criticism especially, more likely to be accepted. Trust is also something feedback changes: frequent criticism was linked to lower trust, unless employees thought the supervisor was trying to help them improve.",
+  "key_figures": [
+    "Zyberaj 2026, scope: 24 studies, 75 effect sizes. Pooled correlations for credibility (a group covering credibility, trust, expertise and sincerity), Table 4: perceived feedback r = 0.56 (95% CI 0.45 to 0.68, 8 effects); acceptance r = 0.48 (0.19 to 0.98, 6 effects, N = 1,242); desire to respond r = 0.32 (0.28 to 0.37, 5 effects, N = 1,555); intended response r = 0.25 (0.10 to 0.41, 3 effects, N = 407). Performance was not an outcome.",
+    "Zyberaj 2026, overall (all supervisor feedback characteristics, not only credibility): r = 0.36 (0.30 to 0.41); I-squared 95%. Similarity to the supervisor was near zero for acceptance (r = -0.04, -0.27 to 0.19).",
+    "Do not quote the headline N of 595,950 as if it were typical: nearly all of it is one US federal employee survey (Ryu and Hong 2020). The author reports the overall result is unchanged without it. That study's N appears as 598,003 in Table 2, larger than the stated total, an inconsistency in the paper.",
+    "Steelman and Rutkowski 2004, as tabulated by Zyberaj: 405 US manufacturing employees; credibility with satisfaction with feedback r = .73; credibility with motivation to use the feedback r = .36 (both p < .001). Feedback quality r = .40 and considerate delivery r = .34 with motivation, so credibility did not stand out from the other two.",
+    "Kinicki et al. 2004: 102 employees surveyed two weeks after appraisal, performance assessed 11 months later (abstract). Zyberaj tabulates N = 128 bank employees: credibility with perceived accuracy r = .36, acceptance r = .50, desire to respond r = .31, intended response r = .39; trust .40, .41, .28 and .24. The reason for 102 against 128 was not established.",
+    "Podsakoff and Farh 1989: 90 undergraduates (library record, seen in search results). Negative feedback led to higher performance than positive feedback, and feedback sign interacted with credibility. Cell values not seen.",
+    "Earley 1986: survey of 86 US and 74 English workers; the influence of feedback was 'partially mediated' by trust in its source.",
+    "Guo et al. 2024: field study of 176 people plus experiments with 143 and 100.",
+    "Rascle et al. 2019: 129 school students and 120 undergraduates on a throwing-type performance task after failure. In Study 1 only those given feedback by an expert from their own group improved (d = .75). In Study 2 all four groups improved, with the expert in-group condition improving most.",
+    "Yeager et al. 2014, Study 1: 44 seventh-graders. Among low-trust African American students a note stating high standards and belief in the student raised essay revision from 0% to 82%. High-trust African American students: 33% in both conditions. These are model estimates at one standard deviation below and above mean trust, from a tiny subgroup, and the authors call the result tentative.",
+    "Naskar 2026: 265 managers at one manufacturer, randomised. External coach against internal HR representative: B = 11.02 percentage points on a job scorecard, p < 0.001; gap much smaller for complex jobs (8.19% against 4.11%). Credibility was assumed, not measured."
+  ],
+  "exact_quotes": [
+    "'employees are more motivated to improve their job performance based on unfavorable feedback when the feedback source is perceived to be credible, the feedback is of high quality and the feedback is delivered in a considerate manner' (Steelman and Rutkowski 2004, abstract)",
+    "'Because most included studies are correlational and rely heavily on self-report measures, the pooled estimates should not be interpreted causally.' (Zyberaj 2026, Discussion, p. 19)",
+    "'A set of cognitive variables was found to completely mediate the relationship between an individual's receipt and response to feedback.' (Kinicki et al. 2004, abstract)",
+    "'Rater-ratee relationship quality is more strongly related to appraisal reactions than appraisal participation or performance ratings.' (Pichler 2012, abstract)",
+    "'Contrary to expectations, neither supervisor credibility nor anonymity of source interacted significantly with valence.' (Bloom and Hautaluoma 1987, abstract)"
+  ],
+  "method_and_sample": "Mixed. Zyberaj: systematic review and random-effects meta-analysis; counts are 24 studies and 75 effect sizes, and the per-row k is effect sizes, not studies. Kinicki: longitudinal survey of bank employees with later performance. Steelman and Rutkowski: self-report survey of 405 manufacturing employees. Pichler: meta-analysis of appraisal reactions (study count not seen). Earley: in-basket task with 72 workers and a survey of 160. Podsakoff and Farh: laboratory experiment, 90 students. Bloom and Hautaluoma: 2 x 2 x 2 scenario experiment. Guo: field study plus two experiments. Rascle: two 2 x 2 randomised experiments. Yeager: three double-blind randomised school experiments. Naskar: seven-month 2 x 2 field experiment.",
+  "feedback_type": "Mostly performance appraisal or supervisor feedback in general, measured by asking employees about it. The experiments used lab-task, sports-task, scenario and essay feedback. No study found isolates trust in the case of a written narrative review.",
+  "feedback_direction": "Mixed. Steelman and Rutkowski and Guo studied unfavourable feedback; Podsakoff and Farh compared positive and negative and found that credibility interacted with sign. Pichler found the link between relationship and reactions did not depend on how favourable the rating was. So whether trust matters more for criticism than for praise is unsettled.",
+  "outcome_measured": "Mainly self-reported reactions: perceived accuracy, acceptance, satisfaction, and desire or intention to respond. Performance was measured in Kinicki (11 months later), Podsakoff and Farh (lab task), Earley, Rascle (sports task) and Naskar (job scorecard).",
+  "causal_or_associational": "The workplace evidence on trust and credibility is associational. Employees who like their feedback may rate the supervisor as more credible, so the arrow may run both ways. The randomised studies show source effects, but on students or, in Naskar, on coach against HR and not on trust itself.",
+  "limitations": "STATED by Zyberaj: mostly correlational and self-report data, possible inflation from shared method, substantial differences between studies, peer-reviewed work only. OTHERS: (1) intention to respond is not improvement; (2) credibility pools trust, expertise and sincerity, so it cannot say which matters; (3) the acceptance interval (0.19 to 0.98) is very wide; (4) 'works closely with' is not the same as trust or credibility and was not tested directly by any source found; (5) several key studies were read only as abstracts.",
+  "counter_evidence": [
+    "Bloom and Hautaluoma 1987: supervisor credibility did not change how people responded to positive against negative feedback in scenarios.",
+    "Podsakoff and Farh 1989: negative feedback raised performance overall in the lab, with credibility altering the effect and not being shown as a precondition.",
+    "Rascle et al. 2019, Study 2: every group improved, including those given feedback by a non-expert outsider.",
+    "Naskar 2026: outside coaches beat internal HR. This cuts against a need to work closely with the source, though the comparison was HR and not the line manager.",
+    "Yeager et al. 2014: low trust could be offset by how the criticism was framed. The strongest effect was among the least trusting students, not the most.",
+    "Lampe et al., 2023 dissertation version (see the separate Lampe results file): similarity to the supervisor, their credibility proxy, had no significant effect on improvement. Zyberaj also finds similarity near zero for acceptance."
+  ],
+  "bearing_on_the_claim": "SPECIFIC PRAISE: no direct bearing. SELECTIVE CRITICISM: qualifies it. Credibility goes with willingness to act on criticism, and frequent criticism goes with lower trust, which is consistent with choosing points carefully but does not test how many to raise. GIVING A REASON: indirect support. Guo found the harm of frequent criticism was weaker when employees believed the motive was to help them perform, and Yeager found that stating the motive helped the least trusting. Both concern the reason for giving the feedback, not the cause of the fault. LAMPE'S INTERVIEW REMARK ('really depends on the relationship with your supervisor'): the direction agrees with independent research on acceptance. The stronger reading, that feedback only works from a trusted or close supervisor, is not supported.",
+  "applies_to_software_teams": "Has to be carried over. Samples are bank, manufacturing, federal and mixed employees, plus students. One search for software teams found work on trust in pull requests and code review between peers, and nothing on trust in a manager's feedback.",
+  "manager_implication": "Do not assume a well-written review will be accepted on its wording alone. Base criticism on work you have seen, since credibility and perceived accuracy go together. Say why you are raising the point and that you expect the person can meet the standard, especially where trust is low. Treat constant criticism as a cost to trust. Low trust is not a reason to withhold feedback: no source here shows that it stops working. These are inferences from the research, not tested advice for written reviews.",
+  "urls": [
+    "https://doi.org/10.1007/s12144-026-09323-y",
+    "https://extern.fis.uni-bamberg.de/files/1ea93b5f-6fc4-4e21-bd1e-6eb4f96b302b/fisba116557.pdf",
+    "https://doi.org/10.1037/0021-9010.89.6.1057",
+    "https://blogs.wpcarey.asu.edu/20060215-fear-and-loathing-office-studying-art-performance-review",
+    "https://doi.org/10.1108/02683940410520637",
+    "https://doi.org/10.1016/0749-5978(89)90034-4",
+    "https://doi.org/10.1177/014920638601200402",
+    "https://doi.org/10.1002/hrm.21499",
+    "https://doi.org/10.1108/lodj-05-2023-0227",
+    "https://doi.org/10.1080/00224545.1987.9713712",
+    "https://dspace.stir.ac.uk/bitstream/1893/28495/1/Rascle%20et%20al.%20%282019-in%20press%29.pdf",
+    "https://sparq.stanford.edu/sites/g/files/sbiybj19021/files/media/file/yeager_et_al._2014_-_breaking_the_cycle_of_mistrust.pdf",
+    "https://www.emerald.com/mrr/article/49/13/186/1411635/How-task-complexity-influences-the-impact-of"
+  ],
+  "access_status": [
+    "Zyberaj 2026: full text obtained; abstract, study and results tables, results, part of the discussion and limitations read.",
+    "Kinicki 2004, Steelman and Rutkowski 2004: abstracts only (OpenAlex). Correlations are second-hand from Zyberaj's Table 2. Kinicki also via an ASU business school article, read through a summarising tool.",
+    "Podsakoff and Farh 1989: 1986 conference abstract read (OpenAlex); 1989 details from search results quoting a library record. Open the paper before citing it in detail.",
+    "Earley 1986, Pichler 2012, Guo 2024, Bloom and Hautaluoma 1987: abstracts only (OpenAlex). Pichler's effect sizes not seen; his dissertation was access-restricted.",
+    "Rascle 2019 (accepted manuscript) and Yeager 2014: full text obtained; abstract, key results and limitations passages read.",
+    "Naskar 2026: open access, read through a summarising tool that covered most but not all of the page. Check figures against the article before quoting.",
+    "Lampe remarks and 2023 dissertation result: taken from the existing Lampe results file, not reopened."
+  ],
+  "uncertain": [
+    "funding_or_interest"
+  ]
+}

@@ -1,0 +1,32 @@
+fields:
+  basic_info:
+    - {name: name, description: "Name of the study, body of research or article.", detail_level: brief}
+    - {name: authors, description: "Authors and affiliations.", detail_level: brief}
+    - {name: date_and_venue, description: "Publication date, journal or outlet, and DOI.", detail_level: brief}
+    - {name: source_type, description: "Peer-reviewed study, meta-analysis, working paper, thesis, practitioner article or journalism.", detail_level: brief}
+    - {name: funding_or_interest, description: "Who paid or supplied data, and any interest in the answer.", detail_level: brief}
+
+  claim:
+    - {name: summary, description: "What it found or argues, in plain words.", detail_level: moderate}
+    - {name: key_figures, description: "Exact numbers with unit, population and effect size.", detail_level: detailed}
+    - {name: exact_quotes, description: "Short verbatim quotes with source and page or section.", detail_level: moderate}
+
+  evidence:
+    - {name: method_and_sample, description: "Design, sample size, population and setting. Say whether counts are people, reviews or effects.", detail_level: detailed}
+    - {name: feedback_type, description: "Written review, spoken, code review comment, lab-task feedback or other.", detail_level: brief}
+    - {name: feedback_direction, description: "Strengths, weaknesses or both, and whether results differ between them.", detail_level: brief}
+    - {name: outcome_measured, description: "Performance, learning, motivation, fairness, mood or other, and how it was measured.", detail_level: brief}
+    - {name: causal_or_associational, description: "What the design can show, in the authors' terms where possible.", detail_level: brief}
+    - {name: limitations, description: "Limits the authors state, and others that matter.", detail_level: moderate}
+    - {name: counter_evidence, description: "Findings or critics that cut the other way.", detail_level: moderate}
+
+  relevance:
+    - {name: bearing_on_the_claim, description: "Supports, qualifies or contradicts each part: specific praise, selective criticism, giving a reason.", detail_level: moderate}
+    - {name: applies_to_software_teams, description: "Whether it covers software teams or has to be carried over.", detail_level: brief}
+    - {name: manager_implication, description: "What a manager writing a review could do with it.", detail_level: moderate}
+
+  sources:
+    - {name: urls, description: "All sources consulted, primary first.", detail_level: brief}
+    - {name: access_status, description: "For each source: read in full, abstract only, secondary report or search snippet.", detail_level: moderate}
+
+uncertain: []
