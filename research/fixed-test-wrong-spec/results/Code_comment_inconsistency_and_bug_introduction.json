@@ -1,0 +1,55 @@
+{
+  "name": "Investigating the Impact of Code Comment Inconsistency on Bug Introducing (arXiv 2409.10781)",
+  "author_or_owner": "Shiva Radmanesh (University of Calgary), Aaron Imani, Iftekhar Ahmed and Mohammad Moshirpour (University of California, Irvine)",
+  "date": "Submitted to arXiv 16 September 2024; v1 is the only version. The commit window mined from the Apache repositories is not reported. Older than the 2025-26 spec-driven period, so background only.",
+  "source_type": "Preprint, marked 'Manuscript submitted to ACM'. Searches found no peer-reviewed version (absence not proven). Same work as Radmanesh's master's thesis, University of Calgary, 18 September 2024.",
+  "funding_or_interest": "[uncertain] None stated; the acknowledgments section is empty. The thesis record lists a withhold request form that mentions a patent application among possible reasons, but does not say which reason applied.",
+  "summary": "In eight Apache Java projects, method changes whose comment no longer matched the code (as judged by GPT-3.5) had about 1.5 times the odds of sitting in a bug-introducing commit, compared with changes whose comment matched. That is for comparisons against commits from the previous 7 days. Over 14 days the figure falls to 1.14. The authors read this as an effect that is strongest straight after the mismatch appears and then fades. It is an association, not a demonstrated cause.",
+  "key_figures": [
+    "Odds ratio 1.52 for the 7-day window (Section 4.2; Table 7 total 1.5195). The abstract rounds to 'around 1.5 times'.",
+    "Odds ratio 1.14 for the 14-day window (Section 4.2; Table 8 total 1.1393).",
+    "Table 6: recent week 1.52, earlier week 0.946. In the week before last there is no raised risk at all; the point estimate is slightly below 1. The text does not say this plainly.",
+    "Per project, 7 days (Table 7): 1.51, 2.44, 1.76, 2.68, 0.72, 1.50, 1.31, 1.24. Seven of eight above 1, one below.",
+    "Per project, 14 days (Table 8): 0.73, 1.20, 0.96, 2.02, 0.92, 1.59, 1.16, 1.18. Three of eight below 1.",
+    "Per project, earlier week alone (Table 6): 0.30, 0.94, 0.74, 1.56, 1.04, 2.84, 1.05, 1.17. No consistent direction.",
+    "Table 7 total cells are method-level data records, not commits: 5,067 inconsistent and 34,183 normal records in bug-introducing commits; 3,313 inconsistent and 33,962 normal in non-bug-introducing commits.",
+    "Our arithmetic from Table 7: 76,525 records, of which 8,380 (11.0%) were judged inconsistent. This is a share of commented methods that differed within the window, not of all comments.",
+    "Detector benchmark, 1,000 manually verified CUP2 instances (Table 3): fine-tuned GPT-3.5 precision 94.4%, recall 82.95%, F1 88.30%; next best ADVOC F1 73.6%.",
+    "Detector benchmark, full test set of 385,258 instances with 7,359 positives (Table 2; counts in Section 4.1): precision 90.97%, recall 96.38%, F1 93.60%.",
+    "Without fine-tuning (Table 1): zero-shot F1 54.91%, few-shot F1 61.68%.",
+    "Internal discrepancy: Table 4 (7-day 'general results') gives 2,710 / 36,672 / 2,342 / 44,907, which works out at 1.42, not 1.52. Its counts do not match Table 7's totals. Table 5 and Table 8 also differ in counts, though both give about 1.14. The paper does not explain this.",
+    "Our recalculation: leaving out project 4, the 7-day pooled odds ratio drops from 1.52 to 1.38. Stratifying by project (Mantel-Haenszel) gives 1.47 for 7 days and 1.18 for 14 days."
+  ],
+  "exact_quotes": [
+    "\"inconsistent changes are around 1.5 times more likely to lead to a bug-introducing commit than consistent changes\" (Abstract)",
+    "\"Inconsistent changes are approximately 1.52 times more likely to result in a bug-introducing commit compared to regular changes within a one-week period and 1.14 times more likely within a two-week period.\" (Section 4.2, Finding)",
+    "\"Bug-introducing commits are more likely to be influenced by recent inconsistent changes than those that occurred earlier.\" (Section 4.2, Finding)",
+    "\"While LLMs like GPT-3.5 offer significant improvements over traditional methods, they are not infallible and may still produce false positives or negatives.\" (Section 6.1)",
+    "\"Given the absence of ground truth labels for our data records\" (Section 3.2.2, on the Apache data)",
+    "Contrast, Ibrahim et al.: \"inconsistent changes do not necessarily increase the number of future bugs\" (Section 9)"
+  ],
+  "method_and_sample": "Observational repository mining with an odds ratio comparison. Data records were built from 32 Apache Java projects, but only 8 were analysed, because of LLM cost; the eight are numbered, not named. GitCProc identified bug-fixing commits and the SZZ algorithm traced them back to bug-introducing commits. Per project, bug-introducing commits were sampled at 90% confidence and 10% margin of error, with an equal number of other commits as a baseline (documentation-only and test-only commits removed from the baseline). Each sampled commit was compared with every commit in the previous 7 days, then 14 days. Each method that differed, and had a summary comment, became one record. Records judged inconsistent were the exposed group. The number of commits sampled is not reported.",
+  "how_contradiction_was_judged": "By GPT-3.5, prompted to compare the newer comment with both the old and new code. 'Outdated' means the comment fits the old code but not the new; 'earlier outdated' means it fits neither and is unchanged; both count as inconsistent. Accuracy was measured only on the separate CUP2 benchmark (88.30% F1 on the verified sample). That benchmark tests whether the old comment needed changing, which the authors say is a different question from the one used in the bug analysis. No accuracy figure is given for the Apache records; the authors say the model's written rationales 'enabled' manual evaluation but report no sample size or result. It is also unclear whether the bug analysis used the fine-tuned model.",
+  "persistence_of_drift": "Not reported. The study does not follow an inconsistency until it is repaired, so gives no lifetime or repair rate. The 7-day and 14-day windows measure the gap between compared commits, not the age of the mismatch: 'earlier outdated' records, whose mismatch predates the window, are included in the exposed group in both.",
+  "which_side_was_right": "Not established. Inconsistent records are labelled 'outdated', which presumes the comment is the stale side. The paper does not check whether the code was the wrong side.",
+  "limitations": "Stated: LLM false positives and negatives; unaccounted temporal factors; only eight Apache projects; incomplete bug history affecting GitCProc. Visible in the paper: (1) no confidence intervals, p-values or significance tests; (2) no controls for change size, file churn, complexity or author, so hurried or large changes could cause both the stale comment and the bug; (3) many records can come from one commit, so they are not independent; (4) the comparison runs up to and includes the sampled commit, so the mismatch may be created by the same commit as the bug and need not come first or mislead anyone; (5) nothing longer than 14 days was tested, and the 'earlier outdated' group is not reported separately, so the claim of decay with the age of the mismatch is not directly tested; (6) an odds ratio is worded as 'times more likely', and because bug-introducing commits were deliberately sampled in equal numbers, absolute risk cannot be read from the tables; (7) errors in the tables: Table 4 and Table 7 disagree, Table 7 project 2 shows 250 where the printed ratio and total require 25, Table 1 swaps recall and F1 for fine-tuning relative to Table 3, and Just-In-Time and ADVOC have identical rows in Table 2.",
+  "counter_evidence": "Ibrahim et al. (Journal of Systems and Software; author preprint dated September 2011), on FreeBSD, PostgreSQL and Eclipse, found that inconsistent changes are not necessarily correlated with more bugs. The risk lay in departing from the usual habit, for example missing a comment update where comments are usually updated. They also state their models cannot show causation. On timing they assume the opposite pattern: that out-of-date comments become more likely to cause bugs as time goes by, as developers forget the context. That is their reasoning, not a tested result. Inside this paper, project 5 at 7 days, three of eight projects at 14 days, and the pooled earlier week (0.946) all fall below 1.",
+  "evidence_directness": "Analogue. It concerns Java method comments, not specs, scenarios or tests, and human-era Apache projects rather than agent-written code.",
+  "remedy_and_its_evidence": "Recommends fixing inconsistencies as soon as possible and suggests AI-driven detection tools. Only recommended: no intervention was tested, and nothing shows that updating comments reduced bugs. Linking descriptions to tests is not discussed.",
+  "use_in_the_thought": "Supports at most one cautious sentence: in one preprint covering eight Apache Java projects, changes with a mismatched comment had about 1.5 times the odds of being in a bug-introducing commit over a one-week window, and 1.14 over two weeks. If used, say it is comments rather than specs, association rather than cause, and that GPT-3.5 made the judgement. It does not support 'a stale spec causes bugs', 'stale specs get more dangerous the longer they sit', or any claim about how long drift lasts. The fading effect cuts against an argument that long-lived drift is the costly kind, though the design cannot settle that either. Do not quote the 88% or 94% benchmark scores as the accuracy of the bug finding. Given the table discrepancies and lack of significance tests, it is weak enough to leave out; if a consequence is needed, pair it with Ibrahim et al.",
+  "urls": [
+    "https://arxiv.org/abs/2409.10781",
+    "https://arxiv.org/pdf/2409.10781",
+    "https://prism.ucalgary.ca/items/0d6628fc-72b6-4d5a-afaf-05155d9dc176/full",
+    "https://sail.cs.queensu.ca/data/pdfs/JSS_OnTheRelationshipBetweenCommentUpdatePracticesAndSoftwareBugs.pdf"
+  ],
+  "access_status": [
+    "arXiv 2409.10781 PDF: body text and all tables read (Sections 1 to 7); replication package at anonymous.4open.science not opened",
+    "arXiv abstract page: read",
+    "Calgary thesis: repository record and abstract only, thesis PDF not opened",
+    "Ibrahim et al. author preprint: abstract, threats to validity, conclusion and parts of the method and discussion read; not read in full"
+  ],
+  "uncertain": [
+    "funding_or_interest"
+  ]
+}
