@@ -51,8 +51,8 @@ const dateFormatter = new Intl.DateTimeFormat("en-GB", {
       <ul class="thoughts-list" role="list">
         {
           thoughts.map((thought) => (
-            <li id={thought.id}>
-              <h2>{thought.title}</h2>
+            <li>
+              <h2 id={thought.id}>{thought.title}</h2>
               <time class="thought-date" datetime={thought.date.toISOString()}>
                 {dateFormatter.format(thought.date)}
               </time>
@@ -98,6 +98,11 @@ const dateFormatter = new Intl.DateTimeFormat("en-GB", {
   .thoughts-list {
     display: grid;
     gap: var(--space-xl);
+  }
+
+  /* Direct links to a thought must land below the sticky header. */
+  .thoughts-list h2 {
+    scroll-margin-top: var(--header-offset);
   }
 
   .thoughts-list li + li {
