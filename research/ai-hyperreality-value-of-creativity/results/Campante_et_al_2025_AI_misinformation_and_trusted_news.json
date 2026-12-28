@@ -1,0 +1,75 @@
+{
+  "name": "GenAI Misinformation, Trust, and News Consumption: Evidence from a Field Experiment",
+  "author_or_owner": "Filipe Campante (Johns Hopkins, NBER), Ruben Durante (National University of Singapore, ICREA-UPF), Felix Hagemeister (Süddeutsche Zeitung Digitale Medien) and Ananya Sen (Carnegie Mellon)",
+  "date": "Working paper August 2025 (NBER w34100; also CEPR DP20526). Version read: September 2025. Pre-registered 12 February 2025. Quiz fielded 25 February to 9 March 2025 on the website, subscriber email 1 March; subscriptions followed for five months.",
+  "source_type": "Working paper reporting a pre-registered field experiment. No journal publication found in searches on 28 December 2026.",
+  "funding_or_interest": "Durante acknowledges EU Horizon grant 101125953; Sen acknowledges the Andrew Carnegie Fellows Program. One author works for the newspaper's digital arm, the paper ran the experiment on its own platform, and it sells itself on telling real from AI content (section 1). It has a commercial interest in the finding. No separate conflict-of-interest statement was found in the PDF.",
+  "cited_by_shenton": "No. The Shenton results file records that he cites no empirical study of AI-made art, and this study is not in its list of works he discusses.",
+  "summary": "Readers of the German newspaper Süddeutsche Zeitung (SZ) took a picture quiz. One group tried to spot AI-made images, and mostly failed. The other group answered geography questions about real photographs. The AI quiz made readers more worried about misinformation and slightly less trusting of all six outlets and platforms reported, SZ included. Even so, tracked subscribers who took it visited SZ a little more over the following days and were a little less likely to have cancelled five months later. What they said they would pay for a subscription did not change on average. The authors argue that when fakes spread, a source seen as able to sort real from fake gains value relative to the alternatives.",
+  "claim_tested": "Real behaviour, in news. It tests whether being shown how hard fakes are to spot raises use of an already trusted source. It does not test an AI-label penalty or a boost to human-made work. An analogue only.",
+  "key_figures": [
+    "Survey sample: 17,199 readers (8,674 control, 8,525 treatment), 94% of them SZ subscribers. Tracked sample: about 6,000 subscribers who consented to tracking, roughly 34% of the survey sample (Table 1; section 4.2).",
+    "Quiz difficulty: treated readers averaged 0.9 of 3 correct; 2% got all three right and 36% got all three wrong (footnote 7). Control quiz: 88% average correct rate (section 4.1).",
+    "Concern about misinformation: +0.223 on a 0 to 6 scale, about 0.31 SD, p < 0.01 (Table A.1; section 5.1.1).",
+    "Trust in SZ content: -0.019 on a 0 to 3 scale, p < 0.01, from a control average of 2.91 (Table A.1; section 5.1.1). That is about 0.06 SD (our arithmetic: 0.019 / 0.334). The abstract's '-0.1 s.d.' is a rounded figure covering all outlets.",
+    "Stated willingness to pay for SZ: -0.085 euros a month on a 0 to 45 euro slider, SE 0.184, p = 0.648, not significant (Table A.1; Figure 2).",
+    "Daily visits, first 3 days: +0.114 visits on a sample mean of 4.69, about 2.5%, p < 0.05. First 5 days: +0.085, p < 0.05. First 10 days: +0.074, p < 0.05. First 14 days: +0.067, significant only at 10% (Table 2).",
+    "Daily visits in separate windows: days 1-5 +0.085 (p < 0.05); days 6-10 +0.063 (p = 0.13); days 11-15 +0.051 and days 16-20 +0.033, both not significant (Table A.4; section 5.2.1).",
+    "Still subscribed after 5 months: +0.0109, or 1.1 percentage points, SE 0.0046, p < 0.05, n = 6,158, sample mean 96.7%. At 2 months +0.0042 (not significant), 3 months +0.0068 (p < 0.05), 4 months +0.0074 (10% level only) (Table 3).",
+    "Cancellations: the authors say 'around 1/3 lower'. From Table 3, about 3.8% of control and 2.7% of treated subscribers had left by month 5, a cut of about 28% (our arithmetic, assuming equal group sizes).",
+    "Authors' scaling estimate: about 380,000 euros a year in extra subscription revenue (section 5.2.3; rounded to 400,000 in the introduction). A back-of-the-envelope figure, not a measured result."
+  ],
+  "exact_quotes": [
+    {
+      "quote": "daily visits to SZ digital content rose by 2.5% in the days following the treatment.",
+      "location": "Campante et al., September 2025 PDF, abstract"
+    },
+    {
+      "quote": "the relative value of trustworthy news sources rises with the prevalence of misinformation, boosting engagement with these sources even as trust in news content declines.",
+      "location": "Campante et al., September 2025 PDF, abstract"
+    },
+    {
+      "quote": "when trust becomes relatively scarce, trustworthiness becomes more valuable.",
+      "location": "Campante et al., September 2025 PDF, section 1, pp. 1-2 (the word 'valuable' is split across the page break; the sentence opens 'Yet,')"
+    },
+    {
+      "quote": "Less clear is how low-trust or less engaged readers would react to the same intervention.",
+      "location": "Campante et al., September 2025 PDF, section 6, p. 47"
+    },
+    {
+      "quote": "it is not enough to maintain a given level of trustworthiness.",
+      "location": "Campante et al., September 2025 PDF, section 6, p. 49"
+    }
+  ],
+  "method_and_sample": "Randomised field experiment on SZ's own platform. Subscribers were emailed and 1% of website visitors saw a pop-up, both inviting them to a survey on 'the impact of images'. Those who clicked were randomised. Treatment: three pairs of news images, each with one real and one AI-made picture, with the right answer shown after each. Control: three pairs of real images on similar topics, with questions about which country they showed. Afterwards readers rated quiz difficulty, concern about misinformation, willingness to pay, and trust in SZ, other media and social platforms. Subscribers who had consented before the quiz were tracked for visits and subscription status. Visits were analysed by difference-in-differences with 21 days of prior data; subscriptions by comparing groups. Not an art study: the images were news photographs of floods, politicians and protests.",
+  "label_and_comparison": "Real and AI images were shown side by side and the true answer was disclosed after each guess, so readers learned they had been fooled. Control readers saw only real images, and AI was not mentioned. Readers never compared an AI-made news product with a human-made one. The outcome is use of a newspaper, not judgement of the images. Participants were not told the quiz was part of a study with different conditions.",
+  "ai_quality": "Midjourney and Magicstudio, early 2025; versions not stated. Prompted with real reference images and chosen by the researchers. Convincing enough that readers averaged about 29% correct with four answer options.",
+  "outcome_type": "Observed behaviour (site and app visits, subscription retention), plus survey ratings and a hypothetical, unincentivised willingness to pay.",
+  "effect_size_and_direction": "Concern rose by about 0.31 SD. Trust fell slightly for every outlet reported, including SZ. Stated willingness to pay did not change (p = 0.648). Visits rose about 2.5% over three days and then faded: the text says the effect lasted more than two weeks, but that rests on cumulative windows, and no separate window after day 5 is significant. Retention was 1.1 percentage points higher at five months (p < 0.05). In subgroups, the visit gain was significant among readers who found the quiz hard (+0.121) and not among those who did not (+0.022); among readers with low interest in politics (+0.139) and not high (+0.060); and among heavy readers (+0.148, 10% level only) and not light ones (+0.029) (Table 5). Those who found the quiz easier said they would pay 1.15 euros less (p < 0.01); those who found it hard said they would pay more, by about 3.9% of the average (Table 4). The authors warn that difficulty was not randomly assigned.",
+  "limitations": "Stated by the authors: the sample already trusted SZ, and it is unclear how low-trust or less engaged readers would respond; behaviour on other sites was not observed; quiz difficulty was not randomised, so that split is not clearly causal; prior beliefs were not measured. Visible in the source: one newspaper, in one country, just after a federal election; volunteers who chose to take a quiz, and only about a third agreed to tracking; effects are small and several sit near the 5% line; the treatment both raised concern and told readers they had failed, on SZ's own site, so the cause of the behaviour is inferred; almost all subscriptions renew automatically, so retention means not cancelling, not a fresh decision to buy. The pre-registration says the direction of the subgroup effects was 'ambiguous' beforehand, and the politics split was not pre-registered.",
+  "counter_evidence": "Within the paper: trust in SZ itself fell and average stated willingness to pay did not move. The authors' own model also predicts that demand for good sources falls if misinformation degrades all sources equally (Result 1), and that the bar for benefiting keeps rising as fakes improve. Outside it: Tulin et al. (2025, International Journal of Communication 19, 897 Canadian adults) found that videos explaining how AI can make political disinformation led people to rate more news as fake (OR = 1.16, p = .019). The effect did not differ significantly between fake and genuine news, and people got no better at telling them apart. That study did not measure use of trusted sources, so it qualifies the optimistic reading without contradicting the result. No replication of the SZ experiment was found.",
+  "proposed_mechanism": "Relative reliability. Fakes make all information worse, but a source thought able to filter them loses less, so its advantage over the alternatives grows. This is about accuracy and verification. It is not about effort, intention, contact with a maker, uniqueness or a belief that creativity is human. The authors checked for a novelty or entertainment effect and found no extra clicks on other surveys and no shift in topics read.",
+  "intrinsic_or_psychological_value": "Inference, not a claim by the authors: the newspaper did not change, but readers' use of it did, so the shift came from context and not from anything new in the product. The value involved is practical, since a reliable source helps people avoid being misled. That differs from art, where a painting need not be true to be worth looking at. The study therefore cannot show whether human origin has value in itself.",
+  "fidelity_to_summary": "Not mentioned in source_summary.md, which contains no reference to this study, to news or to misinformation. It was added as an outside test of the article's thesis.",
+  "use_in_the_piece": "Supports: in one real setting, showing people how convincing fakes are led to slightly more use of a source they already trusted, and the effect showed in behaviour as well as in answers to a survey. It is the closest behavioural parallel here to the idea that convincing simulation makes people value the genuine article more. Does not support: any claim about art, music or creative work, any premium for human makers, or any rise in what people say they will pay. Avoid saying that AI fakes 'increased trust' (trust fell), that readers 'paid more' (they cancelled less), that readers in general turned to quality news (these were mostly existing subscribers of one paper), or that retention rose by a third (cancellations fell by about that much, from a low base). Call it a working paper with a co-author at the newspaper, and say plainly that it is an analogy.",
+  "urls": [
+    "https://filipecampante.org/wp-content/uploads/2025/06/Ai_Awareness_Sep25.pdf",
+    "https://www.nber.org/papers/w34100",
+    "https://cepr.org/publications/dp20526",
+    "https://ideas.repec.org/p/cpr/ceprdp/20526.html",
+    "https://www.socialscienceregistry.org/trials/15359",
+    "https://heinz.cmu.edu/media/2025/August/in-survey-of-readers-of-german-newspaper-ai-driven-misinformation-found-to-lower-trust-but-also-to-raise-engagement-with-trustworthy-news-sources",
+    "https://www.niemanlab.org/2025/08/trusted-news-sites-may-benefit-in-an-internet-full-of-ai-generated-fakes-a-new-study-finds/",
+    "https://pure.uva.nl/ws/files/295902326/Echoes_of_Doubt.pdf"
+  ],
+  "access_status": {
+    "Author-hosted PDF, September 2025": "Main text read (sections 1 to 6). Appendix tables A.1, A.4, A.5 and A.9 read; the other appendix tables were not.",
+    "NBER w34100": "Not opened: the site returned 403. The NBER version was not compared with the September 2025 PDF.",
+    "CEPR DP20526": "Not opened. IDEAS record read through a page-summary tool; the CEPR column on the study returned 403.",
+    "AEA registry entry 15359": "Read through a page-summary tool, not in the original.",
+    "Carnegie Mellon press release": "Secondary; read through a page-summary tool.",
+    "Nieman Lab article": "Secondary; read through a page-summary tool. Not used for figures.",
+    "Tulin et al. 2025": "Abstract and main results paragraph read in the published PDF."
+  },
+  "uncertain": []
+}

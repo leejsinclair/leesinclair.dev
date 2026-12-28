@@ -1,0 +1,199 @@
+{
+  "name": "AI music and art sales in the market: Deezer/Ipsos surveys (2025 and 2026), The Velvet Sundown, Breaking Rust's 'Walk My Walk', and Christie's Augmented Intelligence sale",
+  "author_or_owner": {
+    "Deezer/Ipsos": "Commissioned by Deezer (music streaming company, Paris); fielded by Ipsos Digital",
+    "The Velvet Sundown": "Anonymous AI music project on Spotify; reported by Rolling Stone (Brian Hiatt) and Digital Music News",
+    "Breaking Rust": "AI country act; Aubierre Rivaldo Taylor is the listed songwriter. Sales data from Luminate, reported by Billboard and NBC News",
+    "Christie's": "Christie's New York, online sale 23942, 'Augmented Intelligence'"
+  },
+  "date": {
+    "Deezer/Ipsos 2025": "Published 12 November 2025; fielded 6-10 October 2025",
+    "Deezer/Ipsos 2026": "Second edition published 17 November 2026; fielded 9-14 October 2026",
+    "The Velvet Sundown": "Appeared June 2025; AI origin confirmed in its Spotify bio, reported 5 July 2025",
+    "Breaking Rust": "No. 1 on Billboard's Country Digital Song Sales chart dated 8 November 2025, and again on the chart dated 15 November 2025 (sales week ending 6 November)",
+    "Christie's": "Online sale 20 February to 5 March 2025"
+  },
+  "source_type": "Commissioned company survey (Deezer/Ipsos), platform data published by the company concerned (Deezer), auction records (Christie's) and journalism (Billboard, NBC News, Rolling Stone, The Art Newspaper). None of it is peer-reviewed.",
+  "funding_or_interest": {
+    "Deezer/Ipsos": "Deezer paid for both surveys. It tags AI music, sells its AI-detection technology and in December 2026 launched a filter that hides AI tracks, so it gains from findings that people cannot detect AI and want labels. The upload, stream and fraud figures are Deezer's own and no independent audit was found.",
+    "Christie's": "The seller reporting on its own sale. Bidder and registrant percentages are its own.",
+    "Breaking Rust": "Luminate is the industry's sales-data supplier. The act's owner gained publicity from the chart position; no proof of manipulation was found.",
+    "The Velvet Sundown": "The project calls itself a 'provocation', so publicity was part of the aim."
+  },
+  "cited_by_shenton": "No. None of these cases appears in the result file for Shenton's article, which was based on a full read. Nor do they appear in source_summary.md.",
+  "summary": "AI work can find an audience and some buyers, but these cases are much smaller than the headlines suggest. In Deezer's 2025 survey, 97% failed a three-track listening test, and 80% wanted AI music labelled. An AI country song reached No. 1 on a US chart with roughly 2,000 to 3,000 paid downloads. The Velvet Sundown passed one million monthly Spotify listeners after press coverage and its own AI admission; archived Spotify pages show about 109,000 by October 2026. Christie's AI sale took $728,784 with fees, but half of the 28 lots that sold went below their low estimate once fees are removed. None of these cases measures whether human-made work gained value.",
+  "claim_tested": "None directly. The surveys record stated attitudes to labels. The music and auction cases are real behaviour in the market, but without a comparison group. They do not test an AI-label penalty or a boost to human work.",
+  "key_figures": {
+    "Deezer/Ipsos 2025 (Deezer press release, key results and methodology note)": [
+      "9,000 adults in 8 countries; 6,791 of them music streaming users",
+      "97% 'couldn't tell the difference' in a blind test with two AI songs and one real song (all respondents)",
+      "80% agree fully AI-generated music should be clearly labelled (all respondents)",
+      "52% uncomfortable at not being able to tell the difference; 71% surprised by the result (all respondents)",
+      "45% of streaming users would like to filter out fully AI music; 40% would skip it without listening; 66% would listen at least once out of curiosity",
+      "52% say fully AI songs should not be in the main charts alongside human songs; 11% would treat them equally",
+      "69% believe payouts for fully AI music should be lower than for human-made music"
+    ],
+    "Deezer/Ipsos 2026 (Deezer press release)": [
+      "9,000 people in the same 8 countries; 6,672 streaming users",
+      "80% want both fully AI and AI-assisted music labelled",
+      "41% of streaming users would like to filter out fully AI music; 43% would skip it without listening (+3 points); 61% would listen once out of curiosity (-5 points)",
+      "60% say fully AI songs should not be in the main charts (+8 points); 7% would treat them equally (-4 points)",
+      "74% of streaming users think they have no fully AI music in their playlists. Separately, Deezer's internal data found nearly 57% of over 53,000 people joining in October had at least one such track. These are two different groups, so the figures are not a matched comparison."
+    ],
+    "Deezer platform data (press releases)": [
+      "November 2025: about 50,000 fully AI tracks a day, 34% of daily deliveries; about 0.5% of streams; up to 70% of those streams fraudulent",
+      "July 2026: nearly 90,000 a day, over 50% of daily uploads at peak in June 2026; 1-3% of streams; up to 85% of those streams fraudulent in 2025, against 8% of streams across the whole catalogue",
+      "Deezer excludes detected AI tracks from algorithmic recommendations and editorial playlists, and says this is why their share of streams is low"
+    ],
+    "Breaking Rust": [
+      "'More than 2,000 copies in the U.S.' in the week ending 6 November 2025 (Billboard, Nashville reactions article, citing Luminate)",
+      "'Approximately 3,000 track downloads' in the same week (Billboard, 'AI Music Artists Are on the Charts', citing Luminate)",
+      "'About 2,500 digital downloads' to debut at the top (NBC News, citing Luminate)",
+      "Same week: Taylor Swift's 'The Fate of Ophelia' sold 29,000 copies to top the all-genre download chart. Adele's 'Hello' sold 636,000 in the equivalent week of 2015 (Billboard)",
+      "Breaking Rust ranked No. 228 among country artists by equivalent album units; Morgan Wallen, No. 1, had 113 times as many (Billboard)",
+      "9.3 million US streams to date in November 2025 (Billboard, citing Luminate)",
+      "Downloads were about 2% of US recorded music revenue in 2024, $329 million (Billboard, citing the RIAA)"
+    ],
+    "The Velvet Sundown (Spotify monthly listeners)": [
+      "Over 900,000 on 5 July 2025, when the AI origin was confirmed (Rolling Stone)",
+      "1.07 million on 7 July 2025 (Digital Music News)",
+      "117.8K on 12 August 2026 and 109.1K on 12 October 2026 (Spotify artist page, Internet Archive captures)",
+      "Calculated: about 90% below the 1.07 million figure by October 2026"
+    ],
+    "Christie's (sale page, all 34 lots)": [
+      "Total $728,784 including buyer's premium; 28 of 34 lots sold (82%)",
+      "Top lot: Refik Anadol, Machine Hallucinations - ISS Dreams - A, $277,200 with fees, estimate $150,000-$200,000: 38% of the sale total (calculated)",
+      "Christie's pre-sale low estimate of $600,000, without fees (The Art Newspaper). The published low estimates of all 34 lots add up to $806,100 (calculated from the sale page; HENI gives the same sum)",
+      "Calculated: removing a 26% buyer's premium gives a hammer total of $578,400, below both low-estimate figures",
+      "Calculated on hammer prices: of 28 sold lots, 14 fell below the low estimate, 10 landed within the estimate and 4 went above it",
+      "9 of the 28 sold lots drew a single bid (calculated from bid counts on the sale page)",
+      "The highest-estimated lot, Pindar Van Arman's Emerging Faces ($180,000-$250,000), did not sell",
+      "37% of registrants were new to Christie's and 48% of bidders were Millennials or Gen Z (Christie's statement via ArtDaily)"
+    ]
+  },
+  "exact_quotes": [
+    {
+      "quote": "97% couldn't tell the difference between fully AI-generated music and human-made music in a blind test with two AI songs and one real song",
+      "source": "Deezer press release, 12 November 2025, key results"
+    },
+    {
+      "quote": "That's all it takes to top a genre download chart these days.",
+      "source": "Billboard, 'AI Music Artists Are on the Charts, But They Aren't That Popular - Yet', November 2025"
+    },
+    {
+      "quote": "Breaking Rust's \"Walk My Walk\" sold more than 2,000 copies in the U.S. for the tracking week ending Nov. 6, according to Luminate",
+      "source": "Billboard, Nashville executives' reactions article, November 2025"
+    },
+    {
+      "quote": "This isn't a trick - it's a mirror. An ongoing artistic provocation designed to challenge the boundaries of authorship, identity, and the future of music itself in the age of AI.",
+      "source": "The Velvet Sundown's Spotify bio, quoted in Rolling Stone, 5 July 2025 (original has an em dash)"
+    },
+    {
+      "quote": "totalled a middling $728,784 (with fees), against a pre-sale low estimate of $600,000 (calculated without fees)",
+      "source": "Anna Brady, The Art Newspaper, 5 March 2025"
+    },
+    {
+      "quote": "This is because all AI-detected tracks are automatically excluded from algorithmic recommendations and editorial playlists, drastically limiting their organic reach.",
+      "source": "Deezer press release, 21 July 2026, explaining the 1-3% share of streams"
+    }
+  ],
+  "method_and_sample": {
+    "Deezer/Ipsos": "Online survey by Ipsos Digital with national quotas. The 2025 release does not give the split by country. The 2026 scorecards give 1,000 per country and 2,000 in the US, plus 1,500 booster interviews. The listening test used three tracks. The tracks, the generators used, the exact question and the scoring rule are not given in the releases read. Age range is reported as 18-65 in the Deezer releases and 18+ in Ipsos's own 2025 page and the 2026 scorecards.",
+    "The Velvet Sundown": "Not a study. Public listener counts for one act, at a few points in time.",
+    "Breaking Rust": "Not a study. Weekly US paid downloads for one song, from Luminate as reported by the press.",
+    "Christie's": "Not a study. One online auction of 34 lots dating from 1966 to 2025, by named artists. Lot-level estimates, prices and bid counts were read from the sale page. Hammer prices were derived by dividing by 1.26; this gives a round $578,400 total, which supports the 26% rate."
+  },
+  "label_and_comparison": {
+    "Deezer/Ipsos": "Origin hidden in the listening test, where AI and human tracks were played to the same person. The attitude questions named AI openly. Nobody was asked to value the same track with and without a label.",
+    "The Velvet Sundown": "Origin undisclosed at first, then disclosed. No comparison group, and disclosure came with heavy press coverage.",
+    "Breaking Rust": "NBC News found no AI disclosure on the act's Instagram or Spotify pages, so buyers may not have known. Billboard treats it as AI-assisted.",
+    "Christie's": "AI use was the sale's selling point. Every lot was credited to a named artist or project, so it was not a choice between human and AI work."
+  },
+  "ai_quality": "Varies and mostly undocumented. Deezer does not name the models behind its test tracks in the releases read. The Velvet Sundown says it had 'human creative direction'. Breaking Rust's tools are not confirmed in the sources read in full. The Christie's lots are artist-directed work, including custom models, a robot painting and pre-generative computer art from 1966 and 1987.",
+  "outcome_type": "Stated attitudes and a detection test (Deezer/Ipsos); market data for the rest: paid downloads, listener counts and auction prices.",
+  "effect_size_and_direction": "No causal effect can be estimated from any of these. Direction by case: (1) Detection: 97% failed the 2025 test. If passing meant getting all three tracks right, coin-flip guessing would give 12.5% passes, so 3% would be below chance; that is an inference, as the scoring rule is unpublished in what was read. (2) Attitudes: large majorities want labels, but fewer than half want to filter out AI music (45% in 2025, 41% in 2026). (3) The Velvet Sundown: listeners rose from over 900,000 to 1.07 million in the two days after the AI origin was reported, then stood about 90% lower 15 months later. Neither move can be put down to disclosure alone. (4) Breaking Rust: No. 1 on roughly 2,000 to 3,000 downloads. (5) Christie's: 28 of 34 lots sold, but the hammer total was below the low estimate.",
+  "limitations": [
+    "The survey sponsor sells AI detection and AI filtering, and the full questionnaire and listening-test design were not found.",
+    "'Couldn't tell the difference' covers one test of three tracks. It does not show that 97% of people can never tell AI music from human music.",
+    "Survey answers about skipping or filtering AI music are intentions, not behaviour. Deezer's filter only went live on 21 December 2026 and no usage data was found.",
+    "Deezer's low share of AI streams partly reflects its own decision to keep AI tracks out of recommendations, so it is not a clean measure of listener preference.",
+    "Billboard published two different Luminate-based figures for the same song and week ('more than 2,000' and 'approximately 3,000'). Use a range.",
+    "Spotify monthly listeners is a rolling reach figure. It can include people served a track by a playlist, and it does not show liking. New acts often fade, so a fall is not evidence of rejection.",
+    "No listener figure was recovered between July 2025 and August 2026, so the timing of the Velvet Sundown's fall is unknown.",
+    "Auction totals include fees while estimates do not, which flatters the 'beat its estimate' claim. The hammer figures here are derived, not published by Christie's.",
+    "The Christie's sale mixed current generative work with historic computer art, and an artist's reputation affects price.",
+    "Saving Country Music notes that press coverage of the chart position itself drove further downloads and streams, so second-week sales are partly a result of the story."
+  ],
+  "counter_evidence": [
+    "Against the idea that AI work has no market: Anadol's piece sold above its high estimate even without fees, and buyers knew it was AI work.",
+    "Against a strong label penalty: The Velvet Sundown kept growing in the days after admitting it was AI, though publicity is an obvious explanation.",
+    "Against the idea that people avoid AI music: 66% (2025) and 61% (2026) of streaming users would try it once, and Deezer found AI tracks already in many newcomers' libraries.",
+    "Against reading the chart as popularity: Breaking Rust ranked only No. 228 among country artists by combined streams and sales. Billboard does add that many human artists would love to have its numbers.",
+    "On the Christie's result: the press mostly said the sale beat expectations, using the $600,000 estimate. HENI said it fell short of its low estimate, using the $806,100 sum of lot estimates. The answer depends on which estimate is used and whether fees are counted.",
+    "An open letter with almost 6,500 signatures asked Christie's to cancel the sale (The Art Newspaper). The main objection was training on copyrighted work without a licence, which is a different complaint from AI art being worth less.",
+    "On whether the Breaking Rust downloads were real demand: Saving Country Music argues the act was 'very likely being astroturfed via downloads', since a few thousand dollars can put a song in contention on that chart. NBC News found no concrete evidence that its totals were inflated. Treat manipulation as an allegation."
+  ],
+  "proposed_mechanism": "None is tested. The surveys point to a wish for honesty about origin and concern for artists' income (70% in 2025 saw a threat to musicians' livelihoods), which is separate from finding the music worse. At Christie's, the buyers were paying for named artists with exhibition histories, so contact with a known maker may still matter even when AI is the tool. That last point is inference.",
+  "intrinsic_or_psychological_value": "Inference: if listeners cannot hear a difference but still want to know the origin, their concern is about something other than the sound. That fits the view that origin changes how a work is experienced or judged. It does not prove it, because wanting a label is not the same as valuing the work less. The sales figures say nothing about whether the value lies in the work or in the audience's beliefs.",
+  "fidelity_to_summary": "Not mentioned in source_summary.md. These cases were added by the research outline.",
+  "use_in_the_piece": {
+    "supports": [
+      "People say they want to know whether music is AI-made, even when they cannot hear it (commissioned survey; name Deezer as the sponsor).",
+      "A chart No. 1 can rest on a few thousand sales: 'roughly 2,000 to 3,000 downloads' is the safe wording.",
+      "AI art by named artists can sell to buyers who know what it is, though the Christie's result was mixed."
+    ],
+    "does_not_support": [
+      "That AI raises the value of human-made work. No case here measures human work at all.",
+      "That audiences left The Velvet Sundown because it was AI.",
+      "That AI music is popular because it topped a chart, or unpopular because it has a small share of Deezer streams."
+    ],
+    "overclaims_to_avoid": [
+      "'97% of people can't tell AI music from human music' without saying it was one three-track test paid for by Deezer.",
+      "'AI song tops the country chart' without saying it was the paid-download chart. It was not Billboard's main Hot Country Songs chart.",
+      "'Christie's AI sale beat its estimate' without saying the total includes fees and the estimate does not.",
+      "'Embedding Study 1 & 2 beat its high estimate': true only with fees. The derived hammer price of $75,000 is inside its $70,000-$90,000 estimate.",
+      "Treating the 74% and 57% playlist figures as the same people."
+    ]
+  },
+  "urls": [
+    "https://newsroom-deezer.com/2025/11/deezer-ipsos-survey-ai-music/",
+    "https://newsroom-deezer.com/2026/11/ai-music-labeling-deezer-ipsos-survey/",
+    "https://newsroom-deezer.com/wp-content/uploads/2026/11/Market-Research-Scorecards-Second-Annual-Barometer-AI-x-Music-Study-2.pdf",
+    "https://www.ipsos.com/fr-ca/musique-et-ia-97-des-auditeurs-ne-voient-pas-la-difference",
+    "https://www.ipsos.com/en-us/ai-music-causes-growing-concern-us-deezeripsos-study-finds",
+    "https://newsroom-deezer.com/2026/04/ai-generated-tracks-represent-44-of-new-uploaded-music/",
+    "https://newsroom-deezer.com/2026/07/ai-music-exceeds-50-percent-daily-uploads-deezer/",
+    "https://newsroom-deezer.com/2026/12/deezer-activates-ai-music-filter/",
+    "https://onlineonly.christies.com/s/augmented-intelligence/lots/3837",
+    "https://www.theartnewspaper.com/2025/03/05/christies-augmented-intelligence-sale",
+    "https://heni.com/news/article/christie-s-online-augmented-intelligence-auction-2025-03-05t15-33-00-00",
+    "https://artdaily.com/news/178852/Augmented-Intelligence-totals--728-784-at-Christie-s",
+    "https://www.billboard.com/pro/ai-music-artists-charts-popular/",
+    "https://www.billboard.com/pro/ai-artists-breaking-rust-country-music-chart-reactions/",
+    "https://www.nbcnews.com/tech/tech-news/mysterious-stranger-rode-town-topped-country-music-chart-might-not-rea-rcna243098",
+    "https://www.countryinsider.com/news/pure-garbage-or-new-frontier-country-radio-pushes-back-on-ai-s-breaking-rust/article_74c0ba27-71c5-4ded-9127-5ee08595ebbb.html",
+    "https://www.rollingstone.com/music/music-features/ai-band-the-velvet-sundown-confirm-ai-1235379354/",
+    "https://www.digitalmusicnews.com/2025/07/07/velvet-sundown-one-million-spotify-monthly-listeners/",
+    "https://web.archive.org/web/20260812235011/https://open.spotify.com/artist/2GRtyAXWUiisGYub5SGMrb",
+    "https://web.archive.org/web/20261012124647/https://open.spotify.com/artist/2GRtyAXWUiisGYub5SGMrb",
+    "https://savingcountrymusic.com/from-bad-to-catastrophic-multiple-ai-artists-now-on-country-chart/",
+    "https://www.aol.com/articles/most-downloaded-country-song-us-171239570.html"
+  ],
+  "access_status": {
+    "Deezer press releases": "November 2025 and November 2026: key results and methodology read. April, July and December 2026: relevant parts read.",
+    "Ipsos 2026 scorecards": "Methodology page read. The charts are images and were not read.",
+    "Ipsos pages (2025 French, 2026 US)": "Relevant text read.",
+    "Christie's sale page": "Lot data for all 34 lots read from the page.",
+    "The Art Newspaper, ArtDaily, HENI": "Articles read.",
+    "Billboard (two articles) and NBC News": "Parts read: the passages on sales, streams and chart position.",
+    "Rolling Stone and Digital Music News": "Relevant parts read.",
+    "Spotify artist page": "Listener count read from two Internet Archive captures. Four earlier captures held no count.",
+    "Country Insider": "Not opened. The site refused automated access (HTTP 429). An Internet Archive copy was also tried and was not available, and one further direct request was refused. The 2,493 figure is from a search snippet only; use the Billboard and NBC News figures instead.",
+    "Not completed": "Two searches found no published criticism of the 97% listening test. That is a limited search, not proof that none exists. The 2025 questionnaire was not found.",
+    "Saving Country Music": "Parts read: passages on downloads and alleged manipulation. An opinionated trade blog.",
+    "The Independent (via AOL)": "Parts read: passages on the download chart and price.",
+    "TIME": "Not opened; the request was refused. Its doubts about the chart position are known only second-hand, from Wikipedia.",
+    "Artnet and Ocula": "Not opened; both refused access. The Christie's sale page and The Art Newspaper were used instead."
+  },
+  "uncertain": []
+}

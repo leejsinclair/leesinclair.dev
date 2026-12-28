@@ -1,0 +1,82 @@
+{
+  "name": "Abel and Johnson 2025, 'AI Bias for Creative Writing: Subjective Assessment Versus Willingness to Pay' (IZA Discussion Paper 17646)",
+  "author_or_owner": "Martin Abel (economics, Bowdoin College and IZA) and Reed Johnson (Russian, East European and Eurasian studies, Bowdoin College)",
+  "date": "January 2025. Data collected December 2024 (p. 2). A retitled version of what appears to be the same experiment, 'AI Authorship Labels Reduce Evaluations but Not Costly Engagement with Creative Writing', was posted to SSRN on 16 July 2026 (date from Crossref).",
+  "source_type": "Working paper, preregistered (AEARCTR-0014949). No peer-reviewed journal version was found in web, RePEc and Crossref searches on 28 December 2026.",
+  "funding_or_interest": "The paper declares no interests ('Declarations of interest: none', abstract page) and names no funder for the experiment. The IZA series is supported by the Deutsche Post Foundation. The human author named in the study, Jason Brown, is thanked for comments and is a Bowdoin alumnus (Bowdoin news).",
+  "cited_by_shenton": "No. His article cites no empirical study of AI-made work (checked against the Shenton file in this folder).",
+  "summary": "654 US adults read the first half of the same GPT-4 short story. Half were told ChatGPT wrote it; the rest were led to believe it was by the acclaimed writer Jason Brown. The AI label lowered ratings of the story by 0.28 standard deviations. It made no detectable difference to how much of a 50-cent bonus people would give up to read the ending, how many minutes of transcription they would do for it, or how long they spent reading. This also held for the 36.6% who said they would pay more for human writing. The brief's description is therefore right on ratings, payment, willingness to work and reading time. 'Effort' needs care: words typed in the transcription task were higher, not lower, in the AI group, but that result is fragile.",
+  "claim_tested": "AI-label penalty, tested on both ratings and real (small-stakes) behaviour. It does not test a boost to human work.",
+  "key_figures": [
+    {"figure": "N = 654 US participants on Prolific, about half in each group", "location": "Section 2, p. 2; Table 1"},
+    {"figure": "Overall rating index 0.28 sd lower with the AI label, p < 0.001 (SE 0.077)", "location": "Section 3.2, p. 4; Table A2"},
+    {"figure": "Rating changes on a 0 to 10 scale, AI minus human (human-label mean): authentic -0.791 (6.88), deserves publication in a top literary journal -0.778 (4.58), atmospheric -0.645 (6.76), all p < 0.01; creative and original -0.458 (6.21), p < 0.05; interest in characters -0.366 (6.18) and predictable +0.298 (4.51), p < 0.10 only; complex characters -0.240 (4.85), not significant", "location": "Table A2, p. 9"},
+    {"figure": "Money: human-label mean 17.98 cents out of a possible 50; AI label 0.226 cents lower (SE 1.300), p = 0.86", "location": "Table A1, p. 9; Section 3.1, p. 4"},
+    {"figure": "Work: human-label mean 2.34 minutes out of a possible 6; AI label 0.043 minutes lower (SE 0.127), p = 0.74", "location": "Table A1, p. 9; Section 3.1, p. 4"},
+    {"figure": "Reading time, first half: human-label mean 162.19 seconds; AI label 4.125 seconds lower (SE 6.594), not significant. Second half, 542 readers: 54.94 seconds, 1.368 lower (SE 2.548), not significant", "location": "Table A4, p. 10"},
+    {"figure": "Recall of a story detail: 86% with the human label, about 6 percentage points lower with the AI label, p < 0.05. The text says 6.6 points (7.7%); Table A4 says 0.061", "location": "Footnote 8, p. 4; Table A4, p. 10"},
+    {"figure": "If the author had been different: 61.9% said their payment would not have changed, 36.6% would pay more for human writing, 1.5% more for AI writing", "location": "Section 4.1, p. 5"},
+    {"figure": "Reasons among those who value human writing more: more meaningful 81.1%, livelihood of human writers 63.9%, ethical or environmental concerns 32.5% (several answers allowed)", "location": "Section 4.1, p. 5; Figure C6"},
+    {"figure": "Words transcribed in one minute (542 people): 19.17 with the human label, 3.326 more with the AI label (p < 0.05). With the top and bottom outliers capped, 1.675 more (SE 1.254), not significant. The text reports the gap as 19.4%, p = 0.019", "location": "Table A5, p. 11; Section 4.2, p. 6"},
+    {"figure": "A 1 sd higher rating goes with 4.8 cents (27%) more willingness to pay, a correlation", "location": "Footnote 5, p. 4; Figure B2"}
+  ],
+  "exact_quotes": [
+    {"quote": "the time people invest in reading the story and their willingness to pay and work did not differ between the labels, even for the 36% of participants who profess to value human over AI writing", "location": "Abstract"},
+    {"quote": "our findings reveal that this bias may not translate into differences in WTP or the time they invest in reading", "location": "Section 5, p. 6"},
+    {"quote": "Our results may thus not extend to decisions whether to begin reading a story labeled as AI-generated, especially for those who hold an AI bias.", "location": "Section 4.2, pp. 5-6"},
+    {"quote": "widely documented professed AI biases may not be reliable indicators of willingness to pay for human creative labor", "location": "Section 5, p. 7"},
+    {"quote": "while consumers may hold beliefs about the intrinsic value of human labour, many seem unwilling to put their money where their beliefs are", "location": "Authors' article for The Conversation, as republished by Scroll.in, 23 April 2025"}
+  ],
+  "method_and_sample": "Randomised online experiment with two groups, each person seeing one label. Sample described as nationally representative on age, race and gender: mean age 45.6, 48.8% female, 50.9% with a degree, median 4 books read a year. Base pay $2.50 plus a 50-cent bonus. Everyone read a short biography of Jason Brown, then the first part of 'The Quieting', a GPT-4 story of under a thousand words. The story broke off as the professor began his reply to a student. People then stated the most they would pay (0 to 50 cents) and the most time they would work (0 to 6 minutes of transcription) to read the ending. One of the two was picked at random with a random price, and those who had bid enough paid it and read on (the Becker-DeGroot-Marschak method). They then rated seven statements. Art form: short literary fiction, one story only. The story is itself about AI writing: a student confesses to using AI, and the professor wonders whether to use it.",
+  "label_and_comparison": "Labels shown separately, between groups; nobody compared a human and an AI story. The AI group was told truthfully, in red bold type, that the story was 'written by Artificial Intelligence (ChatGPT)', with a picture of a robot at a laptop. The other group was misled: they were told only that the story was 'representative of Jason Brown's writing', with a picture of someone at a typewriter. Both groups read Brown's biography, so the AI story was still presented as being in an acclaimed author's manner.",
+  "ai_quality": "OpenAI GPT-4, late 2024 or earlier (date of generation not given). Prompted to summarise Brown's style and then write in it, on a set subject. Not fine-tuned. The paper does not say whether the story was chosen from several or edited.",
+  "outcome_type": "Both ratings and incentivised choice: real but very small sums (up to 50 cents), real work time, and unobtrusively recorded reading time. Stated preference was also asked as a hypothetical.",
+  "effect_size_and_direction": {
+    "ratings": "Down 0.28 sd, p < 0.001. Largest for authenticity, literary merit and atmosphere; not significant at 5% for character interest, complexity or predictability.",
+    "behaviour": "No significant difference in money, work time or reading time; all under 0.05 sd. The authors say they can rule out willingness-to-pay effects larger than 0.18 sd.",
+    "how_tight_is_the_null": "Our calculation from Table A1 and A4 standard errors: the 95% interval runs from about 2.8 cents lower to 2.3 cents higher for money (-15% to +13%), from 0.29 minutes lower to 0.21 higher for work (-13% to +9%), and from 17 seconds lower to 9 higher for reading (-10% to +5%). A large penalty is ruled out; a modest one is not.",
+    "null_against_expected_drop": "Our inference: if ratings carried over to payment at the paper's own correlation (4.8 cents per sd), a 0.28 sd drop would predict only about 1.3 cents. That lies inside the interval, so the study cannot show that the lower ratings had no effect on payment. It shows no detectable effect.",
+    "people_who_say_they_value_human_writing_more": "Ratings 0.5 sd lower, reading time about 0.2 sd lower (interval in Figure 4 just touches or crosses zero), payment and work time close to zero and not significant.",
+    "people_who_value_both_equally": "No significant difference on the index or on any behavioural measure.",
+    "effort": "More words typed in the AI group, significant only without adjusting for outliers (Table A5). Safest reading: no sign of reduced effort."
+  },
+  "limitations": {
+    "stated": "Online sample. Choices were made halfway through, so they may not apply to deciding whether to start an AI-labelled story. Choices were private, so there was no chance to signal values publicly. One text held constant, so no comparison of real human and AI stories.",
+    "visible_in_source": "One story, with AI as its subject, so label and theme may interact. Stakes capped at 50 cents. Paying bought the ending of a story already begun, so curiosity may have swamped the label (inference). Bids came before the ratings. Stated preference was asked after the treatment and bids, so the subgroups are not cleanly pre-defined. The human label was a named, prize-winning author, not simply 'a human'. Several figures in the text do not match the appendix tables exactly (words typed 19.4% against about 17%; recall 6.6 against 6.1 points; belief that the professor will use AI 8.5 against 7.6 points)."
+  },
+  "counter_evidence": {
+    "within_the_paper": "The AI group remembered a story detail less often, which the authors say suggests 'they read the AI-labeled story differently'.",
+    "cuts_against": "Friedrichsen, Schwarz and Clement (CESifo WP 12405, abstract only) report that disclosing AI composition reduced both appreciation and willingness to pay for music. So the gap between ratings and payment is not general across art forms.",
+    "points_the_same_way": "Conlon and Schwardmann 2026 (arXiv 2610.18921, abstract only): revealing whether a game was human-designed did not raise consumers' willingness to pay.",
+    "replication": "No independent replication was found. The 2026 SSRN paper reports the same N and effect sizes, so it should not be counted as a second study."
+  },
+  "proposed_mechanism": "Not tested directly. Those who say they prefer human writing mostly cite meaning (81.1%), then writers' livelihoods (63.9%). Their ratings differ most on predictability and authenticity, not on creativity or emotional engagement. The authors explain the ratings-payment gap by the known difference between stated and revealed valuations.",
+  "intrinsic_or_psychological_value": "The text was identical, so the rating change came from belief about its origin, not from the words. Inference: that fits a changed judgement or experience better than a quality found in the text. It does not settle whether origin has value in itself, since someone may hold that it does and still pay the same few cents to learn how a story ends.",
+  "fidelity_to_summary": "Not mentioned in source_summary.md. It bears on the summary's thesis that we value human origins more as AI improves: it supports the idea that origin changes judgement, gives no support for the idea that people act on it, and does not test whether better AI strengthens the preference.",
+  "use_in_the_piece": {
+    "supports": "In one experiment, telling readers a story was by AI lowered their opinion of it but made no detectable difference to what they would pay, or how long they would work, to finish it. What people say about human origin and what they do can come apart.",
+    "does_not_support": "That people do not care who made a work, that labels never affect sales, that human work earns no premium in real markets, or that AI fiction is as good as human fiction.",
+    "overclaims_to_avoid": "Do not write 'proved no effect': say 'no detectable difference'. Do not say people paid the same for books; the stake was at most 50 cents for the end of one short story. Do not say AI-labelled readers tried harder. Do not call it peer reviewed. Do not say 36.6% paid the same as they said they would; they said they would pay more for human writing, and as a group their bids did not differ significantly by label. Mention that the comparison group was misled about the author.",
+    "useful_detail": "The AI-written story ends with its professor reflecting that 'There was something sacred in the struggle, he thought, something human' (Figure C4, p. 16)."
+  },
+  "urls": [
+    "https://repec.iza.org/dp17646.pdf",
+    "https://www.socialscienceregistry.org/trials/14949",
+    "https://doi.org/10.2139/ssrn.7127828",
+    "https://scroll.in/article/1081570/world-book-day-this-study-says-readers-do-not-always-prefer-stories-written-by-humans-over-ai",
+    "https://www.bowdoin.edu/news/2025/03/do-we-care-if-creative-work-is-ai-generated.html",
+    "https://ideas.repec.org/p/iza/izadps/dp17646.html",
+    "https://ideas.repec.org/p/ces/ceswps/_12405.html",
+    "https://arxiv.org/abs/2610.18921"
+  ],
+  "access_status": {
+    "IZA DP 17646": "Read in full, including appendix tables and the main figures and instruction screens.",
+    "AEA registry entry": "Public page read. The analysis plan document was not opened, so the claim that analyses followed it is the authors'.",
+    "SSRN 7127828 (2026 version)": "Abstract only, through Crossref; SSRN blocked access. Any changes in the full text are unknown.",
+    "The Conversation article": "Read in full as republished by Scroll.in; the original page was not opened.",
+    "Bowdoin news": "Read in full.",
+    "RePEc page for DP 17646": "Read through an automated page summary, for versions and citing works.",
+    "Friedrichsen et al. and Conlon and Schwardmann": "Abstracts only."
+  },
+  "uncertain": []
+}

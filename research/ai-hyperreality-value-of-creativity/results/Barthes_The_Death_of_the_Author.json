@@ -1,0 +1,62 @@
+{
+  "name": "The Death of the Author (La mort de l'auteur)",
+  "author_or_owner": "Roland Barthes. English translation used by Shenton: Stephen Heath, in Image Music Text. A separate English translation is by Richard Howard.",
+  "date": "First published in English in the American magazine Aspen, no. 5-6, 1967; French publication in Manteia V, 1968 (the 1968 date is the one given in Image Music Text's own source list). Heath translation published in Image Music Text, Fontana, 1977. The 1967 Aspen date rests on secondary sources.",
+  "source_type": "Philosophical text (literary theory essay, about seven pages: pp. 142-148 in Heath)",
+  "funding_or_interest": "No funding stated. Interest is intellectual: Barthes is arguing for a kind of modern writing and against author-centred criticism, which he treats as an opponent.",
+  "cited_by_shenton": "Yes. Quoted as the epigraph (credited to Image-Music-Text, 1977, trans. Stephen Heath), repeated in the section 'The Death of the Author', and returned to in the conclusion. Shenton names the book; the essay title appears as his section heading.",
+  "summary": "Barthes argues that a text should not be explained by the person who wrote it. Writing is made of quotations from many cultures, has no single origin, and has no final 'secret' meaning for a critic to decode. Its many strands are brought together in the reader, not the author. He also says the author is a modern, historically produced figure, tied to individualism and 'capitalist ideology'. The essay is about meaning, interpretation and the authority of critics. It does not ask whether knowing who made a work should change what the work is worth. The nearest it comes is a historical remark about what societies prize: some admire a narrator's 'performance' but never his 'genius', while modern society gives the author's 'person' the greatest importance.",
+  "claim_tested": "Conceptual argument. It does not test an AI-label penalty, a boost to human work, or real behaviour.",
+  "key_figures": "None. The essay contains no data. Text check: in the Heath text (pp. 142-148) the noun 'value' does not appear; the only related word found is 'valuable', describing linguistics as 'a valuable analytical tool' (p. 145). 'Worth' and 'price' do not appear either. In the Howard translation none of 'value', 'worth' or 'price' was found. Both checks were run on machine-read text, so treat them as strong but not perfect.",
+  "exact_quotes": [
+    "'a text is not a line of words releasing a single \"theological\" meaning (the \"message\" of the Author-God) but a multi-dimensional space in which a variety of writings, none of them original, blend and clash.' (Heath, p. 146)",
+    "'The text is a tissue of quotations drawn from the innumerable centres of culture.' (Heath, p. 146)",
+    "'To give a text an Author is to impose a limit on that text, to furnish it with a final signified, to close the writing.' (Heath, p. 147)",
+    "'a text's unity lies not in its origin but in its destination. Yet this destination cannot any longer be personal: the reader is without history, biography, psychology' (Heath, p. 148)",
+    "'the birth of the reader must be at the cost of the death of the Author.' (Heath, p. 148, final line. Shenton's quotation matches. Howard's version reads 'must be ransomed by the death of the Author'.)",
+    "On what is prized: 'a mediator, shaman or relator whose \"performance\" - the mastery of the narrative code - may possibly be admired but never his \"genius\".' (Heath, p. 142)",
+    "On what is prized: 'this positivism, the epitome and culmination of capitalist ideology, which has attached the greatest importance to the \"person\" of the author.' (Heath, p. 143)",
+    "On visual art and music: 'Baudelaire's work is the failure of Baudelaire the man, Van Gogh's his madness, Tchaikovsky's his vice.' (Heath, p. 143, describing the criticism he rejects)",
+    "Later Barthes: 'As institution, the author is dead ... but in the text, in a way, I desire the author: I need his figure (which is neither his representation nor his projection), as he needs mine' (The Pleasure of the Text, trans. Richard Miller, 1975, p. 27)"
+  ],
+  "method_and_sample": "Not applicable: no study, sample or measurement. The argument proceeds by literary example (Balzac's Sarrasine, Mallarme, Valery, Proust, Surrealism, De Quincey, Greek tragedy via Vernant) and by appeal to linguistics. The art form is literature; painting and music appear only in the passing remark on Van Gogh and Tchaikovsky.",
+  "label_and_comparison": "Not applicable. The essay predates generative AI and compares no human and machine work. It does mention Surrealist automatic writing and collective writing as things that weakened the image of the Author (p. 144).",
+  "ai_quality": "Not applicable. No AI is discussed.",
+  "outcome_type": "Not applicable. No rating, price, choice or market data.",
+  "effect_size_and_direction": "Not applicable. There is no effect to report.",
+  "limitations": "Limits visible in the text: (1) it is a polemic, asserted more than argued; (2) it is about literary texts, so extending it to painting, music or craft objects is the reader's step; (3) its 'reader' is an abstract position, not a real person with preferences, so it predicts nothing about how actual audiences respond to an AI label; (4) it says the author is a historical product, but it does not say that readers have stopped caring about authors. It says the reverse: 'the sway of the Author remains powerful' (p. 143).",
+  "counter_evidence": [
+    "Barthes himself: in The Pleasure of the Text (1973, trans. 1975, p. 27) the author is dead 'as institution', yet 'in the text, in a way, I desire the author'. He specifies the author's 'figure', not the biographical person, so this is not a return to provenance.",
+    "Barthes himself: in 'From Work to Text' (Image Music Text, p. 161) the Author may 'come back' in the text, but 'as a \"guest\"', a 'paper-author'.",
+    "Foucault, 'What Is an Author?' (1969), does link authorship to value, which Barthes's essay does not: 'The meaning and value attributed to the text depended on this information' (Bouchard and Simon translation, about how literary texts came to need a named author, date, place and circumstance). The 1975 Partisan Review translation, p. 609, puts it in the present tense: 'The meaning that is given, its status or value, depends on the way these questions are answered.' This describes a social practice and is not a defence of it.",
+    "Foucault also warns that 'it is not enough, however, to repeat the empty affirmation that the author has disappeared' (Harari translation, reprint p. 227).",
+    "Experiments on AI labels bear on how real readers behave, not on whether Barthes is right about meaning. See the separate items."
+  ],
+  "proposed_mechanism": "None for a human premium. Barthes offers a historical account of why the author matters to modern audiences: individualism, positivism, capitalist ideology, and critics who need an author to 'explain' a text. Inference: on that account a preference for human makers would be a cultural habit, not a response to something in the work.",
+  "intrinsic_or_psychological_value": "Barthes does not address this question. Inference, not his claim: if a text's unity lies 'not in its origin but in its destination', origin adds nothing to the text itself, and any premium for human origin would sit in the audience or culture. But the essay concerns meaning, and one can accept all of it and still hold that origin affects a work's worth as an achievement. The step from 'the author does not fix the meaning' to 'the author does not affect the value' needs a further premise that he does not supply.",
+  "fidelity_to_summary": "Partly fair, checked against source_summary.md. Fair: that meaning does not simply reside in the creator's intentions and that cultural influences are woven into the work; and takeaway 2, that meaning and value are different things. That takeaway tracks Shenton's conclusion ('meaning may not be the only thing we value'), but it is Shenton's point and not Barthes's. Overstated: 'Meaning belongs to the reader' and 'the reader determines meaning'. Barthes says the reader is where the strands of a text are held together, that this reader is 'without history, biography, psychology', and that writing 'ceaselessly posits meaning ceaselessly to evaporate it'. He does not hand ownership of a settled meaning to individual readers. 'The audience participates in creating meaning' is a reasonable gloss. Shenton has a similar looseness: 'If readers ultimately create meaning' is his paraphrase. He also grants, on Barthes's behalf, that an idea may exist in the author's mind before writing, whereas Barthes says the modern scriptor is 'born simultaneously with the text' (p. 145) and that the inner 'thing' is itself 'only a ready-formed dictionary' (p. 146).",
+  "use_in_the_piece": "Supports: the claim that a maker's intention does not settle what a work means, and so that an AI text can be meaningful to a reader (Gunkel's use of Barthes in Noema, 2025). Useful for separating two questions: what does it mean, and what is it worth? Does not support: that origin is irrelevant to value, that people do not or should not care who made something, or that Barthes foresaw or endorsed machine writing. Overclaims to avoid: 'Barthes said the author does not matter'; 'Barthes said readers can make a text mean anything'; 'AI proves Barthes right' or 'wrong'. A safe line: Barthes's essay is about meaning and never takes up the worth of a work. If the piece needs a thinker of that period who ties authorship to value, Foucault is the better citation.",
+  "urls": [
+    "https://courses.lsa.umich.edu/jptw/wp-content/uploads/sites/23/2017/08/Barthes-ImageMusicText.pdf",
+    "https://writing.upenn.edu/~taransky/Barthes.pdf",
+    "https://web.english.upenn.edu/~cavitch/pdf-library/Barthes_Pleasure_of_the_Text.pdf",
+    "https://philosophynow.org/issues/177/AI_Hyperreality_and_the_Value_of_Creativity",
+    "https://www.noemamag.com/ai-signals-the-death-of-the-author/",
+    "https://pages.mtu.edu/~rlstrick/rsvtxt/foucault1",
+    "https://www.bu.edu/partisanreview/books/PR1975V42N4/HTML/files/assets/basic-html/page117.html",
+    "https://www.d.umn.edu/~cstroupe/handouts/8906/Foucault_what_is_an_author.pdf",
+    "https://en.wikipedia.org/wiki/The_Death_of_the_Author",
+    "https://conservancy.umn.edu/items/2af6b4a5-c7b2-4898-888d-6ad55a10fe05"
+  ],
+  "access_status": [
+    "Image Music Text (Heath): 'The Death of the Author' (pp. 142-148) and 'From Work to Text' (pp. 155-164) read in full from a scanned copy; rest of book not read. Quotations silently correct obvious scanning errors.",
+    "Howard translation (Penn copy): read in full.",
+    "The Pleasure of the Text: only the passage on p. 27 read.",
+    "Shenton, Philosophy Now 177: read in full.",
+    "Gunkel, Noema: passages on Barthes, Foucault and authority read; not the whole article.",
+    "Foucault, Bouchard and Simon translation (MTU copy): only the passage quoted. Partisan Review 1975: p. 609 only. Harari translation (abridged reprint, UMN Duluth copy): parts read.",
+    "Wikipedia: publication history only (secondary).",
+    "Logie, '1967: The Birth of \"The Death of the Author\"' (College English): not opened (403); seen only as a search extract saying the English publication was in 1967, not 1968 as often stated."
+  ],
+  "uncertain": []
+}

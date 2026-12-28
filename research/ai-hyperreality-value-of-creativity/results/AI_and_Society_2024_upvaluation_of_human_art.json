@@ -1,0 +1,78 @@
+{
+  "name": "Drawing the full picture on diverging findings: adjusting the view on the perception of art created by artificial intelligence (AI & Society)",
+  "author_or_owner": "Nicolas E. Neef, Sarah Zabel, Maria Papoli and Siegmar Otto, Department of Sustainability and Change, University of Hohenheim, Stuttgart",
+  "date": "Published online 16 August 2024; issue dated April 2025 (AI & Society 40, 2859-2879). Received 3 January 2024, accepted 15 July 2024. Data collected 10-22 May 2023.",
+  "source_type": "Preregistered experiment in a journal (section label: Open Forum). Received and accepted dates are given. Open access, CC BY 4.0, with open data.",
+  "funding_or_interest": "Stiftung Innovation in der Hochschullehre (Foundation Innovation in Higher Education), grant FBM2020-EA-1670-01800; open access through Projekt DEAL. The authors declare no conflicts of interest. They used ChatGPT for editing and Midjourney images as stimuli.",
+  "cited_by_shenton": "No. The Shenton results file records that he cites no empirical study of AI-made art.",
+  "summary": "People rated digital images labelled as made by AI or by a human artist. When each person saw only one label, the two labels scored about the same. When each person saw both labels mixed together, images labelled human scored slightly higher on purchase intention and attractiveness. Follow-up comparisons put the gap down to human-labelled images scoring higher than they did when seen alone. AI-labelled images scored about the same in both settings. Every image was in fact made with Midjourney, so the study measures the effect of the label and says nothing about differences between real human and AI work.",
+  "claim_tested": "Boost to human work against AI-label penalty, and whether either depends on seeing both labels together.",
+  "key_figures": [
+    "Sample: 1,179 completed, 227 excluded (60 failed attention checks, 38 too fast, 127 missing data, 2 guessed the aim), 952 analysed. Mean age 49.2 (SD 16.0), 50.8% female (section 3.1).",
+    "Scale: 1 to 7, with 4 as 'undecided', for both measures (OSF codebook; the article body does not state the scale). Every mean purchase rating reported was below 4, so on average people leaned against buying under either label (our reading).",
+    "Purchase intention, labels mixed: human 3.31 vs AI 3.09, p = 0.046, |d| = 0.19; and human 3.45 vs AI 3.15, p = 0.010, |d| = 0.23 (section 4.1; two tests, one per image-set comparison).",
+    "Purchase intention, labels seen separately: human 3.17 vs AI 3.07, t(462) = 0.91, p = 0.363, |d| = 0.08 (section 4.2).",
+    "Aesthetic value, labels mixed: human 4.18 vs AI 4.01, p = 0.080 (not significant at 0.05), |d| = 0.17; and human 4.37 vs AI 4.08, p = 0.005, |d| = 0.26 (section 4.3).",
+    "Aesthetic value, labels seen separately: human 3.98 vs AI 3.91, t(462) = 0.70, p = 0.487, |d| = 0.06 (section 4.4).",
+    "Human label, mixed vs alone (ad hoc): purchase p = 0.005 and p = 0.008; aesthetic p = 0.001 and p < 0.001 (section 4.5).",
+    "AI label, mixed vs alone (ad hoc): purchase p = 0.416 and p = 0.932; aesthetic p = 0.101 and p = 0.336 (section 4.5)."
+  ],
+  "exact_quotes": [
+    {
+      "quote": "we show that different evaluations emerge only when AI-generated and human-created pieces of art are presented simultaneously.",
+      "location": "Abstract"
+    },
+    {
+      "quote": "AI art is not devalued, but rather, human art is upvalued, indicating the existence of a positive bias toward humans, rather than a negative bias.",
+      "location": "Abstract"
+    },
+    {
+      "quote": "In our study, all the images we used were actually AI-generated images.",
+      "location": "Section 5.4, Limitations"
+    },
+    {
+      "quote": "at least under the conditions and circumstances presented in our study",
+      "location": "Section 5.5, Conclusion"
+    },
+    {
+      "quote": "There is a distinct possibility that the positive bias toward humans in the realm of arts is transitory and that individuals will acclimate to the presence of AI.",
+      "location": "Section 5.4"
+    }
+  ],
+  "method_and_sample": "Preregistered online experiment in German with a paid panel, described as representative of the German internet-using population on age, gender, education and income. Participants were randomly assigned to four groups. Two control groups rated images under a single label (all AI or all human). Two competition groups rated ten images labelled AI and ten labelled human, in random order, with labels swapped between the groups. Each person rated 22 digital images; the first two were attention checks, leaving 20 for analysis. One item measured purchase intention ('Would I buy this piece of art?') and one attractiveness. From the reported degrees of freedom, the control groups total 464 people and the competition groups 488 (our arithmetic). Analysis: t tests, then multilevel regressions with empathy, altruism and attitudes to AI.",
+  "label_and_comparison": "Origin was disclosed by label, and every 'human artist' label was false; participants were debriefed afterwards. The study varied exposure directly: one label only, or both labels mixed. Mixed images were rated one at a time and nobody had to choose between them. So yes, in this study the human premium appeared only when both labels were present.",
+  "ai_quality": "Midjourney images picked from its Community Showcase in January 2023, chosen because Midjourney users had rated them highly. Exact model version not found in the text read. Human-prompted and selected by popularity; no fine-tuning reported.",
+  "outcome_type": "Ratings: hypothetical purchase intention with no price shown, and attractiveness. No money changed hands.",
+  "effect_size_and_direction": "Human-labelled images scored higher when labels were mixed, by 0.17 to 0.30 points on what the codebook shows is a 7-point scale. Effects were small (|d| 0.17 to 0.26). Three of the four tests passed p < 0.05; one aesthetic test did not (p = 0.080). With labels seen separately, both differences were null (|d| 0.08 and 0.06). The upvaluation finding rests on ad hoc tests: human-labelled images scored higher in mixed company on both measures and both image sets, while AI-labelled images did not change significantly. No effect sizes are given for those ad hoc tests.",
+  "limitations": [
+    "Stated: all images were AI-made; the authors say a replication with traditional human-made art would have been wise.",
+    "Stated: some participants may have recognised AI images and disbelieved the label.",
+    "Stated: no price was given, and buyers may have thought about who would be paid.",
+    "Stated: the lack of a drop for AI-labelled art is not proof of no effect, because no equivalence test was run.",
+    "Stated: perceived competition was never measured, so it is an interpretation.",
+    "Stated: Germany only, a country the authors call technology- and AI-sceptical; general public, not art or AI enthusiasts.",
+    "Our observation: the upvaluation tests are labelled ad hoc, and no correction for multiple tests is mentioned.",
+    "Our observation: no formal test of label by presentation format (an interaction) is reported. The 'only when together' claim relies on significant results in one condition and null results in the other, plus the ad hoc tests.",
+    "Our observation: the paper describes which group saw which image set inconsistently (sections 3.3 and 4), and the first H1a result pairs p = 0.046 with a confidence interval that includes zero (-0.01 to 0.36). The basic pattern does not hinge on either."
+  ],
+  "counter_evidence": "Within the paper: among people high in perspective taking, the authors say AI-labelled art was devalued on purchase intention, which qualifies 'not devalued'. They note that Gu and Li (2022) found a bias with separate ratings among art teachers and students (not among non-experts), and that Samo and Highhouse (2023) found one with no labels shown. They cite Wu et al. (2020) as finding a pro-human bias in the US but not in China. They report Hong and Curran (2019), Israfilzade (2020) and Xu et al. (2020) as finding no bias against AI art. These are the authors' descriptions; we did not open those studies.",
+  "proposed_mechanism": "Competition between humans and AI, made noticeable by seeing both. The authors argue that if AI art were marked down for lacking intention, meaning, emotion or effort, the separately rated groups should have differed too, and they did not. Perspective taking (an empathy measure) interacted with the label for purchase intention but not for aesthetic value. Attitudes to AI interacted marginally with the label for aesthetic value. Altruism and empathic concern did not explain the gap.",
+  "intrinsic_or_psychological_value": "Inference: this supports a psychological account. The images were all AI-made and labels were swapped, so the gap cannot come from human qualities in the work. It also shifted with context, which suggests a judgement made by comparison and not a fixed value attached to human origin. The study does not address whether human origin has value in a philosophical sense.",
+  "fidelity_to_summary": "Not mentioned in source_summary.md. It bears on takeaway 4 ('The abundance of simulation may increase the value of authenticity'): it offers limited support, since human-labelled work gained when AI-labelled work was alongside. It did not test abundance, change over time or how convincing the AI was.",
+  "use_in_the_piece": "Supports: in one large German experiment, a 'human' label earned a small premium only when AI-labelled work was shown beside it, and the evidence pointed to human work going up, not AI work going down. Does not support: that real human art is better or preferred, that people pay more for it, that the premium grows as AI improves, or that AI art is never marked down. Avoid: 'people rated human art higher' without saying that the images were all AI-made; calling the effect large; presenting competition as a measured cause. The authors themselves say the bias may fade.",
+  "urls": [
+    "https://link.springer.com/article/10.1007/s00146-024-02020-z",
+    "https://doi.org/10.1007/s00146-024-02020-z",
+    "http://web.archive.org/web/20260930092915/https://link.springer.com/article/10.1007/s00146-024-02020-z",
+    "https://doi.org/10.17605/OSF.IO/TS4V3",
+    "https://api.crossref.org/works/10.1007/s00146-024-02020-z",
+    "https://aspredicted.org/PBR_YZC"
+  ],
+  "access_status": [
+    "Article: main text read in full from a Wayback Machine copy of the Springer page (30 September 2026), because Springer returned HTTP 503. Tables 1-5 and the figures were not available in that copy, so regression coefficients were not seen.",
+    "OSF: codebook opened for the rating scale; data file downloaded but not reanalysed.",
+    "Crossref: metadata and abstract read, matching the article.",
+    "Preregistration (AsPredicted): blocked (HTTP 406), not read. Preregistration is as stated by the authors."
+  ],
+  "uncertain": []
+}

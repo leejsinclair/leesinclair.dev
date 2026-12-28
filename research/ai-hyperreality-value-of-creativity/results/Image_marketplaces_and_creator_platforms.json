@@ -1,0 +1,177 @@
+{
+  "name": "Image marketplaces and creator platforms: (A) Goldberg and Lam, 'Generative AI in Equilibrium: Evidence from a Creative Goods Marketplace'; (B) Kim, Jin and Lee, 'Does Generative AI Crowd Out Human Creators? Evidence from Pixiv'; (C) CGTrader, '3D Model Market Trends 2026', reported by 404 Media",
+  "author_or_owner": "(A) Samuel G. Goldberg (Stanford GSB) and H. Tai Lam (UCLA Anderson). (B) Sueyoul Kim (Korea Development Institute), Ginger Zhe Jin (University of Maryland and NBER), Eungik Lee (Federal Reserve Bank of New York). (C) CGTrader, a 3D model marketplace; news report by Emanuel Maiberg, 404 Media.",
+  "date": "(A) Manuscript dated 19 May 2025; issued as MSI Report 25-129 (listed 11 September 2025) and Stanford GSB Working Paper 4265. Policy announced December 2022, implemented six months later; plotted data run from about January 2022 to early 2024. (B) NBER Working Paper 34733, January 2026; revised version dated 28 May 2026 (the one read here). Analysis covers April 2021 to March 2023, with the AI launch on 3 October 2022. (C) CGTrader report covers June 2025 to May 2026; 404 Media article 12 August 2026.",
+  "source_type": "(A) Working paper. (B) Working paper. (C) Company marketplace report with a customer survey, plus journalism. None is peer reviewed as far as the versions read show.",
+  "funding_or_interest": "(A) No funding or conflict statement found in the parts read. The platform is not named. (B) No funding statement on the NBER page; views are stated to be the authors' own. (C) Strong commercial interest: CGTrader earns from sales on the site, sells its own AI generation tool, and announced an AI workflow partnership with Tencent months before the report. The report is also marketing (gated download, advice to sellers).",
+  "cited_by_shenton": "No. Shenton cites no empirical study of AI-made art (checked against the article notes in the Shenton results file).",
+  "summary": "The three markets do not tell one story. (A) On a large stock image site where AI images had to be labelled, letting them in raised total sales while sales of non-AI images fell by about a third. Buyers treated labelled AI images as substitutes, which is the opposite of a human premium in aggregate. (B) On Pixiv, after an anime image generator launched, human illustrators posted about 10% less and human illustrations drew roughly 28 to 32% fewer bookmarks relative to comics. Attention moved away from human work. (C) On CGTrader, AI models were about 1 in 6 uploads but 1 in 40 purchases and 1 in 90 dollars of revenue. That looks like a preference for human work, but the company's own survey and its chief executive attribute it mainly to quality. None of the three isolates a preference for a human maker from a difference in quality, price, age of listing or fitness for use.",
+  "claim_tested": "Real behaviour (sales, uploads, bookmarks, revenue). None tests whether a human-origin label raises the value of a given work, and none holds quality fixed while varying origin.",
+  "key_figures": [
+    {
+      "source": "A",
+      "figure": "1,841 keyword markets (395 branded, used as controls); 62,124 artists; 3,284,263 images",
+      "location": "Section 3.3"
+    },
+    {
+      "source": "A",
+      "figure": "Total image sales: coefficient 0.390 (SE 0.054) on log(sold+1), p<0.01, 7+ months after announcement. The authors describe this as a 39% rise; the exact conversion is about 48% (own calculation).",
+      "location": "Introduction; Table III col. 1"
+    },
+    {
+      "source": "A",
+      "figure": "Non-AI image sales: coefficient -0.379 (SE 0.058), p<0.01, about -32% (own conversion). The paper's prose says only that they 'fall substantially'.",
+      "location": "Table III col. 2"
+    },
+    {
+      "source": "A",
+      "figure": "If sales are spread over time instead of assigned to the first month: total sales coefficient 0.124 (p<0.05, about +13%); non-AI -0.410 (p<0.01, about -34%). The market expansion is sensitive to this assumption; the fall in non-AI sales is not.",
+      "location": "Appendix 8.1.4, Table IX"
+    },
+    {
+      "source": "A",
+      "figure": "Sold rate (share of new images sold): -0.048 for all, -0.056 for non-AI (p<0.01), against means of 0.337 and 0.334, i.e. about 5 to 6 percentage points",
+      "location": "Table III cols. 3-4"
+    },
+    {
+      "source": "A",
+      "figure": "Active producers per month +88% (about 940); images per month +78% (about 4,900); non-AI producers -23% (about 230 a month); non-AI images down about 800 a month",
+      "location": "Introduction. Section 5.1.1 converts the image coefficient of 0.786 to about +119%, so quote '78%' only as the introduction's figure"
+    },
+    {
+      "source": "A",
+      "figure": "Non-AI share of new images fell from 100% to 64%",
+      "location": "Section 5.1.1"
+    },
+    {
+      "source": "A",
+      "figure": "Predicted-sales 'quality' of images sold +0.352 on a mean of 49.83 (p<0.01); for non-AI images sold +0.061, not significant. The introduction calls the rise for new images 'about 2%', but Table II gives 0.453 on a mean of 49.4, about 0.9%.",
+      "location": "Table II col. 5; Table III cols. 5-6"
+    },
+    {
+      "source": "B",
+      "figure": "10,482,823 posts in the analysis sample; 674,668 incumbent illustrators and 59,887 incumbent comic artists",
+      "location": "Section 2.3.1; Table 1"
+    },
+    {
+      "source": "B",
+      "figure": "Uploads by illustrators -10.1% relative to comic artists (coefficient -0.107, SE 0.029, p<0.01); non-AI uploads -11.3%; commercial illustrators -14.3%; top 1% most productive about -15%; the least productive half +7%",
+      "location": "Section 3, Table 3, Figure 5"
+    },
+    {
+      "source": "B",
+      "figure": "Bookmarks per illustration post -28.5% to -32.4% relative to comics",
+      "location": "Section 4.1 and Table A.1 (coefficients -0.336 to -0.393, all p<0.01)"
+    },
+    {
+      "source": "B",
+      "figure": "AI share of posts in November 2022: about 22% of illustrations, 4% of comics. Illustrators who joined after the launch account for 89.51% of all AI-generated content. Only 0.49% of incumbent illustrators adopted AI as their main tool.",
+      "location": "Sections 2.1, 2.3.2"
+    },
+    {
+      "source": "B",
+      "figure": "Raw mean bookmarks per post-month: all ages, non-AI illustrations 29.33 and AI 50.73. For posts up to three months old, non-AI 75.24 and AI 63.24 (AI about 16% lower, own calculation). Not adjusted for maker or subject.",
+      "location": "Section 2.3.1"
+    },
+    {
+      "source": "C",
+      "figure": "AI share: 17.6% of uploads (1 in 6), 2.6% of purchases (1 in 40), 1.1% of revenue (1 in 90)",
+      "location": "CGTrader report web page, section 06"
+    },
+    {
+      "source": "C",
+      "figure": "AI share of purchases rose from about 1% to about 3.5% over the year; AI upload share was 24.1% in the latest month against about 14.8% a year earlier",
+      "location": "CGTrader report web page, section 06"
+    },
+    {
+      "source": "C",
+      "figure": "Survey of CG buyers: 20% tried AI and found it not good enough, 7% use it only with heavy editing, 5% say it works well. About 4% of 3D print buyers say it works well and about 72% have not adopted it. Sample size not given.",
+      "location": "CGTrader report web page, sections 06 and P-04"
+    },
+    {
+      "source": "C",
+      "figure": "Implied average revenue per AI purchase is about 42% of that for a non-AI purchase (own calculation: 1.1/2.6 against 98.9/97.4). Shows AI models sold for less on average, not why.",
+      "location": "Derived from section 06"
+    },
+    {
+      "source": "C",
+      "figure": "Models rated 7 to 9 for quality take 65.4% of CG revenue; a model rated 9 earns about 7 times one rated 5",
+      "location": "CGTrader report web page, section 02"
+    }
+  ],
+  "exact_quotes": [
+    {
+      "quote": "GenAI is a substitute for non-GenAI products and crowds out the production of non-GenAI content.",
+      "source": "Goldberg & Lam, abstract"
+    },
+    {
+      "quote": "buyers choose to purchase GenAI images: total image sales increase by 39%, while non-GenAI image sales fall substantially.",
+      "source": "Goldberg & Lam, Introduction"
+    },
+    {
+      "quote": "we do not observe variation in labeling",
+      "source": "Goldberg & Lam, Introduction"
+    },
+    {
+      "quote": "we anticipate that buyers may have preferences over the content production process",
+      "source": "Goldberg & Lam, Section 3.1 (an expectation, not a finding)"
+    },
+    {
+      "quote": "These numbers do not imply that AI-generated illustrations have higher quality (measured by bookmarks) than non-AI illustrations on average.",
+      "source": "Kim, Jin & Lee, Section 2.3.1"
+    },
+    {
+      "quote": "viewer attention to illustrations decreased substantially after the AI launch, potentially due to an influx of AI-generated illustration content",
+      "source": "Kim, Jin & Lee, Section 4.1"
+    },
+    {
+      "quote": "The bottleneck is output quality, not awareness.",
+      "source": "CGTrader report web page, section 06"
+    },
+    {
+      "quote": "The distinction that matters most isn't whether an asset is AI- or human-generated, but whether it meets the required quality standard.",
+      "source": "Dalia Lasaite, CGTrader CEO, in 404 Media, 12 August 2026"
+    },
+    {
+      "quote": "Buyers are voting with their wallets, and AI-generated content is struggling to compete",
+      "source": "CGTrader press release, quoted in 404 Media"
+    }
+  ],
+  "method_and_sample": "(A) Difference-in-differences on a large stock image platform. Keyword markets open to AI images are compared with branded (editorial) keyword markets, where AI images stayed banned. Outcomes are monthly images, producers, images ever sold, and embedding-based quality and variety. Stock photographs and illustrations bought mostly for commercial use. (B) Difference-in-differences on Pixiv, an anime and manga art site. Illustrators (heavily exposed to AI) are compared with comic artists (less exposed, since comics need consistent images across panels), before and after the NovelAI image generator launched. A second test compares franchises with more and less AI content. (C) Descriptive shares from CGTrader's own transactions plus a customer survey of unstated size and wording. No control group or adjustment is described on the public page. 3D models for games, visualisation and printing.",
+  "label_and_comparison": "Unclear for C. (A) Disclosure required, screened by the platform and visible to buyers; AI and non-AI images appear in the same search, with a filter for AI images. Compliance is argued, not proven, and there is no comparison with an unlabelled condition. (B) The AI flag is self-reported, checked by Pixiv's own detection, and displayed. AI and human posts share the platform; Wei and Tyson report that from late October 2022 viewers could filter AI out (off by default) and AI work was ranked separately. (C) The public report does not say how AI models are identified or what buyers see. A forum user says sellers who declare AI use are hidden by a display filter while others are not, which suggests both a disclosure system and gaps in it; this is one unverified comment.",
+  "ai_quality": "(A) Mixed tools chosen by sellers; the paper names DALL-E, Midjourney and Firefly as examples from the period. Images were edited by contributors and moderated by the platform. (B) Mostly the first NovelAI image generator (October 2022, Stable Diffusion based), so early technology. (C) Mixed, unnamed 3D generators, 2025 to 2026; quality of AI models is not reported separately.",
+  "outcome_type": "Market data. (A) Whether an image was ever sold; prices are uniform and unchanged, so willingness to pay cannot be seen. (B) Uploads and bookmarks, i.e. output and attention, not money. (C) Purchases and revenue, plus stated opinions in a survey.",
+  "effect_size_and_direction": "Against a human premium: (A) non-AI sales fell about 32% (p<0.01) as labelled AI images entered and total sales rose. (B) Human illustrations lost about 28 to 32% of bookmarks and illustrators cut uploads by 10.1% (p<0.01). The loss of bookmarks was larger in franchises with more AI content (slope -1.204, p printed as 0.000); the same link for uploads was weak (slope -0.146, p = 0.075). Apparently for a human premium: (C) AI models were bought far less than their share of uploads would suggest (2.6% against 17.6%), and sold for less on average. No significance test is offered. The gap is narrowing: AI's share of purchases more than tripled within the year. In (A), quality of non-AI images sold showed no detectable change (+0.061, not significant).",
+  "limitations": "(A) Buyers' individual choices are not observed. Sales are inferred from whether an image had ever sold and placed in the first month. 'Quality' is a model's prediction of sales trained on pre-AI images (AUC about 0.72), so it is not independent of demand. Branded markets sell at much higher rates than treated ones (82% against 24% of new images), so the control group differs. Fixed prices hide any premium. The introduction and body convert some coefficients differently. (B) The authors note a six-month window, an AI flag that misses AI-assisted work, no view of creators' full income, and no access to the images themselves. Comics are only partly unexposed. Bookmarks are estimated on a 10% sample of posts. Falling bookmarks may reflect more posts competing for the same viewers, not a judgement on human work. (C) Self-published by an interested company; survey size, wording and response rate are not given on the public page. Recent uploads are compared with purchases that can come from the whole back catalogue (the site dates from 2011), which would depress AI's share even if buyers were indifferent. Print files must also work physically.",
+  "counter_evidence": "Within Pixiv, Wei and Tyson (arXiv 2402.18463, 2024; 15.2 million posts) found AI works gained more bookmarks than human works at the 50th, 75th and 90th percentiles, while human works led at the 99th, and had 200% more views there. That fits human work keeping its lead only at the top. In advertising, Exner, Hartmann, Netzer and Zhang (January 2025 draft; over two million ad-day observations) found AI-made images beat human-made ones on click-through, but only when they did not look like AI: mean click-through 0.79% for AI images that did not look like AI, 0.62% for AI images that did, and 0.67% for human images that did not (unadjusted means). That is the closest of these sources to separating perceived origin from performance, though looking like AI may also mean looking worse. CGTrader's figures cut the other way from Goldberg and Lam, so the result seems to depend on product, period and how well AI does the job.",
+  "proposed_mechanism": "(A) Lower production costs, more entry, more variety and closer matches; weaker non-AI sellers leave. (B) Attention spread over more posts, and direct competition within franchises. (C) Expected and experienced quality, including whether a print file works; the press release also mentions trust in AI generation. None tests effort, intention or contact with the maker.",
+  "intrinsic_or_psychological_value": "Little can be said. Inference: these are mostly functional purchases (an image for an article, a model for a game) or casual attention, where who made the thing may matter less than for art bought as art. If origin carried a large value of its own for these buyers, labelled AI images should have struggled to displace human ones on the stock site, and they did not. That is evidence against a strong general premium in this kind of market, not against a premium for art. The CGTrader gap is compatible with a preference for human makers, but quality explains it at least as well and is the explanation the company gives.",
+  "fidelity_to_summary": "Not mentioned in source_summary.md. The findings bear on its takeaway 4, 'The abundance of simulation may increase the value of authenticity'. In two of these three markets an abundance of AI work went with lower sales or attention for human work, so they do not support that takeaway as a market claim.",
+  "use_in_the_piece": "Supports: people do not reliably act on a stated preference for human work when buying stock images, and AI abundance can pull money and attention from human makers. CGTrader can illustrate that flooding a market is not the same as winning it. Does not support: that buyers pay more because a person made something, or that they do not care. Avoid: 'buyers refuse to pay for AI' (they bought some, and the share more than tripled); reading 1 in 90 dollars as proof of a human premium; saying AI images were preferred like for like (Goldberg and Lam show substitution and entry, not a head-to-head choice); calling Pixiv bookmarks sales; applying any of this to literature or gallery art. Also avoid Fortune's wording that 20% 'of customers who tried' AI were dissatisfied: CGTrader gives 20% of CG buyers surveyed, so among the 32% who reported trying it, about 63% found it not good enough (own calculation, assuming the three answers do not overlap).",
+  "urls": [
+    "https://thearf-org-unified-admin.s3.amazonaws.com/MSI/2025/MSI_Report_25-129.pdf",
+    "https://www.gsb.stanford.edu/faculty-research/working-papers/generative-ai-equilibrium-evidence-creative-goods-marketplace",
+    "https://www.nber.org/papers/w34733",
+    "https://sueyoul-econ.github.io/website-files/Pixiv-paper-recent.pdf",
+    "https://www.cgtrader.com/discover/3d-market-trends",
+    "https://www.404media.co/ai-generated-3d-models-flood-market-but-almost-no-one-is-buying-them/",
+    "https://www.cgtrader.com/blog/3d-model-market-trends-2026-growth-raised-the-bar",
+    "https://www.gsb.stanford.edu/insights/when-ai-generated-art-enters-market-consumers-win-artists-lose",
+    "https://fortune.com/2026/08/20/ai-product-fatigue-online-marketplace-ecommerce/",
+    "https://arxiv.org/abs/2402.18463",
+    "https://www.columbia.edu/~on2110/Papers/AI_in_disguise.pdf",
+    "https://www.cgtrader.com/forum/general-discussions/create-with-ai-question-for-cgtrader-team-creators-what-is-the-future-of-the-marketplace-with-the-new-feature"
+  ],
+  "access_status": [
+    "Goldberg and Lam, MSI PDF (19 May 2025 manuscript): main text read in full; appendix data, robustness and anecdotal sections read; theoretical model appendix not read. No later version found, but one may exist.",
+    "Stanford GSB working paper page and news article: read through an automated summary; the news article is secondary.",
+    "Kim, Jin and Lee, 28 May 2026 version from the first author's site: main text read; online appendix not read except Table A.1. NBER page: abstract and disclosures read. The January 2026 NBER PDF was not accessible, so figures may differ from it.",
+    "CGTrader report: public web page read in full; the downloadable full report is behind a form and was not opened. Blog post read through an automated summary.",
+    "404 Media: article read in full. The press release it quotes was not opened.",
+    "Fortune: read through an automated summary; secondary.",
+    "Wei and Tyson: abstract, findings list and the overall consumption part of section 6.1 read.",
+    "Exner et al.: abstract, introduction and the click-through comparison read; regression results not read. January 2025 draft, possibly superseded.",
+    "CGTrader forum thread: parts read; user opinion only."
+  ],
+  "uncertain": []
+}

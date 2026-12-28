@@ -1,0 +1,96 @@
+{
+  "name": "AI, Hyperreality & the Value of Creativity",
+  "author_or_owner": "Dr Tony Shenton; published by Philosophy Now",
+  "date": "Issue 177, December 2026 / January 2027 (copyright line: 2026). No data collection; not an empirical study.",
+  "source_type": "Philosophical essay in a general-readership magazine (about 2,200 words). Not a peer-reviewed study. No reference list; works are named in the text.",
+  "funding_or_interest": "None declared. The author note says he holds a PhD in Human Geography from the University of Nottingham and is an independent researcher with interests in philosophy, politics, and the ethics of public discourse.",
+  "cited_by_shenton": "Not applicable: this is the Shenton article itself. See works_cited_check.",
+  "works_cited_check": {
+    "discussed": [
+      "Karl Marx, Capital (1867)",
+      "Roland Barthes, Image-Music-Text (1977, trans. Stephen Heath), source of the epigraph; the section is headed 'The Death of the Author'",
+      "D.J. Gunkel, 'AI Signals the Death of the Author', Noema, 2025",
+      "Fredric Jameson, Postmodernism, or, the Cultural Logic of Late Capitalism (1991)",
+      "Martin Heidegger, 'The Origin of the Work of Art', mentioned as Jameson's source",
+      "Umberto Eco, Travels in Hyperreality (1986)",
+      "Jean Baudrillard, Simulacra and Simulation (1981; trans. 1994)",
+      "Paul Bloom, Descartes' Baby (dated 2005 by Shenton)"
+    ],
+    "artworks_discussed": ["Van Gogh, A Pair of Shoes (dated 1888 by Shenton)", "Warhol, Diamond Dust Shoes (1980)"],
+    "confirmed_absent": "A text search of the page found no mention of Benjamin, Lessing, Goodman, Dutton, Danto or Schapiro. Bloom's How Pleasure Works is not cited. No empirical study of AI-made art is cited."
+  },
+  "summary": "Shenton asks why learning that a work was made by AI often changes our judgement when the work itself has not changed. He takes Marx, Barthes, Jameson, Eco, Baudrillard and Bloom in turn and argues that they jointly show a paradox: as creativity becomes easier to simulate, many people appear to care more about whether a work came from a human imagination. Meaning may be made by readers, as Barthes held, but meaning may not be the only thing we value; we also appear to value origins. He says AI has not disproved postmodern theories of authorship but has exposed an unresolved tension in them. He explicitly allows that machine-made works can be original, meaningful or affecting.",
+  "claim_tested": "Conceptual argument; nothing is tested. Two empirical claims are asserted without data: (a) knowing a work is AI-made often changes our judgement of it; (b) more persuasive simulation makes us more concerned with, or conscious of the value of, human origins.",
+  "key_figures": "None. The article contains no statistics, sample sizes, prices or survey results.",
+  "exact_quotes": [
+    {"quote": "At precisely the moment when creativity has become easier than ever to simulate, many people appear to care more, not less, about whether the work emerged from a human imagination.", "location": "Introduction"},
+    {"quote": "My argument here is not that AI has disproved postmodern theories of authorship or authenticity, but rather that it has exposed an unresolved tension within them.", "location": "Introduction"},
+    {"quote": "It appears that the proliferation of simulation has not reduced the value of authenticity but heightened our awareness of it.", "location": "Simulation, Hyperreality & the Search for Authenticity"},
+    {"quote": "if simulation blurs the boundary between creation and copy, authenticity becomes more, not less, culturally valuable.", "location": "Simulation, Hyperreality & the Search for Authenticity. Strongest value claim; the sentence opens 'Instead, AI may be revealing an unexpected consequence of the world they describe:'"},
+    {"quote": "the more convincingly creativity can be simulated, the more insistently we ask whether a work emerged from human imagination.", "location": "Conclusion: The Longing for the Author. Fullest statement of the paradox"},
+    {"quote": "meaning may not be the only thing we value in a work of literature or art. We also appear to value origins. Generative AI simply seems to have made this fact newly visible.", "location": "Conclusion: The Longing for the Author"}
+  ],
+  "method_and_sample": "Not applicable. Comparative reading of six thinkers, with no sample, experiment, interviews or market data.",
+  "label_and_comparison": "Not applicable. The opening puzzle is a disclosure scenario (the same work, before and after learning AI made it), posed as an observation and not run as a test.",
+  "ai_quality": "No model or system is named. Shenton refers generally to generative AI producing images, music and prose 'of remarkable sophistication, often in a matter of seconds'.",
+  "outcome_type": "None (conceptual argument). He speaks of judgement, value, interest and awareness without separating ratings, prices or behaviour.",
+  "effect_size_and_direction": "None reported. The asserted direction is that more convincing simulation goes with more concern about human origin. No size, significance or null result is given.",
+  "limitations": [
+    "Stated by the author: the argument does not refute Barthes, Eco or Baudrillard, and does not show that machine-made works lack originality, meaning or emotional effect.",
+    "Not stated: the 'more convincing, more insistent' relationship is asserted without evidence.",
+    "Not stated: the wording moves between asking about origin, being aware of authenticity, and authenticity being more valuable. These are different claims.",
+    "Not stated: Bloom's general account of why origins matter could explain a constant preference for human work. It does not by itself explain a preference that grows as AI improves (our inference).",
+    "Not stated: he does not ask whether the value lies in the work or in our experience of it.",
+    "Detail to check before repeating: Shenton dates the Van Gogh to 1888. The Van Gogh Museum dates its Shoes, the painting usually linked to the Heidegger debate, to September-November 1886. The Met holds a separate 1888 Shoes. Search results only; not opened.",
+    "Detail to check: he dates Descartes' Baby to 2005. Library records show a first edition in 2004 and a Basic Books edition in April 2005."
+  ],
+  "counter_evidence": "Within the article: Gunkel is cited for the view that a moving poem stays moving whoever or whatever wrote it, and Shenton does not engage with Gunkel's argument in detail. From Baudrillard himself: the line Shenton paraphrases, 'When the real is no longer what it used to be, nostalgia assumes its full meaning', is followed directly by 'There is a proliferation of myths of origin and signs of reality; of second-hand truth, objectivity and authenticity.' That suggests Baudrillard would treat a renewed appetite for authenticity as a symptom of simulation and not as an escape from it (our reading). Shenton does not mention this. Empirical counter-evidence belongs to the other research items and was not assessed here.",
+  "proposed_mechanism": "Mainly a psychological concern with origins and history, taken from Bloom, joined to Marx's conscious imagination: 'We appear to value not only what is created, but also the mind that brought it into being.' He also names intention, lived experience and creative labour. He does not separate these or test one against another, and does not discuss expected quality.",
+  "intrinsic_or_psychological_value": "Not settled, and not posed in these terms. His explanation is psychological: Bloom 'provides a psychological explanation for our paradox', and the language is of value 'we attach' to human imagination. Inference: this fits a change in the valuer better than a property of the work, but he never says human origin is only in our heads. He also says provenance can shape meaning: learning how a work was produced 'can change how we understand and interpret it'.",
+  "fidelity_to_summary": {
+    "basis": "Compared with source_summary.md, the condensed version supplied by Lee.",
+    "overall": "Broadly fair on the six thinkers, their order and the meaning/value distinction. The main departures are in the headline thesis, the takeaways and what is left out.",
+    "departures": [
+      "Key thesis. Summary: the more convincingly AI simulates creativity, 'the more we seem to value the human origins of creative work'. The article's matching sentence says 'the more insistently we ask whether a work emerged from human imagination'. Asking is not valuing. The summary is not baseless, though: elsewhere the article says human origins 'become more significant', that authenticity 'becomes more, not less, culturally valuable', and that we become 'more conscious of the value we attach' to human imagination.",
+      "Takeaway 2 separates meaning and value more cleanly than Shenton does. He also says origins shape the meaning we attach to a work.",
+      "Takeaway 3 says AI 'accelerates the separation of art from lived experience'. The article does not say accelerates. It says AI appears to have brought these ideas into renewed focus and asks whether there is any lived experience behind the work at all.",
+      "Takeaway 4 says abundance of simulation 'may increase the value of authenticity'. This is close to the article and about as hedged.",
+      "Eco: the summary says replicas are 'sometimes more satisfying'. The article says simulations 'promise experiences that appear' cleaner, richer and more satisfying."
+    ],
+    "omissions": [
+      "Gunkel's opposing position",
+      "Heidegger as the source behind Jameson's reading",
+      "the statement that AI has not disproved postmodern theories",
+      "the concession that AI works can be original, meaningful or affecting",
+      "the closing image of an 'enduring longing for the author'"
+    ],
+    "not_shentons": "The intrinsic-or-psychological question and the remark that the article does not establish that AI lacks imagination or intention are the summary's own assessment, and it labels them so. Do not attribute them to Shenton. The second remark is accurate: he does not claim to establish that."
+  },
+  "use_in_the_piece": {
+    "supports": "A clear statement of the puzzle (same object, changed judgement), the distinction between meaning and value, and the hypothesis to be tested.",
+    "does_not_support": "Any factual claim that AI raises the value, price or demand for human work, or that people act on the preference.",
+    "overclaims_to_avoid": [
+      "Do not say Shenton shows, finds or proves a human premium. He argues and suggests.",
+      "Do not quote the summary's key thesis as his words.",
+      "Do not say he dismisses AI art or refutes Barthes or Baudrillard.",
+      "Do not credit him with Benjamin, Lessing, Goodman, Dutton, Danto or Schapiro.",
+      "Do not repeat the 1888 date for the Heidegger painting without checking it."
+    ]
+  },
+  "urls": [
+    "https://philosophynow.org/issues/177/AI_Hyperreality_and_the_Value_of_Creativity",
+    "https://philosophynow.org/issues/177",
+    "https://web.stanford.edu/class/history34q/readings/Baudrillard/Baudrillard_Simulacra.html",
+    "https://www.vangoghmuseum.nl/en/collection/s0011v1962",
+    "https://metmuseum.org/toah/works-of-art/1992.374",
+    "https://openlibrary.org/works/OL82427W"
+  ],
+  "access_status": {
+    "Shenton article": "Read in full, 28 December 2026 (site allows two free articles a month)",
+    "Philosophy Now issue 177 page": "Searched for issue date and listing only",
+    "Baudrillard, Stanford copy": "Only the nostalgia passage read",
+    "Van Gogh Museum, Met and Open Library": "Search extracts only; pages not opened",
+    "source_summary.md": "Read in full (local file, secondary summary)"
+  },
+  "uncertain": []
+}

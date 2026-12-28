@@ -1,0 +1,92 @@
+{
+  "name": "Human-made labels and certification: the Authors Guild 'Human Authored' mark and similar schemes, with the nearest experimental evidence on whether a human-made label changes what people pay",
+  "author_or_owner": "Schemes: Authors Guild (US, Human Authored); Books By People (UK); Librinova (France, 'création humaine'); Not By AI; Proudly Human; Faber's own 'Human Written' stamp. Experiments: Lane, Pickard, Walker and Heinrich; Conlon and Schwardmann; Lim, Lee, Sung and Jung; Langer and Maymin; Abel and Johnson.",
+  "date": "Human Authored: member launch January 2025, opened to all authors with US-published books in March 2026. Latest title count found: AFP, October 2026. Experiments: Abel and Johnson, January 2025; Lim et al., 3 June 2026; Lane et al., September 2026 (lab data December 2024 to January 2025, online data from the end of June 2026 for about 10 days); Conlon and Schwardmann, 12 October 2026; Langer and Maymin, 16 November 2026.",
+  "source_type": "Mixed. Scheme owners' pages and journalism for uptake. For effects: two journal articles (Lim et al.; Langer and Maymin), two discussion papers (Lane et al.; Abel and Johnson) and one preprint (Conlon and Schwardmann).",
+  "funding_or_interest": "The schemes have an interest in the answer: the Guild represents authors and charges non-members $10 a title, Librinova charges a fee, and Not By AI sells badges. Lane et al.: funded by Hamburg University of Technology and Newcastle University, published by Creative PEC, which supports the UK creative industries. Lim et al. and Langer and Maymin declare no financial support and no conflicts. Conlon and Schwardmann report no external funding. No funding statement was found in the Abel and Johnson paper.",
+  "cited_by_shenton": "No. Neither the schemes nor these studies appear in the results file made from a full reading of his article.",
+  "summary": "Labels are spreading, but no evidence was found that any certification scheme changes what people buy. The Authors Guild mark went from about 5,000 titles in March 2026 to around 6,500 in October 2026. That counts authors and publishers choosing to use it, not readers responding to it. No sales figures, before-and-after comparison or field experiment turned up for any scheme. The nearest evidence comes from experiments that tell people a work is human-made, without using a real certification mark. Those that compare a human label with no label found no reliable gain. Studies that compare a human label with an AI label are mixed: some find people pay or say they would pay more for the human one, others find no difference.",
+  "claim_tested": "Market uptake of labels, and whether a human-made label raises value. No source tests a real certification mark against sales.",
+  "key_figures": [
+    "Human Authored, March 2026: more than 3,000 authors and 5,000 titles since the January 2025 member launch (Publishers Weekly, 4 March 2026, citing Guild CEO Mary Rasenberger).",
+    "Human Authored, October 2026: around 6,500 titles (AFP, via Tech Xplore).",
+    "Human Authored cost and limits: free to members, $10 a title for others; ten titles a year without special permission (Authors Guild pages).",
+    "Librinova, France: about 200 works stamped. Books By People, UK: launched with five independent publishers (both AFP, October 2026).",
+    "BBC News counted at least eight initiatives trying to create a recognised label (16 March 2026, via AOL).",
+    "Not By AI: for work its user estimates to be at least 90% human-made; the scheme does not check (notbyai.fyi).",
+    "Lane et al., student lab auction, human label vs no label: mean bids £2.14 vs £2.01, p = 0.770. Human label vs AI label: £2.14 vs £2.22, p = 0.841. N = 224 across four groups (sections 2.4.1 and 3.1).",
+    "Lane et al., UK online artworks, human vs AI label: £5.68 vs £5.29, p = 0.191 before controls; gap of £0.82, p < 0.05, with full controls. N = 525 (sections 2.4.1 and 3.2.1).",
+    "Lane et al., UK online poetry mugs, human vs AI label: £5.64 vs £4.94, p = 0.020; gap of £1.10, p < 0.01, with full controls, roughly 20% of the mean human-label bid. N = 541 (sections 2.4.1 and 3.2.2).",
+    "Lane et al., by age, with controls: ages 18 to 34, no significant gap (artworks £0.50, p = 0.458; mugs £0.07). Ages 35 and over: £0.96 for artworks (significant at 5%) and £1.56 for mugs (significant at 1%) (sections 3.2.1 and 3.2.2).",
+    "Conlon and Schwardmann, computer games, three studies, N = 1,025: buyers paid 6.8 cents more for AI-designed games when origin was hidden and 6.0 cents more when it was disclosed; difference between the two, p = 0.79 (Results, RQ3).",
+    "Lim et al., short videos, N = 618: perceived effort 4.40 with a human-made label, 4.19 with no label (p = 0.213), 3.48 with an AI label (significantly lower than no label) (Results, H1).",
+    "Langer and Maymin, stated prices for six products: human label 103.2% above AI label (Study 1, N = 1,006). No unlabelled group was reported. A named artisan drew 9.9% less than a generic human (Results, Study 1).",
+    "Abel and Johnson, short story, N = 654: willingness to pay differed by 0.2 cents (1.1%), p = 0.86, although the story labelled AI was rated 0.28 sd lower on quality (sections 3.1 and 3.2)."
+  ],
+  "exact_quotes": [
+    {
+      "quote": "Labeling products as human-made did not raise what consumers were willing to pay for them, and neither did telling consumers that their payment would go to the human producer.",
+      "location": "Conlon and Schwardmann, discussion, p. 14"
+    },
+    {
+      "quote": "we find no evidence that disclosing the artworks are human-made affects valuations",
+      "location": "Lane et al., section 3.1, on the student lab study only"
+    },
+    {
+      "quote": "a consumer premium for human-made work exists, but it is absent among the young",
+      "location": "Lane et al., section 4"
+    },
+    {
+      "quote": "the effects of labeling on sales has not yet been studied",
+      "location": "Abel and Johnson, footnote 12, January 2025, on retailers' AI labels for books"
+    },
+    {
+      "quote": "We are using a self-certification system with enforcement against those who misuse our mark",
+      "location": "Authors Guild, Human Authored FAQ, as returned by a page-reading tool; check the wording on the page before quoting"
+    },
+    {
+      "quote": "Stating a higher price for human work may partly express an attitude participants wished to display rather than a price they would pay.",
+      "location": "Langer and Maymin, limitations"
+    }
+  ],
+  "method_and_sample": "Schemes: no study. Counts come from the scheme owners through the press. Lane et al.: preregistered second-price auctions with real money, no deception, between-subjects, using prints of images and mugs with haiku; UK students in the lab, then UK samples matched on age, gender and region. Conlon and Schwardmann: three preregistered studies with US Prolific participants, real payments to play computer games; the 'human' games were designed by people directing an AI coding agent. Lim et al.: South Korean online panel, 3 (human, AI or no label) by 2 (content type), one short video each, no price measure. Langer and Maymin: two preregistered US Prolific studies using product descriptions and hypothetical prices. Abel and Johnson: incentivised US online experiment with one short story.",
+  "label_and_comparison": "In every experiment the label was a plain statement or on-screen tag from the researchers, not a third-party certificate. Lane et al.: true labels, one origin per person; the no-label comparison was run only with students, so the online results cannot say whether the human label added value or the AI label removed it. Conlon and Schwardmann: true labels against no information. Lim et al.: the same human-made video under all three labels, so the AI label was false. Langer and Maymin: descriptions only, with no matched work to look at. Abel and Johnson: the story was written by GPT-4; one group was told so and the other was left to believe a named author wrote it.",
+  "ai_quality": "Lane et al.: Midjourney images and Claude haiku, pretested so origin could not be detected. Conlon and Schwardmann: Claude Sonnet 4.6 for design ideas and Opus 4.8 for coding. Abel and Johnson: GPT-4. Lim et al. used no AI work. Langer and Maymin showed no matched outputs. Not applicable to the schemes.",
+  "outcome_type": "Schemes: counts of titles, works or publishers, which are supply-side figures. Incentivised bids or payments: Lane et al., Conlon and Schwardmann, Abel and Johnson. Hypothetical price: Langer and Maymin. Rating and stated intention: Lim et al. Sales data for a human-made label: none found.",
+  "effect_size_and_direction": "Effect of certification on sales: unknown, no data found. Human label against no label: no significant gain in the student auction (£0.13, p = 0.770) or on perceived effort in short videos (0.21 points, p = 0.213). In the games study, disclosing origin did not change the gap between human and AI games (p = 0.79). Human label against AI label: a premium in the UK online auctions (about £0.82 for artworks and £1.10 for mugs, with controls), found among over-35s and not among 18 to 34s; a large premium in hypothetical prices (103.2%); no difference in the student auction or the short story study.",
+  "limitations": "The absence of sales evidence reflects a limited web search, not a systematic review; publishers may hold unpublished data. The 5,000 and 6,500 counts trace back to the Guild and were not checked against its public database. No total was found to use as a denominator, so market share is unknown. The student auction was small (52 to 60 people a group), so it cannot rule out a modest gain. No experiment tests a real mark, a trusted certifier or a full-length book at normal prices. Conlon and Schwardmann say it is less clear how far their results extend to music or books. Their 'human' games were made with AI help, so they would not count as AI-free.",
+  "counter_evidence": "For a premium: Lane et al. find one with real money among UK adults over 35, and Langer and Maymin find a large one in stated prices. Lane et al. also report that Mandel and Imas (2026) found a significant premium for human-labelled art (not opened here). Lim et al. suggest a human-made label may work better where a creator's face or voice is present. If readers come to assume unlabelled work might be AI, a human label could start to carry information it does not carry now (our inference). Against the schemes: the Guild does not vet manuscripts for AI (Publishers Weekly), and AFP reports worries that checks could be easy to get round. Consumer researcher Amna Khan told the BBC that competing definitions of 'human made' are confusing consumers. A search result also pointed to conference papers on AI tags in online art marketplaces that use sales data; these concern AI tags, not human certification, and could not be opened.",
+  "proposed_mechanism": "The schemes assume readers want to support human authors and cannot tell who wrote a book, so a trusted mark would help. Lim et al. offer a reason a human label may add little: people already assume work is human-made, so the label tells them nothing new, while an AI label breaks the assumption. Langer and Maymin found the human label also raised expected quality, so their premium may not be about origin alone.",
+  "intrinsic_or_psychological_value": "Inference: a certificate leaves the text unchanged, so any effect must come through what the reader believes about its origin. That fits a changed experience or a valued fact about provenance, and cannot separate the two. Growth in labelling shows that authors and publishers think origin matters. It does not show that readers pay for it.",
+  "fidelity_to_summary": "Not mentioned in the pasted summary. The topic bears on its takeaway that 'the abundance of simulation may increase the value of authenticity'. Label uptake fits that as a hope held by sellers. The evidence found here does not establish it as buyer behaviour.",
+  "use_in_the_piece": "Supports: human-made labels are multiplying, authors are signing up, and nobody has yet shown publicly that they sell more books. Also supports the narrower point that an AI label seems to cost more than a human label earns, though this rests on few direct tests. Does not support: 'readers pay more for certified human work', 'certification does not work' (untested), or treating 6,500 titles as reader demand. Do not describe Human Authored as verified AI-free: it is self-certified and allows minor uses such as spelling and grammar checks. Do not quote the 103% figure without saying it is a hypothetical price against an AI label. Say 'I found no evidence', not 'no evidence exists'.",
+  "urls": [
+    "https://authorsguild.org/human-authored/",
+    "https://authorsguild.org/human-authored/faq/",
+    "https://authorsguild.org/news/human-authored-certification-expands-to-all-authors/",
+    "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/99836-authors-guild-opens-human-authored-certification-to-all-u-s-authors-and-publishers.html",
+    "https://techxplore.com/news/2026-10-human-authored-gain-ground-ai.html",
+    "https://www.aol.com/news/race-establish-globally-recognised-ai-003256290.html",
+    "https://notbyai.fyi/",
+    "https://pec.ac.uk/wp-content/uploads/2026/11/AI-DP-A-Silver-Lining.pdf",
+    "https://arxiv.org/pdf/2610.18921",
+    "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1840483/full",
+    "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1914761/full",
+    "https://docs.iza.org/dp17646.pdf",
+    "https://www.thebookseller.com/news/faber-includes-human-written-stamp-on-sarah-halls-helm-in-anti-ai-bid",
+    "https://aisel.aisnet.org/icis2026/econ/econ/19/",
+    "https://scholarspace.manoa.hawaii.edu/items/263c62c8-ca40-47c0-877c-34375c76d722"
+  ],
+  "access_status": {
+    "Authors Guild pages (3), Publishers Weekly, AFP via Tech Xplore, BBC via AOL, Not By AI": "Read through a page-reading tool that returns extracts, not the full text. Check wording before quoting.",
+    "Lane et al.": "PDF opened; design, results and discussion read in large part, appendices not read.",
+    "Conlon and Schwardmann": "PDF opened; introduction, design, disclosure results and limitations read.",
+    "Lim et al.": "PDF opened; key results checked in the text, discussion and limitations read in part.",
+    "Langer and Maymin": "PDF opened; abstract, consumer results and limitations read.",
+    "Abel and Johnson": "PDF opened; design, results and discussion read in large part.",
+    "The Bookseller (Faber stamp)": "Opening line only; the rest is paywalled.",
+    "Two art marketplace papers (ICIS 2026; 'Tagging Lemons')": "Search snippets only; neither could be opened.",
+    "WIRED on Books By People": "Could not be opened; not relied on."
+  },
+  "uncertain": []
+}

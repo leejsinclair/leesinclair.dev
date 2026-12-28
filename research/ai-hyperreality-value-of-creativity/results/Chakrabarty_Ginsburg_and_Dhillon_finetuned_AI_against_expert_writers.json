@@ -1,0 +1,104 @@
+{
+  "name": "Readers Prefer Outputs of AI Trained on Copyrighted Books over Expert Human Writers (arXiv 2510.13939)",
+  "author_or_owner": "Tuhin Chakrabarty (Computer Science, Stony Brook University); Jane C. Ginsburg (Columbia Law School); Paramveer Dhillon (School of Information, University of Michigan; MIT Initiative on the Digital Economy)",
+  "date": "v1 15 October 2025; v2 17 October 2025; v3 1 November 2025; v4 17 March 2026; v5 14 November 2026 (latest as of 28 December 2026). v5 differs from v4 only in the arXiv date stamp when the extracted text is compared, so every v4 figure stands. Preregistration (OSF zt4ad, version 2) is dated July 2025. Exact data collection dates are not stated.",
+  "source_type": "Preprint reporting a preregistered experiment. arXiv lists it as forthcoming at Columbia Science and Technology Law Review, a law journal. No published journal version was found. A companion paper by Chakrabarty and Dhillon on the earlier, smaller data set is in the CHI 2026 proceedings (arXiv 2601.18353).",
+  "funding_or_interest": "No funding source or competing-interest statement appears in the paper. The authors argue a legal position from the results: that author-specific fine-tuning to emulate an author should not be fair use. The finding that AI text can substitute for human text supports that argument. The CHI paper says some writers would not take part because of the team's affiliation as AI researchers.",
+  "cited_by_shenton": "No. Shenton cites no empirical study of AI-made art.",
+  "summary": "MFA-trained writers and AI models each wrote passages of up to 450 words in the style of well-known authors. Readers compared them in pairs without being told the source. When the AI was only prompted, MFA-trained readers clearly preferred the human passages, while general readers preferred the AI on quality and were split on style. When GPT-4o was fine-tuned on an author's complete works, both groups preferred the AI on style and on quality, general readers by more. The human competitors were MFA writers imitating the famous author, not the famous author. The study did not test what happens when readers know which text is AI.",
+  "claim_tested": "None of the label claims. It tests blind preference for the text itself. It is the 'no label' side of the comparison: evidence that a preference for human work is not reliably found in the text once provenance is hidden.",
+  "key_figures": [
+    "Readers (v4/v5, abstract and Results): 28 MFA-trained and 516 college-educated general readers; 10,920 pairwise judgments (6,600 in-context, 4,320 fine-tuned, each split equally between quality and style; Methods, Blind Evaluation).",
+    "Fine-tuned AI, chance of being chosen over the human passage (Results; SI Table 10). Quality: MFA readers 0.58 (95% CI 0.52-0.64), general readers 0.70 (0.68-0.72). Style: MFA readers 0.74 (0.68-0.79), general readers 0.80 (0.78-0.82). 0.50 is parity.",
+    "Fine-tuned AI, odds ratios (abstract; SI Table 9). Quality: MFA 1.87 (95% CI 1.16-3.02, p=0.010), general 5.42 (4.41-6.66). Style: MFA 8.16 (4.69-14.20), general 16.65 (13.03-21.28).",
+    "Prompted AI, odds ratios (abstract; SI Table 9). Quality: MFA 0.13 (0.06-0.28), general 1.82 (1.53-2.15). Style: MFA 0.16 (0.08-0.29), general 1.06 (0.90-1.25, p=0.50, not significant). Below 1 favours the human.",
+    "Prompted AI, chance of being chosen, by model (SI Table 10). Quality, MFA readers: GPT-4o 0.19, Claude 0.43, Gemini 0.19. Quality, general readers: 0.62, 0.60, 0.50.",
+    "Per-author results for fine-tuned AI, both reader groups pooled (Results; SI S7.1): AI above parity for 28 of 30 authors on quality (median win rate 0.67) and 29 of 30 on style (median 0.83). Significantly ahead for 21 authors on quality and 26 on style. The pool is about 87.5% general readers.",
+    "Detection (Results; Fig. 2E): Pangram flagged 97% of prompted AI texts and 3% of fine-tuned texts. These are software detection rates, not human guesses.",
+    "Agreement between readers (Results): Fleiss' kappa for fine-tuned pairs was 0.67 quality and 0.54 style among MFA readers, and 0.12 and 0.26 among general readers.",
+    "Cost (Results; SI Table 19): median $81 per author for fine-tuning plus 100,000 words of raw output, against $25,000 at the study's writer rate, a 99.7% reduction. Excludes human steering and editing.",
+    "Version change: v1 to v3 had 131 general readers and 3,840 judgments, with fine-tuned general-reader ORs of 8.29 (style) and 2.42 (quality) and no significant difference between reader groups. v4 has 516 general readers, ORs of 16.65 and 5.42, and a significant difference (p=0.021 style; p=6.4 x 10^-5 quality). The MFA figures did not change."
+  ],
+  "exact_quotes": [
+    {
+      "quote": "Whether the strong preferences observed here would persist when readers know the text is AI-generated remains an open empirical question requiring a separate, unblinded experimental design.",
+      "location": "v5, Discussion, p. 10"
+    },
+    {
+      "quote": "Whether disclosure would in fact diminish the competitive advantage of AI-generated works is a question our study cannot directly address, because all evaluations were conducted under blinded conditions.",
+      "location": "v5, Discussion, p. 10"
+    },
+    {
+      "quote": "Both reader groups preferred fine-tuned AI, but the writer-type × reader-type interaction remained significant after fine-tuning",
+      "location": "v5, Abstract"
+    },
+    {
+      "quote": "While we do not account for additional costs of human effort required to transform raw AI output into cohesive, publishable novel-length prose",
+      "location": "v5, Abstract"
+    },
+    {
+      "quote": "you want to always be picking the person",
+      "location": "Writer W20, quoted in Chakrabarty and Dhillon, CHI 2026 (arXiv 2601.18353), section 4.4, after learning they had preferred AI text"
+    },
+    {
+      "quote": "Many writers attempted to redefine writing’s value away from aesthetic quality toward process and intention",
+      "location": "Chakrabarty and Dhillon, CHI 2026 (arXiv 2601.18353), Conclusion"
+    }
+  ],
+  "method_and_sample": "Art form: literary fiction and creative nonfiction, passages of up to 450 words. Design: preregistered, blind, forced-choice pairs, with pair order and left/right position randomised. Human writers: 28 people from top US MFA programmes, paid $75 per passage with no time limit; three wrote for each of 50 authors (150 passages). Humans and prompted models got the same brief: 20 sample passages, a style description and detailed content notes taken from a real passage by the author. Prompted condition: 150 pairs, 50 each for GPT-4o, Claude 3.5 Sonnet and Gemini 1.5 Pro. Fine-tuned condition: 30 living authors, one GPT-4o model and one AI passage per author, each paired with three human passages (90 pairs). The source passage was left out of the training data. Readers: the same 28 MFA writers, never judging their own work, and 516 US and UK college-educated Prolific users. Each pair had 3 MFA readers and 19 (prompted) or 21 (fine-tuned) general readers. For style, readers also saw the author's original passage. For quality, the screen told them to consider coherence, fluency and effectiveness (SI Fig. 12). Readers wrote a reason of at least 50 words. Analysis: logistic regression with standard errors clustered by reader. The planned mixed-effects models were dropped because of convergence problems, and 516 general readers were recruited against 120 planned (SI S9).",
+  "label_and_comparison": "Origin was hidden, not falsified: readers saw the passages 'without any disclaimer of its source' (SI Figs 12 and 13). One human and one AI passage were always shown side by side. There was no labelled condition. Not stated: whether readers were told that some passages were AI-written. In the separate CHI paper, 21 of the 28 writers were interviewed a few weeks later and told which passages were AI. That was an interview, not a labelled re-rating.",
+  "ai_quality": "2024-era models: GPT-4o, Claude 3.5 Sonnet and Gemini 1.5 Pro, prompted; then 30 GPT-4o models, each fine-tuned on one author's complete works. Fine-tuned output had some processing: passages were regenerated if they copied the original or missed required content, and GPT-4o was then used to fix grammar, awkward phrasing and logical slips (SI S1.3). No human literary editing or best-of selection is described.",
+  "outcome_type": "Forced choice between two texts on 'writing quality' and 'stylistic fidelity'. No price, purchase, incentive for a particular answer, or enjoyment measure. Readers were paid for their time.",
+  "effect_size_and_direction": "Prompted AI: MFA readers strongly preferred human text (quality OR 0.13, style OR 0.16). General readers preferred AI on quality (OR 1.82) and showed no significant preference on style (OR 1.06, p=0.50). Fine-tuned AI: all four comparisons favoured AI. The weakest is MFA readers on quality, about 58 choices in 100 (OR 1.87, p=0.010). The strongest is general readers on style, about 80 in 100 (OR 16.65). Reading the odds ratios (our calculation): each judgment enters the model as two rows, one per passage, so the published OR is the square of the ordinary head-to-head odds. An OR of 8.16 matches a 74% win rate, which is about 2.9 to 1, not 8 to 1. An OR of 16.65 matches 80%, about 4 to 1. An OR of 5.42 matches 70%, about 2.3 to 1. An OR of 1.87 matches 58%, about 1.4 to 1. The paper's own wording ('six- to eight-fold preferences') invites the larger reading. Use the win probabilities.",
+  "limitations": [
+    "Stated: all judgments were blind, so nothing follows about labelled AI work.",
+    "Stated: short passages only. The CHI paper says conclusions cannot be drawn for long-form text.",
+    "Stated in the CHI paper: small pool of expert writers, mostly from US programmes; MFA writers may not be good mimics; paid work may not bring out their best writing.",
+    "Visible: the task was imitation from a supplied content brief, not original work. The AI beat MFA writers imitating Han Kang, not Han Kang.",
+    "Visible: 'expert' means people in or from MFA programmes (the Methods call them MFA candidates), not established authors.",
+    "Visible: the comparison was uneven. Fine-tuned models trained on complete works; human writers were given 20 sample passages.",
+    "Visible: only 30 fine-tuned passages, one per author. Standard errors are clustered by reader and not by passage, so the narrow intervals may understate uncertainty about other passages.",
+    "Visible: the quality prompt named coherence, fluency and effectiveness, which may favour smooth text over original text.",
+    "Visible: general readers barely agreed with each other (kappa 0.12 on fine-tuned quality).",
+    "Visible: only GPT-4o was fine-tuned, so the result is not shown for other models."
+  ],
+  "counter_evidence": "Within the study: MFA readers strongly preferred human text over prompted AI, so the result depends on fine-tuning and on who is reading. Some voices resisted imitation: the fine-tuned model won only 18% of style comparisons for Tony Tulathimutte, and quality was at parity for Kazuo Ishiguro and Min Jin Lee (0.49 each). On labels: Raj, Berg and Seamans (16 preregistered experiments, N = 27,491, seen here in search results only) report that evaluations of creative writing fall when people believe it is by AI. The two findings are compatible, since one hides the source and the other varies belief about it. In support: the paper cites a New York Times quiz in which 54% of more than 86,000 readers preferred AI passages. That sample is self-selected, and critic Max Read argues it shows nothing new, because modest blind preferences for AI output are already well established. No failed replication or published scholarly rebuttal was found in a brief search.",
+  "proposed_mechanism": "For the blind preference: text quality. The authors say fine-tuning removes AI habits such as cliche. In prompted text, cliche density accounted for 16.4% of the link between AI detectability and MFA readers' choices, falling to a non-significant 1.3% after fine-tuning. This is an exploratory mediation analysis and explains only part of the effect. The study does not test effort, intention or contact with the maker. In the CHI interviews, writers told that they had preferred AI text often turned to effort, process, intention and human experience as the source of writing's value.",
+  "intrinsic_or_psychological_value": "Inference, not a finding of the paper: if readers cannot see the source and often choose the AI passage, then any extra value given to human work is not being picked up from the words alone, at least for short imitative passages. It must come from knowing or believing something about the origin. That fits both open positions in Lee's question. Provenance could be a real part of a work's value that the text does not reveal, or it could change the reader's experience. A blind test cannot separate them. The CHI interviews show the shift happening in some writers after the reveal, but they are qualitative, cover 21 self-selected people with a professional stake, and could be rationalisation.",
+  "fidelity_to_summary": "Not mentioned in source_summary.md. The study bears on two points there. It supports the distinction between the value of an artefact and the value of its provenance, because the artefact alone did not favour the human. It does not test takeaway 4, that abundant simulation may raise the value of authenticity.",
+  "use_in_the_piece": {
+    "supports": "With the source hidden, readers of short literary passages preferred fine-tuned AI to MFA-trained writers imitating the same author. So a preference for human work cannot be assumed to rest on visible quality. The CHI interviews add a useful illustration: some writers, once told, relocated the value of writing in process and intention.",
+    "does_not_support": "That readers prefer AI writing in general, that they would still prefer it if told, that they would pay for it, that AI writes better than the famous authors, or that it can write a good book.",
+    "overclaims_to_avoid": "Do not write 'eight times more likely' or '16 times'. Say about 58 in 100 (MFA readers) and 70 in 100 (general readers) on quality. Do not say 'AI beat great authors'. Do not say 'experts could not tell': human detection was not measured, and the 3% figure is from software. Do not use the v1 to v3 figures (159 readers, ORs 8.29 and 2.42) or v1's claim that the two reader groups converged. Call it a preprint, forthcoming in a law journal.",
+    "suggested_wording": "In a 2025-26 preprint, readers compared short passages without knowing who wrote them. Once a model had been trained on an author's complete works, trained writers chose its imitation over a human's about 58 times in 100 for quality, and general readers about 70."
+  },
+  "urls": [
+    "https://arxiv.org/abs/2510.13939",
+    "https://arxiv.org/pdf/2510.13939v5",
+    "https://arxiv.org/pdf/2510.13939v4",
+    "https://arxiv.org/pdf/2510.13939v1",
+    "https://arxiv.org/pdf/2601.18353",
+    "https://si.umich.edu/about-umsi/news/when-ai-learns-authors-voice-even-experts-prefer-it",
+    "https://maxread.substack.com/p/what-do-which-is-ai-quizzes-tell",
+    "https://aiweekly.co/alerts/vauhini-vara-tests-whether-readers-can-tell-ai-from-her-fiction",
+    "https://www.newyorker.com/culture/the-weekend-essay/what-if-readers-like-ai-generated-fiction",
+    "https://www.nytimes.com/interactive/2026/03/09/business/ai-writing-quiz.html",
+    "https://osf.io/zt4ad",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5606570"
+  ],
+  "access_status": {
+    "arXiv 2510.13939v5": "Main text and nearly all of the supplement read; reference list and example-passage figures skimmed.",
+    "arXiv 2510.13939v4": "Full extracted text compared with v5 by diff; only the date stamp differs. Figures as images were not compared.",
+    "arXiv 2510.13939v1": "Abstract, introduction and results read.",
+    "arXiv 2510.13939v2 and v3": "Text searched for sample sizes and headline odds ratios only.",
+    "arXiv 2601.18353 (CHI 2026)": "Parts read: abstract, findings, debrief method and themes, limitations, conclusion.",
+    "University of Michigan news release": "Read in full.",
+    "Max Read, Substack": "Opening part read.",
+    "AI Weekly on Vara's essay": "Secondary report, read. Not relied on for figures.",
+    "New Yorker essay by Vauhini Vara": "Not accessed (blocked). Known only through secondary reports.",
+    "New York Times quiz": "Not accessed (blocked). Figures come from the paper's Discussion and from Max Read quoting Kevin Roose.",
+    "Raj, Berg and Seamans": "Search snippet only.",
+    "OSF preregistration, GitHub data and SSRN page": "Not opened. The analysis was not re-run."
+  },
+  "uncertain": []
+}
