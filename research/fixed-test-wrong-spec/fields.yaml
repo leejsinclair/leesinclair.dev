@@ -1,0 +1,27 @@
+fields:
+  basic_info:
+    - {name: name, description: "Name of the study, tool or text.", detail_level: brief}
+    - {name: author_or_owner, description: "Authors, company or maintainers.", detail_level: brief}
+    - {name: date, description: "Publication date, and data collection window or version examined.", detail_level: brief}
+    - {name: source_type, description: "Peer-reviewed study, preprint, tool documentation, book or practitioner writing.", detail_level: brief}
+    - {name: funding_or_interest, description: "Who paid, and any interest in the answer.", detail_level: brief}
+  claim:
+    - {name: summary, description: "What it says or does, in plain words.", detail_level: moderate}
+    - {name: key_figures, description: "Exact numbers with unit and denominator, and where in the source each appears.", detail_level: detailed}
+    - {name: exact_quotes, description: "Short verbatim quotes with source and section.", detail_level: moderate}
+  evidence:
+    - {name: method_and_sample, description: "Design, sample, languages and how cases were identified.", detail_level: detailed}
+    - {name: how_contradiction_was_judged, description: "How drift or inconsistency was defined and detected, by whom or what, and measured accuracy. State if not applicable.", detail_level: moderate}
+    - {name: persistence_of_drift, description: "Anything on how long the mismatch lasted or how often it was repaired. State if not reported.", detail_level: moderate}
+    - {name: which_side_was_right, description: "Whether the source says if the spec or the code was correct.", detail_level: brief}
+    - {name: limitations, description: "Stated limits and any others visible in the source.", detail_level: moderate}
+    - {name: counter_evidence, description: "Findings or critics that cut the other way.", detail_level: moderate}
+  relevance:
+    - {name: evidence_directness, description: "Direct on specs, analogue, or tool documentation only.", detail_level: brief}
+    - {name: remedy_and_its_evidence, description: "What fix is proposed, and whether it was tested or only recommended.", detail_level: moderate}
+    - {name: use_in_the_thought, description: "What it supports in the angle, what it does not support, and any overclaim to avoid.", detail_level: moderate}
+  sources:
+    - {name: urls, description: "All sources consulted, primary first.", detail_level: brief}
+    - {name: access_status, description: "For each source: read in full, parts read, abstract only, secondary report or search snippet.", detail_level: moderate}
+
+uncertain: []

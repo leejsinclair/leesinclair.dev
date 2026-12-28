@@ -1,0 +1,70 @@
+{
+  "name": "A Large-Scale Empirical Study on Code-Comment Inconsistencies (Wen et al. 2019)",
+  "author_or_owner": "Fengcai Wen, Csaba Nagy, Gabriele Bavota, Michele Lanza; Software Institute, Università della Svizzera italiana (USI), Switzerland",
+  "date": "Published 2019, 27th IEEE/ACM International Conference on Program Comprehension (ICPC 2019), DOI 10.1109/ICPC.2019.00019. Projects selected from GitHub in November 2018; the complete commit history of each was analysed.",
+  "source_type": "Peer-reviewed conference paper (11 pages)",
+  "funding_or_interest": "Swiss National Science Foundation, projects PROBE (No. 172799) and CCQR (No. 175513) (Acknowledgment). No commercial interest is stated or apparent. The authors say they plan to build comment-refactoring support, so they have a mild research interest in the problem mattering.",
+  "summary": "The authors mined the full history of 1,500 popular Java projects to see how often a code change comes with a change to the related comment, then hand-classified 500 commits that looked like comment fixes. Across all change types, 7% of code changes came with a method comment change and 13% with a class comment change, which they combine as 13% to 20%. They say plainly that the other 80% or so are not necessarily inconsistencies, because many code changes need no comment update. The manual part shows what developers repair: misdescribed logic, leftovers from renames and refactorings, stale TODOs, dead references and old licence headers. The paper does not measure how many comments are wrong, or how long they stay wrong; it offers only dated anecdotes.",
+  "key_figures": [
+    "1,500 Java projects, 3,323,198 commits analysed, about 1.3 billion AST-level changes (Abstract, Section I, Table I).",
+    "All change types together: comment co-change in 7% of cases for method comments and 13% for class comments (Section IV-A). Denominator: AST-level code changes inside methods, counted only when one change category occurs in isolation on that method; not commits, and not comments.",
+    "13% to 20% of code changes trigger a comment change in the class and/or method comments (Section IV-A). This is a bound, not a measured rate: 13% if the two sets overlap completely, 20% (7 + 13) if they are disjoint.",
+    "Range by change type, method comments (Fig. 1): 1% lambda expression, 2% method invocation, 2% expression, 3% literal, 6% name (renames), 14% selection, 69% variable declaration.",
+    "Range by change type, class comments (Fig. 1): 4% iteration, 4% literal, 5% name, 14% selection, 67% method signature (the text says 0.68), 83% constructor.",
+    "3,641 commits matched the keyword pattern (update* or outdate*) and comment(s); 500 were randomly sampled (Section III-A).",
+    "Of the 500: 138 false positives and 362 real comment changes, in 69 types, 25 of them relevant to code-comment inconsistencies (Section IV-B). The paper gives no count of commits that fixed an inconsistency.",
+    "The 362 by category (Section IV-B, Fig. 3): Application Logic 136, Code Design/Quality 80, Formatting/Readability 63, Others 56, Maintenance 17, Copyright/License 10.",
+    "Within Application Logic (Section IV-B): 35 comments wrongly described the logic, 25 were updated for a new implementation, 53 were improved with more detail.",
+    "54 commits concerned technical debt comments; 26 deleted the comment and 19 updated a TODO after a code change. 14 were updates following refactoring, 11 of those after renamed methods or variables (Section IV-B).",
+    "The two evaluators disagreed on 51% of the classified commits, which went to a third (Section III-A)."
+  ],
+  "exact_quotes": [
+    "\"when considering all change types together we observe a co-evolution of code and comments happening in 7% of cases for method's comments and 13% of cases for class's comments\" (Section IV-A)",
+    "\"This does not imply that in the remaining ~80% of cases code-comment inconsistencies are introduced, but they represent a possibility\" (Section IV-A, RQ1 summary)",
+    "\"It is important to highlight that a code change does not always result in the need for updating the corresponding comment.\" (Section IV-C)",
+    "\"The issue is fixed 20 days later\" (Section IV-A, alluxio rename example)",
+    "\"its Javadoc comment has only been updated one year later, in 2013\" (Section IV-B, Apache Cordova Android example)",
+    "\"outdated copyright comments remained in source files for several years\" (Section IV-B, Copyright/License)",
+    "\"Code-comment traceability is still an open problem\" (Section IV-C)"
+  ],
+  "method_and_sample": "Mining study plus manual classification. Projects: Java only, at least 500 commits and at least ten stars; 6,563 qualified, non-software repositories and forks were filtered out, and the top 1,500 by stars were kept. RQ1: GumTreeDiff extracted AST edits from every commit touching Java, on all branches. Files added or deleted in a commit, move actions and changes outside methods were ignored. Changes were grouped into 18 categories, and for each the authors computed the share that came with a change to the method's comments (Javadoc or inside the body) or the class Javadoc. Any addition, edit or deletion of a related comment counted. RQ2: 500 of 3,641 commits whose messages matched a keyword pattern, each tagged by two authors, with a third resolving conflicts; then an open discussion produced the taxonomy.",
+  "how_contradiction_was_judged": "RQ1 does not judge contradiction at all. It detects whether a comment changed in the same commit, not whether it needed to or was left wrong. RQ2 relies on developers' own commit messages to find candidates, then on the authors reading the diffs. No detector accuracy is reported. The available quality signals are the 138 of 500 keyword false positives (27.6%, our arithmetic) and 51% initial disagreement between evaluators; no kappa is given.",
+  "persistence_of_drift": [
+    "Wen et al. report no duration statistic and no repair rate. They give only hand-picked examples: a comment left behind by a rename in alluxio, fixed 20 days later; an Apache Cordova Android Javadoc fixed a year after a 2012 refactoring; an Apache Groovy licence header corrected in 2011 after the project changed licence in 2007. All were eventually fixed, because the sample consists of fix commits, so they cannot show how much is never fixed.",
+    "Separate study with real figures, for README and wiki references rather than comments: Tan, Wagner and Treude, arXiv 2212.01479 (Empirical Software Engineering manuscript, December 2022). References to code elements no longer in the source were still present after a month with a probability of around 55% in top-1000 projects and 45% in Google projects (Section 5.2; computed only over references that were eventually fixed). References outdated at the time of analysis had been so for 4.7 years on average in top-1000 projects and 4.2 years in Google projects (Section 5.1).",
+    "Same study, repair: 73.6% (17,368 of 23,588) of outdated references in top-1000 projects were resolved at some point, and 55.5% (2,319 of 4,176) in Google projects. Only 39.1% and 43.3% of those fixes came from updating the documentation; 47.6% and 50.2% came from source changes, which the authors say includes mass deletion and restoration of files (Sections 5.3 and 7)."
+  ],
+  "which_side_was_right": "Not systematically reported. RQ2 looks only at commits that changed the comment, so the comment is the side corrected by construction. In the bitcoinj example both code and comment had carried the same wrong value; the code was fixed first and the comment later.",
+  "limitations": [
+    "Stated: Java only; GumTreeDiff can misreport edits; methods without comments can only register insertions; manual classification is subjective; the 500 commits come from a keyword filter, so the taxonomy misses other kinds of fix.",
+    "Visible in the source: co-change is not correctness. A comment edit in the same commit could be unrelated or wrong, and an unchanged comment could still be accurate.",
+    "Visible: comment fixes made in a later commit are not counted in RQ1, and only changes of one category in isolation are counted, which leaves out mixed changes to a method.",
+    "Visible: 'trigger' is the authors' word for co-occurrence in a commit; causation is not tested.",
+    "Visible: popular open-source projects before late 2018, so before AI coding agents."
+  ],
+  "counter_evidence": [
+    "The authors themselves reject reading low co-change as bad practice (Section IV-C).",
+    "Fluri et al. 2007, as reported by Wen et al. (Section II-A): in three systems, 97% of comment changes caused by code changes landed in the same revision as the code. When comments do get updated, it is mostly at once.",
+    "Wen et al. say their result points the same way as Fluri et al.'s 23%, 52% and 43%, but those are shares of comment changes caused by code, while 13% to 20% is the share of code changes accompanied by comment changes. The denominators differ, so the two should not be compared directly (our observation).",
+    "Tan et al. (arXiv 2212.01479) found 73.6% of outdated references in popular projects were eventually resolved, which cuts against 'mostly stay wrong' over a full project history, though many fixes came from the code side.",
+    "No replication or published critique of the 13% to 20% figure was found in a brief search."
+  ],
+  "evidence_directness": "Analogue. Code comments in Java, not specs or scenarios, and pre-AI. The supplementary Tan et al. study is also an analogue (README and wiki files).",
+  "remedy_and_its_evidence": "Recommended, not tested. The authors suggest developers consider comments when refactoring, write comments that need less upkeep (for example, reference a constant instead of listing supported versions), and move comments nearer the code they describe. They ask researchers for comment-aware refactoring tools and better code-comment traceability, which is the closest parallel to linking scenarios to tests. No remedy was evaluated.",
+  "use_in_the_thought": "Supports: descriptions beside code usually do not change when the code does (13% to 20% of code changes come with a comment change), and stale ones can sit for weeks to years before someone notices. It also supports the point that traceability between description and code is an old, open problem. Does not support: any rate of wrong comments, any typical time to repair, or the claim that linking works. Avoid: '80% of code changes leave comments wrong', 'developers forget the comment 80% of the time', or treating the 20-day, one-year and four-year examples as typical. For a duration figure use Tan et al., and say it covers README and wiki references to deleted code names. Note that its 73.6% eventual resolution complicates a flat 'once wrong, they stay wrong'.",
+  "urls": [
+    "https://www.inf.usi.ch/faculty/lanza/PUBS/P/Wen2019a.pdf",
+    "https://web.archive.org/web/2023id_/https://www.inf.usi.ch/faculty/lanza/PUBS/P/Wen2019a.pdf",
+    "https://doi.org/10.1109/icpc.2019.00019",
+    "https://github.com/USI-INF-Software/ICPC2019-code-comment-inconsistencies",
+    "https://arxiv.org/pdf/2212.01479"
+  ],
+  "access_status": [
+    "Wen et al. PDF: read in full, from the Wayback Machine copy of the USI URL. The live URL returned a Cloudflare challenge to a scripted download. Citation links to individual commits show as [?] in this copy, so the example commits were not checked.",
+    "DOI: metadata only, via OpenAlex; the IEEE page was not opened.",
+    "Replication package: cited in the paper, not opened.",
+    "Tan et al., arXiv 2212.01479: parts read (abstract, part of the introduction, method parts, results, discussion, limitations). The survival curve in Fig. 5.6 was not viewed; figures come from the text.",
+    "Fluri et al. 2007 and 2009: secondary report through Wen et al. only."
+  ],
+  "uncertain": []
+}

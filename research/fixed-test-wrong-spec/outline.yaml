@@ -1,0 +1,50 @@
+topic: "They fixed the test and left the spec wrong: how often specs come to contradict the code, how long they stay wrong, and whether linking scenarios to tests helps"
+
+angle: >
+  A thought (from article_ideas.md). Specs go wrong less often than the complaints suggest,
+  but once wrong they mostly stay wrong, even when someone was in that commit updating the
+  test. The remedy is small: link each scenario to its test and update both in the same
+  commit. It must not restate "Spec Kit wrote more than anyone will read" (volume) or the
+  25 October idea "The agent changed the code and left the docs behind" (pull requests that
+  touch no documentation).
+
+time_range: "2025 to 2026-12-28 for spec-driven development; older studies kept as background and labelled as such"
+
+caveats_to_test:
+  - "10.1% is a language-model jury's verdict; manual checking confirmed only 61% of the sampled cases. The 'nearer 6%' figure is our arithmetic, not the authors'. Check whether multiplying is valid given how the sample was drawn."
+  - "The denominator is pairs whose linked test was later edited, not all specs."
+  - "A contradiction does not say which side was right. Do not assume the spec was wrong."
+  - "Check whether the authors tested the link-and-update remedy or only recommend it."
+  - "Code comments and Gherkin files are analogues for specs, not proof."
+  - "Tool vendors and maintainers have an interest. Separate what a tool documents from evidence that it works."
+
+items:
+  - name: "Mehboob and Noller, Spec Decay in OpenSpec"
+    category: "Core study"
+    description: "arXiv 2612.40537, 24 December 2026, https://arxiv.org/pdf/2612.40537. Open the full text. Verify 257 repositories, 2,258 Python and TypeScript pairs, 10.1%, the 61% manual confirmation and how it was sampled, 69.8% unchanged scenarios, 66 Java pairs, how scenarios were linked to tests, who made the edits, and the exact wording and status of the recommendation."
+  - name: "Agarwal et al., Spec-Driven Development as Prescribed and as Practiced"
+    category: "Spec evidence"
+    description: "arXiv 2608.25202, the SpecMine dataset. How often committed specs are ever edited after creation, whether specs and code change together, and what the authors leave open about drift."
+  - name: "Gherkin feature files and code co-change studies"
+    category: "Analogue"
+    description: "MSR 2019, Predicting Co-Changes between Functionality Specifications and Source Code in BDD (https://danielcalencar.github.io/papers/Aidan-etal_MSR_2019_BDD.pdf), plus the study of 20 Ruby projects using Granger causality (Demystifying the adoption of behavior-driven development in open source projects). Whether specs already tied to tests still fall out of date."
+  - name: "Wen et al. 2019, code-comment inconsistencies"
+    category: "Analogue"
+    description: "Large-scale empirical study of 1,500 Java projects (https://www.inf.usi.ch/faculty/lanza/PUBS/P/Wen2019a.pdf). How often a code change also updates its comment, and how inconsistencies are fixed. Look for any figure on how long they persist."
+  - name: "Code comment inconsistency and bug introduction"
+    category: "Consequence"
+    description: "arXiv 2409.10781. Whether an outdated description raises the chance of a later bug and how the effect changes over time. Note the use of GPT-3.5 for detection."
+  - name: "Effect of outdated or wrong specs on coding agents"
+    category: "Consequence"
+    description: "Find primary studies testing whether agents follow stale, wrong or contradictory specs, documentation or comments, and what it costs. If none exists, say so."
+  - name: "OpenSpec archive and verify workflow"
+    category: "Remedy"
+    description: "Fission-AI/OpenSpec repository and documentation. What archive and verify do, whether verify checks scenarios against tests, whether any link from scenario to test is stored, and what happens when a test is edited after archiving."
+  - name: "Scenario-to-test linking and spec drift tools"
+    category: "Remedy"
+    description: "openlore drift check and pre-commit hook, the spec-as-source schema with [@test] links, spectra-cli drift, and executable specifications (Cucumber, Gojko Adzic on living documentation) as the older answer. What each checks, and any evidence that it works."
+
+execution:
+  batch_size: 8
+  items_per_agent: 1
+  output_dir: ./research/fixed-test-wrong-spec/results
