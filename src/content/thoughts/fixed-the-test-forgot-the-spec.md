@@ -5,7 +5,7 @@ date: 2026-12-28
 
 A spec says a session expires after 30 idle minutes. Somebody changes the code to 15, updates the test to match, and the build goes green. The spec still says 30, and nothing complains. I had this tried on a toy project with OpenSpec, a spec-driven development tool, and its strict validation passed. It checks that the spec is well formed. It doesn't check that it's true.
 
-A [preprint published on Christmas Eve](https://arxiv.org/abs/2612.40537) suggests this happens in real projects too. Samra Mehboob and Yannic Noller at Ruhr University Bochum followed OpenSpec scenarios, the small worked examples inside a spec, and the tests that check them. Where a test was later edited, a jury of language models judged that the edit contradicted its scenario in 10.1% of 2,258 Python and TypeScript cases. The authors checked a sample of those verdicts by hand and confirmed 61%. By my arithmetic, the real figure is nearer 6%.
+A [preprint published on Christmas Eve](https://arxiv.org/abs/2612.40537) suggests this happens in real projects too. Samra Mehboob and Yannic Noller at Ruhr University Bochum followed OpenSpec scenarios, the small worked examples inside a spec, and the tests that check them. Where a test was later edited, a jury of language models judged that the edit contradicted its scenario in 10.1% of 2,258 Python and TypeScript cases. The authors checked a sample of those verdicts by hand and confirmed 61%. Take out the false alarms and, by my arithmetic, the figure is nearer 6%, not counting any contradictions the jury missed.
 
 That isn't a crisis. What bothers me is what happened next, which was mostly nothing. Of the flagged scenarios they followed, 69.8% were still unchanged when the data was collected.
 
