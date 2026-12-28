@@ -1,0 +1,68 @@
+{
+  "name": "Music labels: Friedrichsen, Schwarz and Clement 2026 (two CESifo papers, WP 13216 and WP 12405), and Wu and Holmes 2026",
+  "author_or_owner": "(A) Jana Friedrichsen and Julia Schwarz (Kiel University) and Michel Clement (University of Hamburg Business School). (B) Sarah H. Wu (Reed College and Stanford) and Kevin J. Holmes (Reed College).",
+  "date": "(A) WP 12405, 'When Music is Made by AI: Effects on Preferences and Willingness to Pay', January 2026 (OpenAlex: 15 January). WP 13216, 'Don't Judge a Song by Its Label: AI Disclosure and the Evaluation of Music', December 2026 (OpenAlex: 8 December). The authors date the playlist experiment and the human-against-AI song experiment to 2024 (ProMarket); collection dates for the two newer studies in WP 13216 were not found. (B) Cognitive Research: Principles and Implications 11:19, 2026; received 26 August 2025, accepted 14 February 2026. Collection dates not stated in the article.",
+  "source_type": "(A) Two working papers in the same series, not peer reviewed as working papers. (B) Peer-reviewed brief report, open access (CC BY 4.0), two preregistered studies with data on OSF.",
+  "funding_or_interest": "(A) Funding not established, because the papers were not opened; the authors report no conflicts of interest in their ProMarket article. (B) Department of Psychology at Reed College and a James McKeen Cattell Sabbatical Award to Holmes; the authors declare no competing interests.",
+  "cited_by_shenton": "No. The Shenton results file records that he cites no empirical study of AI-made art.",
+  "summary": "(A) Friedrichsen et al.: listeners generally could not tell AI songs from human ones, and without a label they did not like AI songs less or value them lower. Telling people a song was AI-made lowered evaluations. According to the WP 13216 abstract the drop was strongest in what people expected, and much smaller, sometimes absent, in what they said after listening. (B) Wu and Holmes: the same clips prompted slightly fewer imagined stories, and slightly less engaging ones, when labelled 'Composer: AI' than when labelled 'Composer: Human', whoever had actually composed them. Together they suggest a label can alter the reported experience of listening, but by a small amount, and that hearing the music may leave much less of the penalty than expectations would predict. RELATION BETWEEN THE CESIFO PAPERS: they are separate papers with different titles and numbers, but not independent evidence. Both list samples of N=425 and N=1248, so they almost certainly share two studies (our inference from matching sample sizes and descriptions). WP 12405 also has a survey of N=2000; WP 13216 lacks that and adds N=849 (Germany) and N=1503 (UK).",
+  "claim_tested": "AI-label penalty. (A) on expectations, liking and willingness to pay. (B) on the listening experience itself, as reported imagined stories.",
+  "key_figures": [
+    "(A) WP 13216 samples: Study 1 N=425, Study 2 N=1248, Study 3 N=849 (German general population); Study 4 N=1503 (UK) (abstract).",
+    "(A) WP 12405 samples: Study 1 N=2000, Study 2 N=425, Study 3 N=1248, all German-speaking (abstract).",
+    "(A) Willingness to pay: direction only. No amounts, effect sizes or p-values appear in either abstract or in the authors' ProMarket article.",
+    "(B) Samples: Study 1, 99 analysed of 121; Study 2, 300 analysed of 340 (Table 1, p. 3). US adults, 399 in total (abstract).",
+    "(B) Study 2, proportion of clips for which a story was imagined: AI label .50 (SD .36) vs human label .57 (SD .37), F(1, 6.36) = 12.67, p = .01, partial eta squared = .67 (p. 6). A gap of 7 percentage points (our arithmetic).",
+    "(B) Study 2, narrative engagement, 1 to 6 scale: AI label 3.23 vs human label 3.42 (SD 1.15 each), F(1, 2091) = 21.03, p < .0001, partial eta squared = .01 (p. 6). A gap of 0.19 points, about 0.17 of a standard deviation (our arithmetic).",
+    "(B) Study 2, actual composer: no main effect on engagement, F(1, 6) = 0.25, p = .64, nor on story-imagining (p > .4). Label by actual composer interaction on engagement: p = .07 (p. 6).",
+    "(B) Study 1, belief and engagement: mean slope 0.007, t(98) = 4.62, p < .001, d = 0.47 (p. 5). Correlational; every piece was human-composed."
+  ],
+  "exact_quotes": [
+    {
+      "quote": "the disclosure of AI-use lowers evaluations, most strongly in expectations whereas evaluations elicited after listening react much less and sometimes not at all",
+      "location": "Friedrichsen et al., WP 13216, abstract (EconPapers)"
+    },
+    {
+      "quote": "Without disclosure, AI-generated tracks do not receive lower liking or willingness-to-pay.",
+      "location": "Friedrichsen et al., WP 13216, abstract (EconPapers)"
+    },
+    {
+      "quote": "disclosing that AI had been used to create compositions reduced appreciation and willingness to pay",
+      "location": "Friedrichsen et al., WP 12405, abstract (EconPapers)"
+    },
+    {
+      "quote": "if the music is disclosed to be AI-generated, their desire to relisten to the song and their willingness to pay decreases. This effect is mainly driven by pop listeners.",
+      "location": "Friedrichsen, Schwarz and Clement, ProMarket, 4 May 2026"
+    },
+    {
+      "quote": "the \"AI\"-labeled pieces elicited fewer and less engaging narratives than their \"Human\"-labeled counterparts, regardless of the actual composer",
+      "location": "Wu and Holmes, abstract"
+    },
+    {
+      "quote": "For music to inspire our inner storyteller, it helps to know there's a human mind behind it.",
+      "location": "Wu and Holmes, p. 8"
+    }
+  ],
+  "method_and_sample": "(A) From abstracts and ProMarket only. WP 13216: three survey experiments in Germany and one online experiment in the UK. One study used electronic dance music, with and without vocals, as songs and playlists labelled or not labelled as AI. Another varied song origin (human or AI) and disclosure (told or not) for pop and electronic dance songs, and measured stated preferences and willingness to pay to listen. Matching these to N=425 and N=1248 rests on the order of the studies and the WP 12405 abstract. The designs of the N=849 and N=1503 studies were not seen. (B) Read in full. Study 1: 99 US adults (Amazon Mechanical Turk via CloudResearch) heard six 60-second instrumental classical clips, all human-composed but rendered from MIDI so they could pass as AI, then reported any imagined story and guessed the composer. Study 2: 300 participants each heard eight 60-second piano clips, four human-composed (Beethoven, Ketelbey, Mozart, Ravel) and four AI-made, each labelled 'Composer: Human' or 'Composer: AI' while playing, with labels crossed with true origin. Mixed-effects models, preregistered.",
+  "label_and_comparison": "(A) Origin disclosed or withheld; in at least one study both human and AI songs were used. Whether each listener heard both kinds, and whether any label was false, was not established. (B) Labels were experimentally assigned, so half were false. Every participant saw both labels on different clips, a mixed presentation that may sharpen the contrast (our inference). No unlabelled condition in Study 2, so it cannot separate an AI penalty from a human boost.",
+  "ai_quality": "(A) Generator not established; ProMarket names MusicLM and Suno only as examples of available tools. (B) AIVA, with each human clip imported as an 'influence' and tempo and key matched. AI and human clips were both rendered as synthesised piano, so the human pieces were not heard as live performances.",
+  "outcome_type": "(A) Ratings (liking, wish to listen again) and willingness to pay. Whether payment was real (incentivised) or hypothetical could NOT be established: neither abstract nor the ProMarket article says. (B) Self-reported experience: a yes/no story question and a four-item engagement scale. No price or behaviour.",
+  "effect_size_and_direction": "(A) WILLINGNESS TO PAY. WP 12405: disclosure reduced it; unaware listeners slightly preferred AI music and valued it equally. WP 13216: no lower willingness to pay for AI tracks without disclosure; disclosure lowers 'evaluations', mostly in expectations, with much weaker and sometimes no effect after listening. The WP 13216 abstract does not say separately how willingness to pay moved after listening. ProMarket: in the pop and dance experiment disclosure lowered willingness to pay and the wish to relisten, mainly among pop listeners. Null result: in the electronic dance music study, disclosure did not lower evaluations of songs or playlists. Sizes not available. (B) The label reduced story-imagining (.50 vs .57, p = .01) and engagement (3.23 vs 3.42, p < .0001). Both are small in raw terms. The partial eta squared of .67 for story-imagining comes from a test with about 6 denominator degrees of freedom and should not be quoted as a large effect (our reading). True origin made no significant difference.",
+  "limitations": "(A) Working papers; full texts not read, so sizes, payment method, preregistration and designs are unverified. The two papers overlap and must not be counted twice. (B) Retrospective self-report straight after 60-second clips; eight instrumental pieces; US online samples; minimal labels. The label effect ran against the trend for the real Ravel (both measures) and Beethoven (engagement). The authors suggest behavioural measures would help. Neither source, as read, tracks whether a label effect fades over days or repeated listening.",
+  "counter_evidence": "(A) is itself partial counter-evidence: weak or absent penalties after listening, and a null result for electronic dance music. In (B), two earlier preregistered studies using longer cover stories in place of bare labels gave effects in the same direction but mostly not significant; the authors call them underpowered (p. 6). Also in (B), the content of the imagined stories did not depend on beliefs about the composer (exploratory, p. 8). On the other side, Wu and Holmes cite Shank et al. 2023 and Ansani et al. 2025 as finding that listeners like music less when they think an AI composed or performed it; those papers were not opened here.",
+  "proposed_mechanism": "(A) Lower expected quality, authenticity and cost of AI songs; little evidence for fairness concerns (WP 13216 abstract, which calls these 'potential mechanisms'). (B) Less perceived communicative intention: AI-labelled pieces were rated lower on it, and it predicted narrative listening. The mediation evidence is exploratory, and general impressions such as enjoyment and intensity also predicted it.",
+  "intrinsic_or_psychological_value": "INFERENCE. (B) supports a changed experience: identical audio was reported as less story-rich under an AI label, so origin affects what listeners get from the work and not only the price they attach to it. (A) suggests much of the penalty sits in expectation, before the music is heard. Neither shows that human origin gives a work value in itself; both measure psychological responses to a belief about origin. They also cannot rule such value out.",
+  "fidelity_to_summary": "Not mentioned in source_summary.md. The summary's general claim that we care where a work came from fits both sources loosely, but they show an effect of belief, and (A) shows it can shrink or vanish after listening.",
+  "use_in_the_piece": "SUPPORTS: a label can slightly change the reported experience of the same music; expectations take a bigger hit than judgements after listening; unlabelled AI songs are not rated or valued lower in these samples. DOES NOT SUPPORT: that people reject AI music on hearing it; that human music gained value; that the effect fades over time (WP 13216 compares expectations with evaluations after listening, which is not a decay study); that listeners paid less with their own money. AVOID: counting WP 12405 and WP 13216 as two independent confirmations; quoting a willingness-to-pay size; calling the Wu and Holmes effect large; carrying music results over to art or literature. Open the WP 13216 PDF in a browser before relying on it for more than its abstract.",
+  "urls": [
+    "https://doi.org/10.1186/s41235-026-00715-z",
+    "https://www.reed.edu/psychology/thought-lab/assets/publications/Wu-Holmes-2026---CRPI.pdf",
+    "https://econpapers.repec.org/RePEc:ces:ceswps:_13216",
+    "https://econpapers.repec.org/RePEc:ces:ceswps:_12405",
+    "https://promarket.org/2026/05/04/consumers-prefer-ai-music-until-theyre-told-its-ai/",
+    "https://doi.org/10.65864/d4gev0vh93 (WP 13216, not opened)",
+    "https://doi.org/10.65864/037zzswq22 (WP 12405, not opened)"
+  ],
+  "access_status": "Wu and Holmes: article read in full from the Reed College PDF; supplement not obtained. WP 13216 and WP 12405: abstracts only, on EconPapers. The ifo.de and EconStor PDFs returned bot checks instead of the papers, and an attempt that included an archived copy of WP 12405 was blocked by the session's permission system, so neither full text was read. ProMarket article by the paper's authors: read in full; it predates WP 13216 and describes the earlier set of three studies. Publication dates of the working papers: OpenAlex metadata.",
+  "uncertain": []
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Philosophy of forgery: Lessing, 'What Is Wrong with a Forgery?'; Goodman, 'Art and Authenticity' (Languages of Art, ch. 3); Dutton, 'Artistic Crimes'; Danto, 'The Artworld' and The Transfiguration of the Commonplace",
+  "author_or_owner": "Alfred Lessing; Nelson Goodman; Denis Dutton; Arthur C. Danto. (Alfred Lessing is not G. E. Lessing, the eighteenth-century critic.)",
+  "date": "Danto, 'The Artworld', Journal of Philosophy 61(19), 15 October 1964, pp. 571-584. Lessing, Journal of Aesthetics and Art Criticism 23(4), 1965, from p. 461 (end page given as 471 or 472 in different records). Goodman, Languages of Art, 1968, 2nd ed. 1976. Dutton, British Journal of Aesthetics 19(4), 1979, pp. 302-314. Danto, Transfiguration, 1981. Lessing, Goodman and Dutton are all reprinted in Dutton (ed.), The Forger's Art, 1983. All of this is background from before generative AI.",
+  "source_type": "Philosophical texts. The two checks on ordinary judgement (Rabb et al. 2018; Wolz and Carbon 2014) are peer-reviewed experiments.",
+  "funding_or_interest": "[uncertain] No funding or commercial interest found in the texts read. Dutton edited the anthology that frames the debate and argues for one side of it.",
+  "cited_by_shenton": "No. A text search of the article, recorded in the Shenton results file, found no mention of Lessing, Goodman, Dutton or Danto. Do not attribute any of these arguments to him.",
+  "summary": "The shared question: if you cannot see a difference between two works, can where they came from still matter to their value as art? Lessing says not to their aesthetic value: a viewer who has heard of neither painter should not care whether The Disciples at Emmaus is by Vermeer or van Meegeren. Goodman says knowing one is a fake makes an aesthetic difference now, because it tells you there may be something to learn to see and changes how you look. Dutton goes furthest: a work of art is something a person did, so origin is part of what the work is, and a forgery is wrong because it misrepresents an achievement. Danto separates two things that look identical (a Brillo carton and Warhol's Brillo Box) by theory and history, not by anything the eye can find. His question in 1964 is what makes something art, not what makes it valuable. Three of the four therefore deny that looks settle everything, but for different reasons, and none of them was writing about AI. (Lessing's and Goodman's positions are taken from other authors' accounts; see access_status.)",
+  "claim_tested": "Conceptual argument. Nothing is tested on an AI-label penalty, a boost to human work, or behaviour.",
+  "key_figures": [
+    "None in the philosophical texts that bears on the claim.",
+    "One aside: Danto puts the price of Warhol's Brillo boxes at '2 x 10^3' (2,000) times that of the supermarket cartons ('The Artworld', p. 580). He gives no source, and uses it to set price aside.",
+    "Rabb et al. 2018 and Wolz and Carbon 2014: only abstracts were read, and neither abstract gives sample sizes or effect sizes."
+  ],
+  "exact_quotes": [
+    "Dutton: 'the work of art has a human origin, and must be understood as such.' ('Artistic Crimes', p. 305)",
+    "Dutton: forgeries 'are artistic crimes not merely because of misattribution of origin but because of misrepresentation of achievement.' (p. 308)",
+    "Dutton, on whether this is psychology: 'The question is fundamental, moreover, not because of any contingent facts about the psychology of aesthetic perception, but because of the nature of the concept of art itself.' (p. 309; the question is 'what has the artist done, what has he achieved?')",
+    "Dutton: 'reference to origins is a necessary constituent of the concept of a work of art.' (p. 309)",
+    "Dutton, on learning that the achievement was misrepresented: 'insofar as its position as a work of art is concerned, it is no longer the same object.' (p. 313)",
+    "Danto: 'To see something as art requires something the eye cannot decry-an atmosphere of artistic theory, a knowledge of the history of art: an artworld.' ('The Artworld', p. 580; 'decry' is in the original)",
+    "Danto: 'What in the end makes the difference between a Brillo box and a work of art consisting of a Brillo Box is a certain theory of art.' (p. 581)",
+    "Danto: 'So we may forget questions of intrinsic value, and ask why the Brillo people cannot manufacture art and why Warhol cannot but make artworks.' (p. 580)",
+    "Danto: 'But the difference cannot consist in craft' (p. 580)",
+    "Goodman, SECOND-HAND, as quoted by Allesoe: the fact 'constitutes an aesthetic difference between them for me now because knowledge of this fact (1) stands as evidence that there may be a difference between them that I can learn to perceive, (2) assigns to the present looking a role as training toward such a perceptual discrimination, and (3) makes consequent demands that modify and differentiate my present experience in looking at the two pictures.' (Languages of Art, 1976, p. 105)",
+    "Goodman, SECOND-HAND, as quoted in the Stanford Encyclopedia: 'the aesthetic properties of a picture include not only those found by looking at it but also those that determine how it is to be looked at' (1976, pp. 111-112; the encyclopedia's text prints 'those the determine', corrected here, so check the book)",
+    "Lessing, SECOND-HAND, as quoted by Dutton: 'the concept of forgery applies only to the creative and not the performing arts' (p. 247 of a 1967 reprint). Dutton rejects this."
+  ],
+  "method_and_sample": "Not applicable to the four philosophers: they argue from cases. The cases are van Meegeren's fake Vermeers (Lessing, Goodman, Dutton), a piano recording speeded up by an engineer (Dutton, pp. 304-309), and Warhol's Brillo boxes and two identical line paintings with different titles (Danto 1964, pp. 577-581). The Transfiguration adds a set of identical red canvases (as reported by Fisher 1995). For the experiments: Rabb et al. showed identical images side by side, labelled 'first' and 'second', the second said to be by the same artist, an assistant or a forger, using painting and photography. Wolz and Carbon showed naive participants replicas of works by famous artists labelled as originals or copies.",
+  "label_and_comparison": "The philosophical puzzle is a disclosure case: the object stays the same and the information changes. A forgery is a falsified origin, which matters for the comparison with AI. Openly labelled AI work deceives nobody, so it is not a forgery. Work by AI passed off as human is the closer match. Rabb et al. disclosed origin and showed the images together. Wolz and Carbon varied the label on identical images; whether participants saw both labels is not clear from the abstract.",
+  "ai_quality": "Not applicable. No AI is discussed by the four. The nearest case is Dutton's electronically speeded-up piano recording.",
+  "outcome_type": "None for the philosophical texts. Rabb et al. and Wolz and Carbon collected judgements of artworks, not prices paid.",
+  "effect_size_and_direction": "No effect is measured by the philosophers. Rabb et al. 2018 (abstract): forgeries were marked down against the artist's own duplicates on all dimensions. Assistants' duplicates were marked down on historical dimensions such as originality, but not on broadly evaluative ones such as beauty. The authors say moral or monetary evaluations do not explain the results. Wolz and Carbon 2014 (abstract): the 'copy' label lowered perceived quality and even the artist's perceived talent, compared with identical images labelled as originals. No sizes are given in either abstract.",
+  "limitations": [
+    "Lessing's essay and Goodman's chapter were not opened. Their positions here come from Dutton, the Stanford Encyclopedia, Allesoe, Irvin's opening paragraph and a student article. Lessing is the thinnest of the four.",
+    "The main cases concern deception, and moral anger at being fooled is hard to separate from a loss of artistic value. Undisclosed AI use shares that problem; disclosed AI use does not.",
+    "Goodman's argument needs a difference you could in time learn to see. By the Stanford Encyclopedia's reading, it 'does not claim that non-perceptible features as such are relevant to aesthetic experience'. It gives no support to the idea that origin matters even if no difference could ever be found.",
+    "Goodman thinks authenticity of this kind matters for paintings, not for works fixed by a notation, such as music. Inference: his argument gives little help with AI poems, novels or scores.",
+    "Dutton's case rests on a claim about what the concept of art contains. A critic can answer that this describes our habits, not a fact about the work.",
+    "Danto (1964) explicitly puts value aside. He shows that identical-looking things can differ in kind, not that one is worth more."
+  ],
+  "counter_evidence": [
+    "Lessing, and Arthur Koestler with him, are the counter-position: origin is extra information, and someone who prefers a worse original to a better fake is 'at best confused and at worst a snob' (Dutton's description of the view, p. 304).",
+    "Allesoe, and Steele whom he quotes, ask of Goodman's difference: 'Why should the difference be called aesthetic?' It looks more like a historian's classification.",
+    "Jaworski 2013 argues, by its title, that visually indistinguishable duplicates of paintings are 'just as good as the originals'. Sagoff published a reply in 2014. Neither was opened.",
+    "Dutton himself limits what follows from origin. An engineer's achievement is different in kind from a pianist's, 'though not necessarily inferior'; van Meegeren's was 'far from negligible' (p. 309). He calls it philistine to say that a work is worthless once shown to be a forgery, and equally philistine to say origin makes no difference (p. 311).",
+    "Dutton also says new technology changes 'what counts as achievement' without making achievement irrelevant (p. 309). That leaves room for achievement in AI-assisted work.",
+    "Helliwell (PhD thesis, Kent, 2022, about pp. 257-263) considers whether convincing AI images are forgeries and says no, mainly for lack of an intention to deceive about a specific source. She explains the feeling of being cheated by a loss of assumed contact with the subject.",
+    "Rabb et al.'s split between originality and beauty partly suits Lessing: for assistants' copies, origin moved historical judgements and left beauty alone. Forgeries lost on both, which does not suit him."
+  ],
+  "proposed_mechanism": "Four different ones. Lessing: none in the aesthetic value itself; the reaction comes from non-aesthetic standards. Goodman: knowledge trains and redirects looking. Dutton: achievement, meaning what a person did within real limits. This is close to effort but not the same, since he is asking what kind of thing was done and not how long it took. Danto: placement in a history and theory of art, explicitly not craft. Belief in a special human spark is not the argument in any of the texts read.",
+  "intrinsic_or_psychological_value": "The debate suggests the choice is not simply 'in the work' or 'in our heads'. It turns on what counts as 'the work'. If the work is only its surface, origin cannot be in it, and a premium for human work is a fact about us (Lessing's side). If the work is something a person did, origin is part of it, and learning the origin corrects a mistake about what we were looking at (Dutton, who says outright that this is not a matter of psychology). Goodman sits between them: the difference is relative to a viewer and a time ('for me now'), but he treats it as a real aesthetic difference. Danto shows that identical objects can be different works, and leaves value aside. INFERENCE: on Dutton's view the value would be relational, belonging to the work through its history. It would be neither a visible property nor a mere feeling. INFERENCE: experiments cannot decide this, because both sides predict that people change their judgement when told the origin. They disagree about whether people are right to.",
+  "fidelity_to_summary": "None of the four is named in source_summary.md. Two passages touch the subject. The summary credits Bloom with the point that an original is valued differently from an indistinguishable forgery; that is a claim about what people do, while this debate is about whether they should. Its unresolved question (intrinsically more valuable, or a changed experience?) is the one these texts address, but it leaves out the third option, that origin is part of what the work is. The summary's distinction between the value of an artefact and the value of its provenance is one Dutton would reject, since he does not allow the two to be fully separated.",
+  "use_in_the_piece": {
+    "supports": [
+      "Answering the intrinsic-or-psychological question with a clear third option: origin can be part of the work without being visible in it. Dutton is the best single source, and was read in full.",
+      "Saying that philosophers were arguing about identical-looking works with different origins decades before generative AI.",
+      "Dutton's piano recording as a ready-made parallel: the listener's enthusiasm drops on learning that an engineer supplied the speed, though the sound is the same."
+    ],
+    "does_not_support": [
+      "The claim that human work gains value as AI becomes more convincing. All four arguments are about a constant difference and say nothing about a rising one.",
+      "The claim that AI work is a kind of forgery. That needs deception about origin.",
+      "The claim that human work is better. Dutton's point is that the achievement is different in kind."
+    ],
+    "avoid": [
+      "Saying philosophers agree that origin matters. Lessing and Koestler deny it, and Goodman's reason is about learning to see.",
+      "Using Danto as an authority on value: he sets 'questions of intrinsic value' aside.",
+      "Quoting Lessing or Goodman as if read directly. Check the originals first.",
+      "Attributing any of this to Shenton."
+    ]
+  },
+  "urls": [
+    "https://www.filosoficas.unam.mx/docs/556/files/Dutton-Artistic%20Crimes.pdf",
+    "https://www.helsinki.fi/assets/drupal/2024-03/Danto-Artworld-1964.pdf",
+    "https://doi.org/10.1111/1540_6245.jaac23.4.0461",
+    "http://www.denisdutton.com/authenticity.htm",
+    "https://plato.stanford.edu/entries/goodman-aesthetics/",
+    "https://journals.aau.dk/index.php/ak/article/view/2512/1992",
+    "https://doi.org/10.1353/cjp.2007.0016",
+    "https://spot.colorado.edu/~jafisher/OnLine%20papers/Is%20there%20a%20Problem%20of%20Indiscernible%20Counterparts-clean.pdf",
+    "https://kar.kent.ac.uk/56975/",
+    "https://kar.kent.ac.uk/id/document/3425014",
+    "https://journals.gla.ac.uk/groundings/article/download/206/167/436",
+    "https://doi.org/10.1037/aca0000174",
+    "https://doi.org/10.1162/leon_a_00869",
+    "https://doi.org/10.1007/s10790-013-9383-z",
+    "https://doi.org/10.1007/s10790-014-9428-y"
+  ],
+  "access_status": [
+    "Dutton, 'Artistic Crimes' (1979): read in full from a scan whose machine-read text has errors. Quotes were tidied of obvious scanning errors (for example 'die' for 'the'); compare with the page image before publishing.",
+    "Danto, 'The Artworld' (1964): most of it read, including pp. 577-584 in full; part of the opening discussion skipped.",
+    "Danto, The Transfiguration of the Commonplace: NOT opened. Known through Fisher 1995 (parts read) and Maes and Puolakka 2012 (most read). A search extract says chapter 2 discusses copies and forgeries; not verified.",
+    "Lessing 1965: NOT opened. Only a catalogue record and other authors' accounts. The Emmaus statement in the summary comes from Khandelwal 2015, an undergraduate journal article citing p. 63 of the 1983 reprint, where it appears without quotation marks.",
+    "Goodman, Languages of Art: NOT opened. Quotes come from Allesoe (Goodman section read) and the Stanford Encyclopedia (section 4.4 read).",
+    "Dutton, 'Authenticity in Art' (Oxford Handbook of Aesthetics, 2003): forgery sections read in an archived copy of his website.",
+    "Irvin 2007: opening paragraph on the publisher's page only. Helliwell 2022: extracts from the forgery discussion only.",
+    "Rabb et al. 2018 and Wolz and Carbon 2014: abstracts only.",
+    "Jaworski 2013 and Sagoff 2014: titles and catalogue details only.",
+    "Cross 2024 (British Journal of Aesthetics, 'Tool, Collaborator, or Participant'), which a search extract says applies Dutton's idea of achievement to AI images: NOT read. Worth getting a copy, as it is the most direct link from this debate to AI art found so far."
+  ],
+  "uncertain": [
+    "funding_or_interest"
+  ]
+}

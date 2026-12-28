@@ -1,0 +1,172 @@
+{
+  "name": "AI-label bias: de Rooij (2025) meta-analysis, with Bellaiche et al. (2023), Millet et al. (2023) and Raj, Berg and Seamans (2026)",
+  "author_or_owner": {
+    "de Rooij": "Alwin de Rooij (sole author), Tilburg University and Avans University of Applied Sciences",
+    "Bellaiche et al.": "Lucas Bellaiche, Rohin Shahi, Martin Harry Turpin, Anya Ragnhildstveit, Shawn Sprockett, Nathaniel Barr, Alexander Christensen, Paul Seli",
+    "Millet et al.": "Kobe Millet, Florian Buehler, Guanzhong Du, Michail D. Kokkoris",
+    "Raj et al.": "Manav Raj, Justin M. Berg, Rob Seamans"
+  },
+  "date": {
+    "de Rooij": "Published online 24 November 2025 (Psychology of Aesthetics, Creativity, and the Arts, doi 10.1037/aca0000833). Preprint v3 dated September 2025. Search covered January 2017 to September 2024.",
+    "Bellaiche et al.": "4 July 2023 (Cognitive Research: Principles and Implications 8, 42). Collection dates not found in the parts read.",
+    "Millet et al.": "February 2023 online (Computers in Human Behavior 143, 107707). Collection dates not verified.",
+    "Raj et al.": "Online January 2026, issue dated April 2026 (Journal of Experimental Psychology: General 155(4), 896-915, doi 10.1037/xge0001889). Data collected March 2023 to June 2024."
+  },
+  "source_type": "Peer-reviewed: one meta-analysis (de Rooij) and three sets of experiments. The meta-analysis was read as the author's final preprint, not the journal version.",
+  "funding_or_interest": {
+    "de Rooij": "No funder found in the preprint; OSF record lists no conflict of interest. PsyPost reports that his follow-up research is funded by the Dutch Research Council.",
+    "Bellaiche et al.": "US National Science Foundation Graduate Fellowship and a Charles Lafitte Foundation graduate grant. Authors declare no competing interests.",
+    "Millet et al.": "Not verified; full text could not be opened.",
+    "Raj et al.": "Not verified for the published paper. The 2023 preprint thanks the Wharton Behavioral Lab for funding assistance."
+  },
+  "cited_by_shenton": "No. Shenton's article cites no empirical study of AI-made art (checked against the Shenton result file, which was based on a full read).",
+  "summary": "Tell people a work was made by AI and, on average, they rate it lower than the same work credited to a human. De Rooij pools experiments on visual art (35 found, slightly fewer analysed): the drop is moderate for judgements of meaning, creativity and skill (d = -0.49) and small for liking, beauty and emotion (d = -0.22) and for visual qualities (d = -0.15). It varies so much between studies that he concludes it is unlikely to be a structural phenomenon. Bellaiche et al. show the same pattern using only AI images with random labels: small for liking and beauty, larger for profundity and worth. Millet et al. trace it to lower perceived creativity and less awe, more so among people who think creativity is uniquely human. Raj et al. find the penalty in creative writing across 16 experiments and could not reliably reduce it, but their one real-money test found no significant effect.",
+  "claim_tested": "AI-label penalty. None of these studies establishes a boost to human work: a human-against-AI label gap alone cannot say whether AI is marked down or human work marked up. Bellaiche et al. say so in footnote 1 ('one could reasonably refer to the same bias as a \"pro-human bias\"').",
+  "key_figures": {
+    "de Rooij": [
+      "Included: 24 articles, 35 experiments, 191 effect sizes; 159 effect sizes analysed after 32 were removed, including one whole article, so do not say 35 experiments were pooled (Method; Figure 2)",
+      "Knowledge-meaning (creativity, profundity, skill): d = -0.49, 95% CI [-0.65, -0.32]; 94 effect sizes, 27 studies (Results; Figure 4)",
+      "Emotion-valuation (liking, beauty, emotion): d = -0.22, 95% CI [-0.32, -0.13]; 49 effect sizes, 26 studies (Results; Figure 5)",
+      "Sensory-motor (colourfulness, brightness, complexity): d = -0.15, 95% CI [-0.28, -0.02]; 16 effect sizes, 6 studies (Results)",
+      "Age: knowledge-meaning b = -0.03 per year, p = .009; emotion-valuation b = -0.00, p = .999; sensory-motor not significant (Table 2)",
+      "Publication year: knowledge-meaning b = -0.10, p = .047, more negative in newer studies. Emotion-valuation b = -0.07, p = .028, but the overall moderator test was not significant, p = .174 (Table 2)",
+      "Lab against online: penalty smaller by b = 0.60 for knowledge-meaning. In situ against online: smaller by b = 0.36 for emotion-valuation, from only two in-situ studies (Table 3)",
+      "COUNT DISCREPANCY: the preprint abstract gives 94 effect sizes from 27 studies to emotion-valuation and 49 from 26 to knowledge-meaning. The Method, Figure 2, degrees of freedom and forest plots give the reverse. The abstract appears to have swapped them; check the journal version before quoting counts."
+    ],
+    "Bellaiche et al.": [
+      "Study 1 (149 analysed): Liking d = 0.17, p = .036; Beauty d = 0.22, p = .002; Profundity d = 0.47, p < .001; Worth d = 0.61, p < .001, all favouring the human label (Study 1 results)",
+      "Study 2 (148 analysed), human-label advantage on a 1-5 scale, Model 1: Liking 0.24, Beauty 0.23, Profundity 0.37, Worth 0.52 (Tables 1-4)"
+    ],
+    "Millet et al.": [
+      "Four experiments, total N = 1,708 (abstract)",
+      "Per-experiment N = 206, 298, 404 and 800 (PsyPost; the last three match de Rooij's Table 1; the four sum to 1,708)",
+      "Effect sizes as coded by de Rooij, not checked against the paper: Study 2 emotion-valuation -0.27, knowledge-meaning -0.82; Study 3 emotion-valuation -0.29; Study 4 emotion-valuation -0.93 and -0.87, knowledge-meaning -1.88 (OSF dataset)"
+    ],
+    "Raj et al.": [
+      "16 preregistered experiments, N = 27,491 (abstract). VERIFIED: final samples in the authors' OSF supplement sum to exactly 27,491",
+      "Final samples: 1a 1,342; 1b 2,755; 1c 2,753; 1d 2,739; 1e 3,510; 2 3,590; 3a 1,526; 3b 1,799; 3c 864; 3d 909; 3e 908; 4a 423; 4b 1,280; 5a 856; 5b 665; 5c 1,572",
+      "Study 5c, award-winning human-written stories, mean appeal: human label 4.94, AI label 4.58, human using AI 4.64. Regression effects -0.393 and -0.390, both p < .001 (Supplement, Tables A70-A71)"
+    ]
+  },
+  "exact_quotes": [
+    {
+      "quote": "Significant residual heterogeneity suggested that the bias against AI in visual art is unlikely to be a structural phenomenon.",
+      "source": "de Rooij, preprint v3, abstract"
+    },
+    {
+      "quote": "In many psychological experiments, bias against AI in visual arts may therefore be induced somewhat artificially due to a lack of disclosure of human involvement that is inevitably present.",
+      "source": "de Rooij, preprint v3, Discussion, p. 27"
+    },
+    {
+      "quote": "people tend to perceive art as reflecting a human-specific experience, though creator labels seem to mediate the ability to derive deeper evaluations from art.",
+      "source": "Bellaiche et al., Conclusions"
+    },
+    {
+      "quote": "The same artwork is preferred less when labeled as AI-made (vs. human-made) because it is perceived as less creative and subsequently induces less awe",
+      "source": "Millet et al., abstract"
+    },
+    {
+      "quote": "The AI disclosure penalty is sticky, persisting across evaluation metrics, contexts, kinds of written content, and multiple interventions derived from prior research aimed at moderating the effect.",
+      "source": "Raj et al., abstract"
+    },
+    {
+      "quote": "Considering the behavioral measure of willingness-to-pay, we find neither a significant baseline effect of AI disclosure nor a significant interaction effect between AI disclosure and humanizing information.",
+      "source": "Raj et al., Online Supplement, Study 3c, p. 12"
+    }
+  ],
+  "method_and_sample": {
+    "de Rooij": "Three-level meta-analysis of experiments comparing visual art labelled as involving AI with the same kind of work labelled human-made or unlabelled, true source not disclosed. Web of Science, ACM, conference proceedings, reference chaining and author requests. Music, poetry and design excluded. Money measures were removed from the analysis.",
+    "Bellaiche et al.": "Two within-subject online experiments. Study 1: MTurk, 150 recruited. Study 2: Prolific, 151 recruited, preregistered with stated departures. Each person rated the same 30 paintings (15 representational, 15 abstract), each randomly labelled human- or AI-created, on 1-5 scales.",
+    "Millet et al.": "Four experiments. Per PsyPost, each showed two works side by side, one labelled human-made and one AI-made. Experiment 1: 206 Dutch students, two AI music pieces. Experiment 2: 298 UK Prolific users, two human paintings. Experiment 3: 404 UK, two AI (AICAN) paintings. Experiment 4: 800 UK, preregistered, art posters. Experiment 1 is music, so it is not in de Rooij's visual-art analysis.",
+    "Raj et al.": "Sixteen preregistered online experiments, US Prolific participants, between subjects: each read one short poem or prose piece and was told it came from AI, a human, or (some studies) a human using AI. Ratings of creativity, quality and enjoyment, or of appeal. A pilot was run first and left out of the pooled analysis."
+  },
+  "label_and_comparison": {
+    "de Rooij": "Origin manipulated by label across all studies; actual source was human, AI or mixed.",
+    "Bellaiche et al.": "Origin falsified for about half the images: all 30 were AI-made. Both labels seen by every participant, one image at a time.",
+    "Millet et al.": "Origin falsified for one of two works. Both labels shown together, which makes the contrast salient. The two works were both human-made or both AI-made, depending on the experiment.",
+    "Raj et al.": "Origin disclosed or falsified. Each participant saw one label only, so the penalty does not need a side-by-side contrast. 'Human' was usually 'a participant in a prior study', not a professional writer. In Study 5c the works were human-written and the AI label was false."
+  },
+  "ai_quality": {
+    "de Rooij": "Mixed systems, including robots, across studies published 2018-2024. System quality was not tested as a moderator.",
+    "Bellaiche et al.": "Existing Artbreeder images, chosen by the authors as high quality. Older than current image generators.",
+    "Millet et al.": "AICAN in Experiment 3; AI music in Experiment 1 (system not verified).",
+    "Raj et al.": "ChatGPT, upgraded to GPT-4 from Study 1c. Prompted by the authors, not fine-tuned. Study 5c used Writer's Digest competition winners written by people."
+  },
+  "outcome_type": "Almost entirely ratings. Bellaiche's 'Worth' is a 1-5 rating, not a price. Millet's Experiment 4 asked which poster people would rather buy (hypothetical as far as PsyPost describes it). De Rooij excluded money measures. The only incentivised choice is Raj et al. Study 3c, where participants could give up a $0.10 bonus to read another sample. No market data.",
+  "effect_size_and_direction": {
+    "overall": "Consistent average penalty, larger for meaning and creativity than for liking and beauty.",
+    "de Rooij": "All three pooled effects negative and significant (figures above). Heterogeneity significant in all three; in knowledge-meaning about 81% of variance lay between measures within the same study. Results held when influential values were removed (-0.44, -0.25, -0.15).",
+    "Bellaiche et al.": "Significant on all four ratings in Study 1, replicated in Study 2. In Study 2 the human label raised liking and beauty only at the highest perceived effort once other judgements were controlled. Those are conditional estimates, not the overall effect.",
+    "Millet et al.": "Less awe and lower perceived creativity under the AI label; stronger with anthropocentric creativity beliefs. Study 4's coded -1.88 is the most negative study-level value in de Rooij's knowledge-meaning forest plot.",
+    "Raj et al.": "Negative on average. Null results within it: Study 1b, no baseline effect on creativity (p = .412) or quality (p = .909), though enjoyment fell (p = .029); Study 1e, none on quality (p = .298); Study 3c, none on appeal without humanising information (p = .264), only marginal on worth (p = .071), none on real willingness to pay. Crediting a human who used AI drew about the same penalty as crediting AI."
+  },
+  "limitations": {
+    "de Rooij": "Stated: few studies, low power, very mixed results; one author sorted the measures with help from an LLM (Perplexity) and no second rater; many studies present AI as an autonomous artist, unlike real practice. Failsafe N for sensory-motor was 6 against a threshold of 40. Our note: age is a between-study average, so it does not show that older individuals are more biased.",
+    "Bellaiche et al.": "Stated: cannot be sure participants believed the labels; asking about profundity or worth may change natural judgement; 'AI' is a loose term; art expertise not measured. Our note: online raters and small images, not gallery viewing.",
+    "Millet et al.": "Per PsyPost: samples from two Western countries; the reason believers in human creativity devalue AI art remains unknown. Our note: a forced side-by-side comparison may enlarge effects.",
+    "Raj et al.": "From the supplement: samples short and online, mechanisms measured rather than manipulated, and mechanism measures not the same across studies. PsyPost reports that visual art, music and physical products were not tested and attitudes may change. Several studies were exploratory, though preregistered."
+  },
+  "counter_evidence": [
+    "De Rooij himself: the bias is not structural, and is weaker in labs and in the two in-situ studies. That sits badly with a broad claim about how people treat art in the world.",
+    "Studies in his forest plots with estimates at or above zero for emotion-valuation: Chamberlain et al. 2018 (0.19), Israfilzade 2020 (0.66), Horton et al. Study 3 (0.03), Messingschlager and Appel Study 1 (0.01). All their intervals include zero.",
+    "Raj, Berg and Seamans' own March 2023 preprint reported 'no meaningful effect' of disclosure for short stories (1,383 people, enjoyment p = .931) and a penalty only for poems, mainly first-person ones. arXiv v2 was withdrawn in June 2024 because the findings no longer reflected newer data. The supplement says a pilot containing non-fiction was excluded from the pooled analysis and that results are similar with it included. The pilot appears to be that first null study (our inference).",
+    "Bellaiche: people with more positive attitudes to AI showed less of the gap for profundity and worth.",
+    "On money, see the separate item on Abel and Johnson 2025."
+  ],
+  "proposed_mechanism": {
+    "de Rooij": "Suggested, not tested: art as a social exchange with a maker, loss of perceived intention and emotion, defensiveness about human uniqueness, and distrust of AI.",
+    "Bellaiche et al.": "Perceived effort and story shape liking and beauty; attitudes to AI shape profundity and worth. They suggest the human label invites deeper engagement.",
+    "Millet et al.": "Belief that creativity is uniquely human: AI label, then lower perceived creativity, then less awe.",
+    "Raj et al.": "Perceived authenticity mediated the penalty in every study that measured it. Identity threat did not mediate it in Studies 3d and 3e, which sits awkwardly with Millet's worldview-threat account (our comparison; the measures differ)."
+  },
+  "intrinsic_or_psychological_value": "The object was held constant or its labels were randomised, so the difference comes from what people believed, not from the work. Inference: this supports a changed experience or judgement of the work. It cannot show whether human origin gives a work value in itself, since a philosopher who thinks origin matters could say the raters were responding to something real, or, where labels were false, to something they wrongly believed was there. Self-report also cannot separate a changed experience from a changed willingness to report one.",
+  "fidelity_to_summary": "None of these studies is mentioned in source_summary.md. They support its general point that we care where a work came from, as an average effect on ratings. They do not support its key thesis that the more convincingly AI simulates creativity, the more we value human origins: none varies how convincing the AI is. De Rooij's finding that newer studies report a larger penalty on meaning is only loosely consistent with it, since year also tracks publicity, attitudes and study design.",
+  "use_in_the_piece": {
+    "supports": [
+      "The same work is rated lower, on average, when labelled as AI-made, in visual art and creative writing",
+      "The gap is larger for meaning, creativity and worth than for liking and beauty",
+      "The penalty applied even to prize-winning human stories falsely labelled as AI (Raj Study 5c)"
+    ],
+    "does_not_support": [
+      "That human-made work has gained value because of AI",
+      "That people pay more for human work",
+      "That the effect grows as AI becomes more convincing",
+      "That AI work is worse, or that people can tell the difference"
+    ],
+    "overclaims_to_avoid": [
+      "Do not call the bias universal or fixed; de Rooij says the opposite",
+      "Do not say older people are more biased without adding that this held only for meaning judgements and compares study averages",
+      "Do not call Bellaiche's 'Worth' a price",
+      "Do not quote 6.2% as from the paper",
+      "Do not cite the withdrawn 2023 preprint as current evidence",
+      "Do not count Bellaiche or Millet as independent of de Rooij; both are in his meta-analysis"
+    ],
+    "suggested_line": "A 2025 meta-analysis of visual-art experiments found that an AI label lowered ratings: moderately for meaning and creativity, only slightly for liking and beauty."
+  },
+  "urls": [
+    "https://doi.org/10.1037/aca0000833",
+    "https://osf.io/preprints/psyarxiv/n4jdy_v3",
+    "https://osf.io/spru5/?view_only=651c01fb48fb4675ac2582bc04ebc768",
+    "https://doi.org/10.1186/s41235-023-00499-6",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10319694/",
+    "https://doi.org/10.1016/j.chb.2023.107707",
+    "https://doi.org/10.1037/xge0001889",
+    "https://osf.io/6tybe/",
+    "https://arxiv.org/abs/2303.06217",
+    "https://www.psypost.org/bias-against-ai-art-is-so-deep-it-changes-how-viewers-perceive-color-and-brightness/",
+    "https://www.psypost.org/artworks-are-perceived-as-less-creative-and-aesthetically-valuable-if-they-are-labeled-as-ai-made/",
+    "https://www.psypost.org/people-consistently-devalue-creative-writing-generated-by-artificial-intelligence/",
+    "https://michiganross.umich.edu/news/readers-less-favorable-toward-ai-generated-creative-writing-berg-research-finds"
+  ],
+  "access_status": {
+    "de Rooij preprint v3": "Main text, tables and two forest plots read, 28 December 2026. Journal version not opened. Author's OSF dataset opened for the Bellaiche and Millet rows only",
+    "Bellaiche et al.": "Published full text obtained through Europe PMC; methods, results, discussion, limitations and declarations read, introduction only skimmed",
+    "Millet et al.": "Abstract only. Publisher and university copies refused automated access. Design details from PsyPost; effect sizes from de Rooij's dataset. Should be opened by hand before any detail beyond the abstract is quoted",
+    "Raj et al. article": "Abstract only (OpenAlex record). Article not opened",
+    "Raj et al. OSF supplement": "Procedures and results for all studies read except parts of Studies 2 and 5a; selected tables checked",
+    "Raj et al. 2023 preprint v1": "Study 1 and most of Study 2 read; withdrawal notice read in the arXiv record",
+    "PsyPost articles": "Read through an automated extract; secondary reports",
+    "University of Michigan press release": "Search extract only; page refused access"
+  },
+  "uncertain": []
+}

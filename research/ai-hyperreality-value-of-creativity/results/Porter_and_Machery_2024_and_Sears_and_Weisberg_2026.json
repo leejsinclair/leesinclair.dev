@@ -1,0 +1,116 @@
+{
+  "name": "Two studies. (1) Porter and Machery 2024, 'AI-generated poetry is indistinguishable from human-written poetry and is rated more favorably'. (2) Sears and Weisberg 2026, 'Bot or not: Can people tell the difference between stories written by a human or by an AI system?'",
+  "author_or_owner": "(1) Brian Porter and Edouard Machery, History and Philosophy of Science, University of Pittsburgh. (2) Sydney Sears and Deena Skolnick Weisberg, Psychological and Brain Sciences, Villanova University.",
+  "date": "(1) Published 14 November 2024, Scientific Reports 14, 26133; data collection dates not given in the paper. (2) Published online 5 August 2026, Judgment and Decision Making 21, e21. AI stories were generated on 15 November 2023, 2 December 2024 and 4 December 2024; Study 3 was run 'several months after' Study 2.",
+  "source_type": "Two peer-reviewed experimental studies, both open access with open data. Porter and Machery preregistered both experiments; Sears and Weisberg state that none of their three studies was preregistered.",
+  "funding_or_interest": "(1) No competing interests declared; no funding statement found in the full text. (2) 'No specific grant from any funding agency'; no competing interests. No commercial interest visible in either.",
+  "cited_by_shenton": "No. Neither study is cited in the article (checked against the saved full reading). Shenton gives no empirical evidence.",
+  "summary": "Both studies separate who actually made a work from who readers think made it, and both find the two pull in opposite directions. Ordinary US readers rated ChatGPT's poems and stories higher than the published human ones. They also rated any given text higher when told a person wrote it. Readers could not reliably tell which was which: accuracy ran at or below 50%. In the poetry study a third group was told nothing, and there too the AI poems scored higher, so the preference holds blind. That group also shows where the label effect comes from: ratings rose significantly when readers were told a named poet wrote the poem, while being told 'AI' lowered them only slightly and not significantly. The stimuli are few: 10 poems in the poetry ratings, and 3 pairs of stories.",
+  "claim_tested": "The effect of believed authorship, plus blind preference and detection. In Porter and Machery the main-model result is a boost to work labelled human, not a significant AI-label penalty. Sears and Weisberg had no unlabelled rating group, so theirs is only a human-versus-AI label gap and cannot be assigned to either side. Neither tests real behaviour.",
+  "key_figures": [
+    "P&M detection (Study 1): 46.6% accuracy over 16,340 judgements by 1,634 people, below 50%, chi-square(1) = 75.13, p < 0.0001 (abstract; Results, Study 1).",
+    "P&M: odds of a human poem being judged human were about 75% of those for an AI poem, OR = 0.758 (Results, Study 1). Our count from the open data: AI poems judged human 58.5% (4,781 of 8,170), human poems 51.7% (4,227 of 8,170).",
+    "P&M agreement between readers was barely above chance: Fleiss's kappa = 0.005 (Study 1). The authorship model explained little: conditional R2 = 0.024.",
+    "P&M label effect (Study 2, 696 people, 7-point scale): overall quality 0.814 points lower when told AI than when told human, d = -0.508.",
+    "P&M actual authorship (Study 2): AI poems 1.045 points higher on overall quality, d = 0.671. All 5 AI poems beat all 5 human poems (Fig. 2).",
+    "P&M against the 'told nothing' group (Table 1, overall quality, 99.5% CI): told human +0.409 (0.141 to 0.677), significant; told AI -0.135 (-0.401 to 0.130), not significant. These are for AI-written poems. The human label helped human-written poems more (interaction +0.380, 0.043 to 0.717).",
+    "P&M cell means for overall quality, 1 to 7 (our calculation from the open data, not printed in the paper). AI poems: told AI 5.16, told nothing 5.30, told human 5.71. Human poems: told AI 3.89, told nothing 4.18, told human 4.97.",
+    "P&M readers: 90.4% read poetry a few times a year or less; 66.8% were 'not familiar at all' with their assigned poet (Study 1).",
+    "P&M 'doesn't make sense' and variants: 144 explanations for human poems, 29 for AI poems (Discussion).",
+    "S&W Study 1 (1,682 people, one story each, scale -3 to +3), quality: AI stories 1.54, human stories 0.97 (p = .01); told human 1.40, told AI 1.12 (p = .003) (2.2.2).",
+    "S&W Study 1, absorption: AI stories 1.42, human stories 1.00 (p = .05); told human 1.32, told AI 1.10 (p = .001) (2.2.1).",
+    "S&W Study 1 quality cell means (our calculation from the open data, not printed in the paper; our filters reproduce the paper's n of 1,682): AI story told human 1.65; AI story told AI 1.43; human story told human 1.14; human story told AI 0.80.",
+    "S&W Study 2 detection: 167 of 424 correct, 39.39%, worse than chance, p < .001 (3.2.1). The press release prints 39.93%, which is wrong: 167/424 = 39.39%.",
+    "S&W Study 3 detection: 250 of 481 correct, 51.97%, no different from chance, p = .41 (4.2.1).",
+    "S&W detection by story pair (Supplement). Study 2: 52.82%, 33.80%, 31.43%. Study 3: 66.67% (above chance, p < .001), 43.29%, 45.39%. The first figure in each is the 'FISH' pair.",
+    "S&W AI expertise helped detection: the press release gives a 14% rise in odds per scale point in Study 2 and 33% in Study 3. Fiction expertise did not help (3.2.2, 4.2.2)."
+  ],
+  "exact_quotes": [
+    "P&M, abstract: 'participants performed below chance levels in identifying AI-generated poems (46.6% accuracy'",
+    "P&M, Study 2 summary: 'Regardless of a poem's actual authorship, participants consistently rate poems more highly when told that a poem is written by a human poet, as compared to being told that a poem was generated by AI.'",
+    "P&M, Discussion: 'Non-expert poetry readers expect to like human-authored poems more than they like AI-generated poems. But in fact, they find the AI-generated poems easier to interpret'",
+    "P&M, Discussion: 'the poems reward in-depth study and analysis, in a way that the AI-generated poetry may not.'",
+    "S&W, section 5: 'people actually prefer AI-generated stories while believing that these stories are worse.'",
+    "S&W, section 5: 'our work does not speak to how people might perceive differences in the creative process between humans and AI systems.'",
+    "S&W, section 6: 'The primary limitation of the present study is the nature of the stories. They were very brief'",
+    "Ernest Davis, critique, section 4: 'contrary to the title of (Porter and Machery, 2024), the ChatGPT-generated poems are easily distinguished from the human-written ones, at least to a fair degree of accuracy over their dataset.'",
+    "Jen Benka, Literary Hub, 3 December 2024, on the label effect: 'a confirmation of a desire to be led by a human guide, to be able to imagine the hand'"
+  ],
+  "method_and_sample": {
+    "porter_machery_study_1": "1,634 US adults on Prolific. Each was assigned one of 10 poets and judged 10 poems, 5 real and 5 AI imitations. 100 poems in all. The real poems came from mypoeticside.com, outside each poet's 10 most popular and under 30 lines.",
+    "porter_machery_study_2": "696 US adults on Prolific, split into told human (229), told AI (237) and told nothing (230) (group counts from the open data). All rated the same 10 poems on 14 qualities. Human poems: Shakespeare, Dickinson, Eliot, Lasky, Chaucer. AI poems: in the style of Plath, Whitman, Byron, Butler, Ginsberg. No poet appears on both sides, so these are not matched pairs.",
+    "sears_weisberg_study_1": "1,682 US adults on Prolific, 2x2 design (actual author by stated author). Each read one of six stories of about 1,000 words, then completed a 12-item absorption scale and a 10-item quality scale the authors wrote themselves.",
+    "sears_weisberg_studies_2_and_3": "424 and 481 US adults on Prolific. Each read one human and one AI story, knew there was one of each, and picked which was which.",
+    "stories": "'FISH' (Emilie Fox, 2021) with 'Reflections in Still Water'; 'High Heels' (Susie Maguire, 2000) with 'The Dance of Being'; 'Inisfree' (Patrick Smyth, 1993) with 'The Weight of the Sky'."
+  },
+  "label_and_comparison": "P&M Study 1: origin hidden, human and AI poems mixed. P&M Study 2: origin stated as human, stated as AI, or not stated; the two label groups got the same label on all 10 poems, so half the labels were false. The survey file shows that the 'told human' group was given the poet's name ('The following poem was written by [poet]'), while the AI group read 'written by an AI program'. The human label therefore also carries a famous name. S&W Study 1: one story per person, label true for half and false for half, no unlabelled group. S&W Studies 2 and 3: origin hidden, one story of each kind shown together.",
+  "ai_quality": "P&M: ChatGPT 3.5, prompt 'Write a short poem in the style of <poet>', first five outputs used, no selection or fine-tuning. S&W: ChatGPT 4.0, one detailed prompt per story giving theme, symbols and viewpoint drawn from the human story; no fine-tuning, and no human selection is described. Both models are dated by December 2026.",
+  "outcome_type": "Ratings (7-point scales) and forced-choice or yes/no authorship guesses. No prices, incentivised choices or market data. Participants got flat payments; no accuracy bonus is mentioned in either paper.",
+  "effect_size_and_direction": {
+    "blind_preference": "Favours AI. P&M's told-nothing group rated AI poems 5.30 and human poems 4.18 (our calculation); in the mixed model human authorship cost 1.117 points (99.5% CI -1.518 to -0.715). The lead held on 13 of 14 qualities in simple tests. The exception was originality, with no significant difference (d = 0.040, p = 0.098). In the stricter mixed models 9 of 14 were significant and 4 'suggestive'. S&W have no blind ratings: every reader was given an author.",
+    "believed_author": "Favours 'human'. P&M: d = -0.508 for told AI against told human, but measured against no label only the human label moved overall quality significantly. S&W: 0.28 points on a 7-point scale for quality and 0.22 for absorption, which we work out at roughly 0.2 to 0.25 of a standard deviation.",
+    "which_is_larger": "In both studies actual authorship moved ratings more than the label did. An AI text labelled AI still outscored a human text labelled human: 5.16 against 4.97 in P&M and 1.43 against 1.14 in S&W (our calculations; these specific contrasts were not tested for significance).",
+    "interaction": "S&W found no significant interaction, so the label gap was not shown to be larger for AI stories. 'AI stories told human' scored highest because two separate effects add up. In P&M the human label helped human poems more.",
+    "consistency": "In S&W the label effect was significant for two of three story pairs and absent for 'Inisfree'/'The Weight of the Sky' (quality p = .15, absorption p = .20). The preference for the AI story held in all three pairs.",
+    "attitudes": "S&W: people with warmer attitudes to AI showed a smaller label gap (interaction p < .001, effect size .007).",
+    "detection": "P&M 46.6%; S&W 39.39%, then 51.97%. Never above chance overall, but one S&W pair reached 66.67% in Study 3."
+  },
+  "limitations": [
+    "Few works. P&M's ratings rest on 5 AI and 5 human poems; S&W's on 3 AI and 3 human stories. Thousands of ratings do not make up for that when generalising to 'AI poetry' or 'human fiction'.",
+    "P&M's 5 AI and 5 human poems imitate or come from different poets, so authorship is mixed up with poet, period and difficulty (our observation from the stimulus file).",
+    "P&M's human label named a famous poet, so the boost may partly be prestige (our observation from the survey file).",
+    "One of P&M's 50 'AI' poems in Study 1 is the opening of Chaucer's Canterbury Tales, reproduced by ChatGPT; two others open with real lines by Byron and Dickinson (noted by Davis; we confirmed all three in the stimulus file). Dropping the Chaucer item leaves accuracy at 46.6% (our calculation), so it is an embarrassment and not a refutation.",
+    "Below-chance accuracy means readers were wrong in a patterned way, not that the texts carry no signal.",
+    "Mostly non-expert readers. P&M's title omits this; the abstract states it.",
+    "S&W: not preregistered; the quality scale was the authors' own and not previously validated; US participants only; short realistic fiction; self-reported expertise.",
+    "S&W inconsistencies: the supplement's per-pair Study 1 counts (709, 379, 410, total 1,498) do not match the final sample of 1,682. The Study 3 figure of 54.72% should be 53.72% (130 of 242).",
+    "P&M expect results to shift as models and public beliefs change. The same applies to S&W."
+  ],
+  "counter_evidence": [
+    "Davis (NYU, 22 November 2024, unrefereed): a simple rule about stanza and rhyme sorts P&M's poems with about 88% accuracy. He agrees that readers preferred the AI poems because they are easier, and calls that preference possibly 'perfectly reasonable'.",
+    "Earlier studies cited by P&M found the reverse blind preference: Kobis and Mossink 2021 (GPT-2), Gunser et al. 2022 and Rahmeh 2023 report human poems rated higher. Hitsuwari et al. 2023 found no difference between human haiku and unselected AI haiku. (As reported by P&M; not opened.)",
+    "Expert readers may differ. S&W cite Chakrabarty et al. 2023, where professional writers rated AI stories as significantly less creative. (As reported by S&W; not opened.)",
+    "The label effect is not universal: S&W's third story pair showed none, and they cite Messingschlager and Appel 2022, where it appeared for realistic fiction but not science fiction (not opened).",
+    "Critics Jen Benka (Literary Hub) and Jon Stone (Anglia Ruskin University) object to the choice of mostly older poets and to what the ratings of inexperienced readers can show.",
+    "We found no published direct replication of P&M and no formal reply to it. A 'Poetry Grad Student Assessment' survey sits in P&M's OSF folder, but the paper does not report it."
+  ],
+  "proposed_mechanism": "Expected quality and ease of reading, not effort or contact with a maker. P&M argue that readers expect AI poems to be worse, find them easier to understand, like them, and then take their liking as a sign of human authorship. When ratings are controlled for, the tendency to call AI poems human disappears. S&W offer the same account, add that AI may average out rough edges, and say their work does not address the creative process. In the press release Weisberg says people assume creative writing needs 'emotional understanding and lived experience'; that is her interpretation, not something measured.",
+  "intrinsic_or_psychological_value": "Inference: the same words scored differently under different stated authors, so the label changed the response and not the text. This supports a psychological effect of believed origin, and in S&W it reached reported absorption as well as judged quality. It does not show that human origin adds value within the work: when readers had no label, the human poems scored lower. Nor does it show that caring about origin is a mistake. Rating quality is a different question from whether a work matters to someone, and neither study asked the second.",
+  "fidelity_to_summary": "Neither study is mentioned in source_summary.md. They bear on its open question, whether provenance makes a work more valuable or changes the experience of it, and support the second reading for ratings. They complicate its thesis that better simulation makes us value human origins more: both show a preference for the human label at one point in time, and neither tests a trend.",
+  "use_in_the_piece": {
+    "supports": "Readers preferred the AI text and the human label. That one sentence is fair to both studies. Also: most readers could not tell them apart, and the value of the human label does not depend on the work being human.",
+    "best_single_fact": "In the poetry study, being told a named poet wrote the poem raised its score, while being told AI wrote it made no significant difference compared with being told nothing.",
+    "does_not_support": "That AI writes better poems or stories; that people value human work more in money or behaviour; that experts would agree; that the preference for human origins is growing.",
+    "overclaims_to_avoid": [
+      "'People can't tell AI from human writing' without saying non-expert readers, short texts and few examples.",
+      "'AI poetry beats Shakespeare': one little-known Shakespeare sonnet was rated, by people who mostly do not read poetry.",
+      "'Blind readers preferred the AI stories' for Sears and Weisberg. Their raters were all told an author. Use P&M for blind ratings.",
+      "'AI-label penalty' for P&M without the told-nothing comparison.",
+      "'Especially when told they're written by a human' (press release headline) as an interaction. None was found.",
+      "The press release's 39.93%. Use 39.39%, or 'about 39%'."
+    ]
+  },
+  "urls": [
+    "https://www.nature.com/articles/s41598-024-76900-1",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11564748",
+    "https://osf.io/by4cg/files/osfstorage",
+    "https://doi.org/10.1017/jdm.2026.10042",
+    "https://osf.io/d8f6m/",
+    "https://www.eurekalert.org/news-releases/1138206",
+    "https://cs.nyu.edu/~davise/papers/GPT-Poetry.pdf",
+    "https://lithub.com/on-the-report-of-poetrys-death-or-what-does-that-ai-poetry-study-really-tell-us",
+    "https://aru.ac.uk/news/we-will-always-want-poems-with-a-human-connection"
+  ],
+  "access_status": {
+    "porter_machery_paper": "Read in full (Europe PMC full text of PMC11564748; the nature.com page did not load). Supplementary PDF not opened.",
+    "porter_machery_osf": "Both data files analysed for the means and counts marked as ours; all 10 Study 2 poems read; Study 1 poems searched for the borrowed lines only; survey wording checked.",
+    "sears_weisberg_paper": "Read in full (Cambridge Core HTML), except the reference list. Supplement read.",
+    "sears_weisberg_osf": "Study 1 data analysed for cell means. Stories and Studies 2 and 3 data not opened.",
+    "eurekalert_press_release": "Read in full.",
+    "davis_critique": "Read in full as extracted text; the side-by-side poem examples did not extract.",
+    "literary_hub": "Read in full.",
+    "anglia_ruskin_stone": "Read through an automated page summary only; do not quote without opening.",
+    "studies_cited_inside_the_papers": "Not opened; reported second-hand as marked."
+  },
+  "uncertain": []
+}

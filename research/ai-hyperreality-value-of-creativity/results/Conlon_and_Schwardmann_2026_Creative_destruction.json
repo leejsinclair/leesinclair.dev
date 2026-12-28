@@ -1,0 +1,80 @@
+{
+  "name": "Conlon and Schwardmann 2026, 'Creative destruction: Human-AI competition in an experimental market'",
+  "author_or_owner": "John J. Conlon (Department of Economics, The Ohio State University) and Peter Schwardmann (Department of Social and Decision Sciences, Carnegie Mellon University)",
+  "date": "arXiv v1, 12 October 2026 (the only version when checked on 28 December 2026). Data collection: Study 1, 6 to 10 July 2026; Study 2, 4 to 11 August 2026; Study 3, 31 August to 2 September 2026.",
+  "source_type": "Preprint (arXiv, econ.GN). Not peer reviewed as far as the arXiv record shows. Preregistered on the AEA RCT Registry (AEARCTR-0019010).",
+  "funding_or_interest": "The authors state that they received no external funding and have no competing interests. The games were built with Anthropic models.",
+  "cited_by_shenton": "No. His article cites no empirical study of AI-made work.",
+  "summary": "Participants designed small computer games with an AI coding agent, and other participants stated what they would pay, with real money at stake, to play them. Some games were instead designed by an AI with no human input. Buyers offered more for the AI-designed games than for those designed by amateurs or creative professionals. Telling buyers who designed a game did not detectably change that gap, so the authors find no evidence that people intrinsically prefer human-made products. The 'human' games were all made by a person directing an AI, so no game in the study was made without AI.",
+  "claim_tested": "Real behaviour: whether disclosing human or AI design changes incentivised willingness to pay (WTP). It bears on both the AI-label penalty and the boost to human work. It also tests whether humans have better taste than AI, and whether they expect to.",
+  "key_figures": [
+    "Participants: 1,025 in total (296 in Study 1, 180 in Study 2, 549 in Study 3), US-based, recruited on Prolific. (Experimental design; Table S1)",
+    "Games: more than 1,600 unique games. Study 3's pool was 503 by professionals, 388 by amateurs and 297 by AI. (Introduction; Study 3)",
+    "Mean WTP in Study 1, on a $0 to $1 scale, to play the game instead of its basic version for at least a minute: $0.47 for AI-designed and $0.37 for human-designed. Gap 10.0 cents, 0.31 SD, p < 0.001, pooled over disclosure arms. (Results, RQ1)",
+    "Professionals' games in Study 3: WTP 0.16 SD below AI games, p < 0.01. (Results, RQ1)",
+    "Main disclosure test, both studies pooled: AI premium 6.8 cents when origin was hidden (p < 0.01) and 6.0 cents when disclosed (p < 0.001). Difference between arms p = 0.79. (Results, RQ3; Fig. 5A)",
+    "Study 1 alone: AI premium 11.83 cents blind (SE 3.18) and 7.49 cents disclosed (SE 3.09). Difference p = 0.328, 1,018 observations. (Table S4, column 1)",
+    "Study 1, effect of disclosure on human-designed games themselves: -3.39 cents (SE 2.96), not significant. (Table S4, 'Disclosed' row)",
+    "Study 3 alone: joint F test for equal AI premium across its three arms, p = 0.87. (Results, RQ3; Fig. 5C)",
+    "Guessing origin, Study 3 blind arm: mean probability of human design was 59.3% for AI games and 58.2% for human games, p = 0.67. (Results, RQ3)",
+    "Attention check: disclosed-arm buyers in Study 3 recalled the origin correctly for 92.8% of games. (Results, RQ3)",
+    "Quality index in Study 3: professionals 0.21 SD and amateurs 0.34 SD below AI games, both p < 0.001. (Results, RQ1; Fig. 3B)",
+    "Producers' forecasts before seeing the AI's idea: the AI game would earn 9 cents less (amateurs) or 17 cents less (professionals) than their own, p < 0.001. (Results, RQ2; Fig. 4)",
+    "Pride: 80.7% of Study 1 producers were at least moderately proud of their game. (Results; Table S3)"
+  ],
+  "exact_quotes": [
+    {"quote": "Revealing whether a game is human-designed does not raise consumers' willingness to pay for the product.", "location": "Abstract, p. 1"},
+    {"quote": "we find no evidence that consumers intrinsically prefer human-made products.", "location": "Results, RQ3, p. 12"},
+    {"quote": "by another participant who worked with an AI, just like you did", "location": "Label given to human-designed games in Study 1, p. 4"},
+    {"quote": "Labeling products as human-made did not raise what consumers were willing to pay for them, and neither did telling consumers that their payment would go to the human producer.", "location": "Discussion, Implications, p. 14"},
+    {"quote": "It is less clear how far they extend to superstar markets, such as music or books, or to markets further afield, such as scientific research.", "location": "Discussion, Limitations, p. 15"},
+    {"quote": "we cannot rule out that other interventions activate a preference for human production more effectively than disclosure, for example by creating familiarity between individual producers and consumers.", "location": "Discussion, Limitations, p. 15"}
+  ],
+  "method_and_sample": "Three online experiments on Prolific with US participants. Material: simple browser games, each developed from one of seven basic games (falling blocks, paddle games and so on). Study 1 (N = 296): each person designed three games over three rounds of messages to an AI coding agent, then stated a WTP for up to four games from another participant's session. Two-thirds also watched the AI design a game alone. Study 2 (N = 180): game developers or games-industry workers (51), graphic designers (70) and content creators (59) did the design phase only. Study 3 (N = 549): new buyers each valued and rated four games by amateurs, professionals or AI. WTP used a Becker-DeGroot-Marschak mechanism, in which a random price decides whether the buyer pays, so honest answers are in the buyer's interest. In Study 1 the buyer's stated WTP was also paid to the producer as a bonus. Standard errors were clustered by consumer and producer.",
+  "label_and_comparison": "Origin was either hidden or truthfully disclosed, randomised by participant; labels were never falsified. Study 1 blind buyers were told only that a game was 'produced during another participant's survey'. Study 3 blind buyers were told the pool mixed both kinds. Study 3 had two disclosed arms, one saying the human producer would be paid the buyer's WTP and one saying the payment would not affect the producer. Games were valued one at a time, but a buyer could see both human and AI games in sequence. The labels contrast a person working with an AI against an AI on its own, not human work against AI work.",
+  "ai_quality": "2026 models, prompted and not fine-tuned. Anthropic's Sonnet 4.6 wrote one design idea from a fixed prompt and Opus 4.8 coded it, with no play-testing, iteration or human selection. Human designers used the same Opus 4.8 coding agent with three rounds of edits.",
+  "outcome_type": "Incentivised choice (WTP with real money, $0 to $1). Study 3 also collected 1 to 9 ratings of fun, creativity, polish and clarity.",
+  "effect_size_and_direction": "The disclosure result is null. Pooled, disclosure moved the AI premium from 6.8 to 6.0 cents (p = 0.79). In Study 1 it moved from 11.83 to 7.49 cents (p = 0.328), which is the direction a human preference would predict, but it is not significant. That shift did not come from human games gaining: disclosure went with a non-significant 3.39 cent fall for them. By our arithmetic from Table S4, AI games fell by about 7.7 cents under disclosure; the paper does not report or test that figure. Precision (our approximation from the reported estimates, not in the paper): the 95% interval for the shift in favour of human games runs from about -4 to +13 cents in Study 1, and about -5 to +7 cents pooled. A large human premium is therefore unlikely in this setting, but a modest one is not excluded. Significant results: AI games beat human games on WTP (0.31 SD in Study 1; 0.16 SD against professionals in Study 3) and were rated more fun, creative and polished.",
+  "limitations": [
+    "Stated: prices were small, play lasted about a minute, and production took minutes and not weeks.",
+    "Stated: the results are meant to speak to mid-level creative work. Their reach to superstar markets such as music or books is unclear.",
+    "Stated: something other than disclosure, such as familiarity between maker and buyer, might bring out a preference for human work.",
+    "Stated: Study 3's disclosure estimates are less precise than the pooled ones.",
+    "Not stated as a limit: there was no condition without AI. Every human game was coded by an AI under human direction, so the study cannot show how people value work made by a human alone.",
+    "Not stated: the paper gives no equivalence test or minimum detectable effect for disclosure, and the registry's field for the latter is blank.",
+    "Not stated: the public registry entry describes the disclosure randomisation and lists WTP as a primary outcome, but shows no directional hypothesis or analysis plan. Some registry material is not public.",
+    "Not stated: these are casual games by anonymous strangers, bought for use. They carry little of the biography, uniqueness or status attached to art (our inference).",
+    "Preprint, one sample source, one country, and no independent replication found."
+  ],
+  "counter_evidence": "Label studies on art point the other way on ratings: Horton, White and Iyengar 2023 found that an AI label lowered ratings, above all of price and skill (see that results file). The paper itself cites earlier work reporting a preference for human or handmade products: Fuchs, Schreier and van Osselaer 2015; Granulo, Fuchs and Puntoni 2021; and Bellaiche et al. 2023 (not opened here). Differences in goods, outcome measures and what counts as 'human-made' could all explain the gap, and this study does not test which does. A brief search found no published critique or replication, only a blog post repeating the results.",
+  "proposed_mechanism": "The authors test an intrinsic preference for human production and find no evidence of it. They argue that the design should have favoured such a preference, because Study 1 buyers had just made games themselves and knew the effort involved. Buyers' WTP tracked perceived quality closely (Table S2). For the AI's advantage they suggest cheap idea generation: its single message averaged 235 words, against 60 for amateurs' and 89 for professionals' combined messages per game. Uniqueness and contact with a known maker were not tested.",
+  "intrinsic_or_psychological_value": "The study does not address value in the work itself. In the paper 'intrinsic preference' means a buyer's preference for human making apart from product quality, which is a psychological matter and not a claim that value resides in the object. Inference: for cheap, useful entertainment, knowing a person directed the work did not measurably change what the experience was worth to buyers. This counts against a universal origin effect. It does not show that origin is irrelevant where the maker is part of what people come for.",
+  "fidelity_to_summary": "Not mentioned in source_summary.md. It bears on takeaway 4, that abundant simulation 'may increase the value of authenticity'. The study gives no support for that in its setting, but it does not test change over time or with growing abundance, so it does not refute it.",
+  "use_in_the_piece": {
+    "supports": "A counterweight to the thesis: with real money at stake, disclosing that a person designed a game did not detectably raise what buyers would pay, even though the buyers could not otherwise tell which games were which.",
+    "does_not_support": "Any claim about paintings, books or music, about work made without AI, or about whether human origin will matter more as AI improves.",
+    "overclaims_to_avoid": [
+      "Do not write that people do not care whether a human made something. The finding is no detectable effect in one market for one-minute games.",
+      "Do not call the human games 'handmade' or 'made without AI'. Say 'designed by a person working with an AI'.",
+      "Do not say disclosure had zero effect or that the study proved there is no preference. Say it found no evidence of one.",
+      "Do not call it peer reviewed."
+    ],
+    "suggested_wording": "In a 2026 preprint, buyers offered real money to play simple computer games. Telling them that a person, working with an AI, had designed a game did not detectably raise what they would pay."
+  },
+  "urls": [
+    "https://arxiv.org/abs/2610.18921",
+    "https://arxiv.org/pdf/2610.18921",
+    "https://www.socialscienceregistry.org/trials/19010",
+    "https://human-ai-games.github.io",
+    "https://dev.to/deanlee/the-clearing-price-of-human-taste-5hd"
+  ],
+  "access_status": {
+    "arXiv paper": "Read in full as extracted text, including supplementary materials and tables. Figures were not inspected visually, so no values were read off the charts.",
+    "arXiv abstract page": "Read for version history and subject class.",
+    "AEA RCT Registry entry": "Public page read; some trial information is marked unavailable to the public.",
+    "Games gallery": "Landing page text only; no games played.",
+    "DEV Community post": "Search snippet only.",
+    "Studies cited in the paper": "Not opened; described as the paper cites them. Horton et al. is taken from this project's own results file."
+  },
+  "uncertain": []
+}

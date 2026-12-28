@@ -1,0 +1,62 @@
+{
+  "name": "Marx, the architect and the bee (Capital, vol. 1), compared with Ted Chiang, 'Why A.I. Isn't Going to Make Art'",
+  "author_or_owner": "Karl Marx (English text used: Moore and Aveling translation, edited by Engels, on marxists.org). Comparison essay: Ted Chiang, The New Yorker.",
+  "date": "Capital vol. 1: first German edition 1867; Moore/Aveling English translation 1887. Chiang: 31 August 2024 (online date). No data collection: neither is an empirical study.",
+  "source_type": "Marx: philosophical and political-economic text (background classic, outside the since-2022 range). Chiang: opinion essay in a magazine.",
+  "funding_or_interest": "No study funding applies. Marx writes as a critic of capitalism. Chiang is a working fiction writer, so he has a professional stake in how human writing is valued (this is an inference from his byline, not a declared interest).",
+  "cited_by_shenton": "Marx: yes, under the heading 'Marx's Architect & the Bee', and again in the Bloom section and conclusion. He names 'Capital (1867)' but gives no chapter, page, translation or direct quotation. Chiang: no, not mentioned in the article.",
+  "summary": "Marx says that human labour differs from animal activity because the worker has the result in mind before starting and then holds to that purpose while working. The architect and the bee illustrate this. The passage is about labour in general, not creativity or art: it opens a section titled 'The Labour-Process or the Production of Use-Values', and the next sentence applies the point to 'every labour-process'. Architects, weavers and field labourers are all covered. Chiang makes a narrower claim about art: it results from many choices, large and small, and prompting a generator involves too few of them. The two overlap on intention but differ on where it sits. Marx's image puts the plan first and the execution after it. Chiang says the small choices made during execution matter just as much as the conception.",
+  "claim_tested": "Conceptual argument. Neither text tests an AI-label penalty, a boost to human work, or real behaviour.",
+  "key_figures": "Marx: none in this passage. Chiang's numbers are illustrations, not measurements: a 10,000-word story needs 'something on the order of ten thousand choices'; a 100-word prompt involves 'on the order of a hundred choices' (both in the paragraph beginning 'Art is notoriously hard to define'). On Bennett Miller's DALL-E 2 work, he reports 'more than a hundred thousand images' generated to arrive at 'the twenty images in the exhibit' (paragraph on Miller); this is Chiang's report and was not checked independently.",
+  "exact_quotes": [
+    "Marx, Capital vol. 1, ch. 7, section 1 (Moore/Aveling): 'We pre-suppose labour in a form that stamps it as exclusively human. A spider conducts operations that resemble those of a weaver, and a bee puts to shame many an architect in the construction of her cells. But what distinguishes the worst architect from the best of bees is this, that the architect raises his structure in imagination before he erects it in reality. At the end of every labour-process, we get a result that already existed in the imagination of the labourer at its commencement.'",
+    "Marx, same paragraph, continuing: 'He not only effects a change of form in the material on which he works, but he also realises a purpose of his own that gives the law to his modus operandi, and to which he must subordinate his will.'",
+    "Marx, same paragraph, end: 'The less he is attracted by the nature of the work, and the mode in which it is carried on, and the less, therefore, he enjoys it as something which gives play to his bodily and mental powers, the more close his attention is forced to be.'",
+    "Marx, same section, later: 'As the taste of the porridge does not tell you who grew the oats, no more does this simple process tell you of itself what are the social conditions under which it is taking place'.",
+    "Marx, Results of the Direct Production Process (marxists.org translation): 'Milton produced Paradise Lost in the way that a silkworm produces silk, as the expression of his own nature.'",
+    "Marx, 1844 Manuscripts, 'Estranged Labour': 'Man therefore also forms objects in accordance with the laws of beauty.'",
+    "Chiang: 'art is something that results from making a lot of choices.'",
+    "Chiang: 'the countless small-scale choices made during implementation are just as important to the final product as the few large-scale choices made during the conception.'",
+    "Chiang: 'any writing that deserves your attention as a reader is the result of effort expended by the person who wrote it.'",
+    "Chiang: 'It reduces the amount of intention in the world.'"
+  ],
+  "method_and_sample": "Not applicable: no design, sample or materials. Marx argues by analogy. Chiang argues from examples (fiction, painting, photography, DALL-E, a child's fan letter).",
+  "label_and_comparison": "Not applicable: no labels or side-by-side comparison. Chiang does discuss a reaction to origin, the backlash against Google's Gemini fan-letter advertisement, but only as an anecdote.",
+  "ai_quality": "Marx: not applicable. Chiang discusses ChatGPT and DALL-E as of August 2024, and calls the fiction LLMs then produced 'terrible'. No model was tested.",
+  "outcome_type": "None. No rating, price, choice or market data.",
+  "effect_size_and_direction": "Not applicable: no effects are measured in either text, so neither can support a statement about the size or direction of a human premium.",
+  "limitations": "Marx: (1) the subject is production of useful things, so applying it to art is an extension by the reader; (2) the contrast is asserted, with no evidence on animal cognition; (3) it says what human labour is, not that its products are worth more to an audience; (4) wording varies by translation: a libcom.org study guide quotes another English version (its p. 284) as 'the architect builds the cell in his mind before he constructs it in wax'. The German original could not be opened, so no claim is made here about its wording. Chiang: calls his own definition 'a generalization' and says he is oversimplifying; counting choices per word is a rough device; the claims concern 2024 tools.",
+  "counter_evidence": [
+    "From Marx himself: in Results of the Direct Production Process he compares Milton writing Paradise Lost to a silkworm producing silk, 'as the expression of his own nature'. The point there is economic (Milton was an 'unproductive worker' because he did not write for capital), but it uses an instinctive animal as the image for a great artist. That sits awkwardly with citing the bee passage as Marx's theory of creativity.",
+    "From Marx himself: the 1844 Manuscripts give a better text for art. They say man produces 'even when he is free from physical need' and forms objects 'in accordance with the laws of beauty', again contrasted with bees, beavers and ants. This too is about human production in general.",
+    "Matteo Wong, The Atlantic, 5 September 2024, replying to Chiang: 'You do not need to demonstrate hours of toil, make a lot of decisions, or even express thoughts and feelings to make art.' He cites Dada and surrealist chance methods, John Cage and Warhol. Chance-based art is also a problem for a strict 'finished in the mind first' reading of creativity (that extension to Marx is an inference).",
+    "Lincoln Michel (Counter Craft) partly defends Chiang: the definition 'might not hold up in a critical theory class' but 'gets at something fundamental about how most people think of art'.",
+    "Tim Ingold's 1983 article 'The Architect and the Bee' appears relevant to the animal side of the contrast, but it could not be opened. Do not cite it for any position without reading it."
+  ],
+  "proposed_mechanism": "Marx: intention, meaning a purpose held in mind and followed through with sustained attention. He offers it as a mark of human labour, not as a reason audiences value things. Chiang: intention, choice and effort, plus contact with the maker. He calls art 'an act of communication between you and your audience' and says a child's fan letter matters because it is 'heartfelt'.",
+  "intrinsic_or_psychological_value": "Marx's passage does not address the question. In the same section he says the taste of porridge does not tell you who grew the oats. His point is that the simple labour process does not reveal the social conditions of production, but the line is a useful reminder that a product need not show its origin. Inference: the passage supports 'made differently', and a further premise is needed to reach 'worth more'. Chiang goes further and ties worth to the maker's effort and intention, which leans towards value in the making and in the relationship with the audience. Inference: that is a claim about what deserves attention, not evidence of how people respond.",
+  "fidelity_to_summary": "The pasted summary is a fair, compressed account of Shenton, but both present Marx more narrowly than the text allows. The summary says 'Creativity as conscious imagination' and 'Human creativity involves conceiving an outcome in the mind before producing it'. Shenton says 'Marx emphasised conscious imagination as the defining feature of human creativity'. Marx's subject is labour, and 'every labour-process' at that. Shenton also says the distinction is 'ultimately not between humans and bees, but between production governed by conscious imagination and production that follows predetermined processes'. That is his interpretation: Marx says he presupposes labour 'in a form that stamps it as exclusively human'. The summary's progression line, 'the process matters, not just the result', is also a gloss. Shenton himself puts it as a question Marx 'invites us to ask'. The summary omits spider, weaver and the discipline of will. Chiang is not mentioned in the summary or in Shenton.",
+  "use_in_the_piece": "Supports: a clear, quotable image of making with a purpose in mind, and the statement that Marx was describing labour in general, which Shenton applies to creativity. Does not support: that Marx had a theory of creativity here, that human-made work is more valuable, or that people prefer it. Avoid: 'Marx argued that creativity is...'; putting Shenton's 'before laying a single stone' in quotation marks as Marx; saying Marx's architect proves AI cannot create. Useful turn: a person who prompts an image generator may well have the result in mind first, so on the bare 'imagined beforehand' test the prompter could pass (inference). Chiang supplies what the test misses, the many small decisions made while doing the work. Also avoid saying Chiang rules out all AI-assisted art: he says someone with fine-grained control over a generator could 'still deserve to be called an artist' and discusses Bennett Miller.",
+  "urls": [
+    "https://www.marxists.org/archive/marx/works/1867-c1/ch07.htm",
+    "https://www.newyorker.com/culture/the-weekend-essay/why-ai-isnt-going-to-make-art",
+    "https://philosophynow.org/issues/177/AI_Hyperreality_and_the_Value_of_Creativity",
+    "https://www.marxists.org/archive/marx/works/1864/economic/ch02b.htm",
+    "https://www.marxists.org/archive/marx/works/1844/manuscripts/labour.htm",
+    "https://s3.amazonaws.com/files.commons.gc.cuny.edu/wp-content/blogs.dir/44207/files/2025/09/Ted-Chiang-Is-Wrong-About-AI-Art_-Its-real.pdf",
+    "https://countercraft.substack.com/p/art-without-intention",
+    "https://libcom.org/article/chapter-7-labor-process-and-valorization-process"
+  ],
+  "access_status": [
+    "Capital vol. 1, ch. 7 (Moore/Aveling): parts read. The opening of section 1 through the architect passage and the closing summary of the section, not the whole chapter.",
+    "Chiang, New Yorker: read in full on the publisher's page.",
+    "Shenton, Philosophy Now: read in full on the publisher's page.",
+    "Results of the Direct Production Process: only the Milton passage and its surroundings read.",
+    "1844 Manuscripts, 'Estranged Labour': only the paragraph on animals and human production read.",
+    "Wong, The Atlantic: most of the essay read, in a PDF copy on a CUNY course site, not on the publisher's page.",
+    "Michel, Counter Craft: excerpts read.",
+    "libcom.org study guide: one excerpt read; used only as a secondary report of the alternative translation.",
+    "Not opened: the German text of Capital, the Penguin (Fowkes) translation itself, Ingold 1983."
+  ],
+  "uncertain": []
+}

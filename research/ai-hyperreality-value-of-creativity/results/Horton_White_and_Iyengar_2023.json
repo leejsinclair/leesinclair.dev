@@ -1,0 +1,164 @@
+{
+  "name": "Horton, White and Iyengar 2023, 'Bias against AI art can enhance perceptions of human creativity'",
+  "author_or_owner": "C. Blaine Horton Jr, Michael W. White and Sheena S. Iyengar, Columbia Business School",
+  "date": "Published 3 November 2023 (Scientific Reports 13, 19001; received 26 May 2023, accepted 17 October 2023). Data collection, from date stamps in the authors' OSF files: Exp 1 December 2017 (first records 8 December); Exp 2 25 September to 18 October 2018; Exp 3 16 to 20 September 2019; Exp 4 9 September 2022; Exp 6 19 to 20 December 2022; Exp 5 10 to 13 February 2023. The paper itself says only that the first two experiments ran in 2017 and 2018 and 'our last experiment was run in 2023'. By the date stamps the 2023 study was Experiment 5, not Experiment 6.",
+  "source_type": "Peer-reviewed study, open access (CC BY). An earlier preprint is on Research Square.",
+  "funding_or_interest": "The authors declare no competing interests. No funding statement appears in the article text.",
+  "cited_by_shenton": "No. His article cites no experiments on AI labels.",
+  "summary": "Six online experiments (N = 2,965) told people that images were made by a human or by AI. The AI label lowered ratings, above all of price and skill. In three of the six (Experiments 3, 4 and 5), the second of two human-labelled paintings was rated slightly better, aesthetically or as creative, when the painting before it was labelled AI and not human. The paper reports no significant matching rise in the price of human-labelled work: flat in Experiment 4, higher but not significant in Experiment 5. Experiment 6 found human-AI collaborations valued between the two.",
+  "claim_tested": "Two claims: the AI-label penalty (all six experiments) and a boost to human work after seeing AI-labelled work (Experiments 3, 4 and 5 only). No real purchasing behaviour.",
+  "key_figures": [
+    {
+      "experiment": "All",
+      "figure": "N = 2,965 across six experiments",
+      "location": "Abstract"
+    },
+    {
+      "experiment": "1 (n = 119, 2017)",
+      "creativity": "Not measured. Overall rating of AI-labelled images 0.18 lower on a 7-point scale, 95% CI 0.12 to 0.25, t(118) = 5.52, p < 0.001, d = 0.51",
+      "monetary": "'Expensive' rating 0.45 lower, d = 0.57, p < 0.001 (a rating, not a price). Skill 0.30 lower, d = 0.48",
+      "other": "More than 70% said they could not have told the images apart without labels",
+      "location": "Experiment 1 results; Table 1"
+    },
+    {
+      "experiment": "2 (n = 415, 2018)",
+      "creativity": "Not measured. AI-labelled images rated less skilful than unlabelled ones (Z = -5.59, p < 0.001) and less likely to count as art (Z = -7.11, p < 0.001)",
+      "monetary": "Rated less expensive than unlabelled images (Z = -7.06, p < 0.001). Ratings, not prices",
+      "other": "87% of participants in the AI-label condition still considered the vast majority of images to be art",
+      "location": "Experiment 2 results"
+    },
+    {
+      "experiment": "3 (n = 405, 2019)",
+      "creativity": "Not measured directly. Boost: the second, human-labelled painting scored higher on aesthetic dimensions after an AI-labelled one, t(401) = 3.30, p = 0.001",
+      "monetary": "Penalty: both paintings judged worth less when labelled AI (t(403) = -7.04 and -5.75, both p < 0.001). The main text reports no price result for the human boost",
+      "location": "Experiment 3 results"
+    },
+    {
+      "experiment": "4 (n = 789, 2022, preregistered)",
+      "creativity": "Boost: same human-labelled painting 4.62 after a human-labelled painting, 4.85 after an AI-labelled one (7-point scale), p < 0.05. Penalty: 4.24 when labelled AI, p < 0.01",
+      "monetary": "Boost: $148.35 against $152.99, not marked significant. Penalty: $111.74 when labelled AI, p < 0.001",
+      "other": "Estimated hours: 36.02 control, 32.60 after AI, 18.29 when labelled AI",
+      "location": "Table 2 (second painting)"
+    },
+    {
+      "experiment": "5 (n = 709 or 710, February 2023, preregistered, US representative sample)",
+      "creativity": "Boost: 4.95 against 5.14, t(688.18) = 2.26, p = 0.024",
+      "monetary": "Boost: $132.87 against $167.83, t(467.25) = 1.72, p = 0.087, not significant",
+      "other": "Estimated hours 30.51 against 30.94, p = 0.81",
+      "location": "Table 3 (second painting)"
+    },
+    {
+      "experiment": "6 (n = 527, December 2022, preregistered, US representative sample)",
+      "creativity": "No test of a boost to human-only work. Collaboration rated 0.58 below the human-labelled painting and 0.46 above the AI-labelled one (both p < 0.001)",
+      "monetary": "Collaboration $126.60 below human-labelled and $30.06 above AI-labelled (both p < 0.001). AI label gave a '62% decrease in monetary value' and a '77% decrease in estimated production-time'",
+      "other": "Share of work credited to the human collaborator: 53.94% after an AI-labelled painting, 36.76% after a human-labelled one",
+      "location": "Table 4; Experiment 6 results; the 62% and 77% are in the General discussion"
+    },
+    {
+      "experiment": "6, check on the 62%",
+      "figure": "Mean price $239.28 with the human label (n = 242) and $90.93 with the AI label (n = 285), a 62.0% fall. By medians, $150 against $79.50, a 47% fall. A few very high answers (up to $5,500) lift the human mean",
+      "location": "Our recalculation from the authors' OSF data, not a figure in the paper"
+    },
+    {
+      "experiment": "5, check on the monetary boost",
+      "figure": "The authors' script replaces outliers above two standard deviations from the mean with a fixed value of 5,500. For the second painting this affected one answer of $75,000, in the after-AI group. With that one response removed the means are $132.87 and $153.95 (t = 1.41, p = 0.159). Medians were $112.50 and $137.50, and a rank-based (Mann-Whitney) test gave p = 0.002",
+      "location": "Our recalculation from the authors' OSF data, not a figure in the paper"
+    },
+    {
+      "experiment": "3 and 4, check on the monetary boost",
+      "figure": "Exp 3 means $152.87 and $141.62 (Welch p about 0.60), medians $123.75 and $145 (Mann-Whitney p = 0.04). Exp 4 medians both $125 (Mann-Whitney p = 0.47)",
+      "location": "Our recalculation from the authors' OSF data, not a figure in the paper"
+    }
+  ],
+  "exact_quotes": [
+    {
+      "quote": "comparing images labeled as human-made to images labeled as AI-made increases perceptions of human creativity, an effect that can be leveraged to increase the value of human effort",
+      "location": "Abstract"
+    },
+    {
+      "quote": "AI-made labels in our last experiment led to a 62% decrease in monetary value and a 77% decrease in estimated production-time relative to perceptions of human effort.",
+      "location": "General discussion"
+    },
+    {
+      "quote": "art labeled as human-made was seen as more creative when it was compared against art labeled as AI-made than when it was compared against art attributed to other humans.",
+      "location": "General discussion"
+    },
+    {
+      "quote": "one limitation in many of our experiments is that many of the AI-generated stimuli used were purposefully designed to be indistinguishable from human-made art.",
+      "location": "General discussion"
+    },
+    {
+      "quote": "simply believing the art was made by AI negatively impacts appraisal.",
+      "location": "General discussion"
+    }
+  ],
+  "method_and_sample": "Online survey experiments on visual art with US English speakers: MTurk for Exps 1 to 3, Prolific for 4 to 6 (5 and 6 with US representative filters). Exps 4 to 6 were preregistered. Exp 1: within-subject, 28 images, half randomly labelled AI and half human. Exp 2: between-subject, the same 28 images unlabelled, all labelled AI, or described as an unidentified mix. Exp 3: two fixed images, four label orders. Exp 4: the same two images, three label orders. Exp 5: two images drawn at random from the 28, the first labelled human or AI and the second always human. Exp 6: two new images, the first labelled human or AI and the second always a collaboration. Exps 3 to 6 used a cover story of oil paintings for sale at a fictional 'Lenham Private Gallery'. Participants were told that most pieces sold at $150. In Exps 4 to 6 'creativity' is an average of creative, novel, likable and appropriate to be sold in a gallery, so it includes liking.",
+  "label_and_comparison": "Origin was assigned by the researchers, whatever the image's real source, so many labels were false. Exp 1 mixed human and AI labels for each person. Exp 2 gave each person one condition. Exps 3 to 6 showed two paintings one after the other. The boost is therefore a sequence effect: a human-labelled painting seen straight after an AI-labelled one, compared with one seen after another human-labelled painting. The AI label was strong: a program that 'imagines and paints images entirely of its own accord'.",
+  "ai_quality": "Exps 1, 2 and 5: 28 pretested images, half lesser-known works by established artists and half AI images in their styles; the article does not name the model. Exps 3 and 4 used two from that pool. Exp 6: Midjourney, 2022, from the loose prompts 'a creative painting' and 'a classical painting', one of four outputs picked at random. In the pilot (n = 105) people could not tell the sources apart (p = 0.59).",
+  "outcome_type": "Ratings and hypothetical prices. Monetary value averages what the gallery should charge and what the person would pay if they wanted the painting. Nobody spent money.",
+  "effect_size_and_direction": {
+    "ai_label_penalty": "Consistent, negative and significant in every experiment for price or expensiveness. d = 0.51 overall in Exp 1. Clearest for price and skill. In Exp 2 many aesthetic differences disappeared once people no longer compared labels side by side; in Exp 3 the label had no main effect on aesthetic dimensions.",
+    "human_boost_creativity": "Small, positive and significant in the experiments that tested it: +0.23 points in Exp 4 (p < 0.05) and +0.19 in Exp 5 (p = 0.024), on a 7-point scale. Exp 3 found a rise in aesthetic ratings (p = 0.001). From the OSF data, d is about 0.18 in Exp 4 and 0.17 in Exp 5 (our calculation).",
+    "human_boost_money": "Not established. Exp 4: +$4.64, not significant. Exp 5: +$34.96, p = 0.087. The main text gives no result for Exp 3. Our rank-based check does favour a rise in Exp 5 (p = 0.002) but not in Exp 4 (p = 0.47), so 'no evidence at all' would also be too strong.",
+    "human_boost_effort": "No rise in estimated hours in Exp 4 (lower, not marked significant) or Exp 5 (p = 0.81).",
+    "size_comparison": "The penalty is larger than the boost: in Exp 4 the AI label cost the painting 0.38 creativity points, against a gain of 0.23 for the human one."
+  },
+  "limitations": {
+    "stated": [
+      "AI images were chosen to be indistinguishable from human ones, so results may not carry over to other AI art",
+      "Exp 2 did not check that people took unlabelled images to be human-made"
+    ],
+    "visible_in_the_source": [
+      "The abstract says 'robust across six experiments', but the boost to human-labelled work was tested in only three",
+      "Exps 3 and 4 rest on the same two images",
+      "The boost was measured immediately after one AI-labelled painting. It says nothing about months of exposure or a market full of AI work",
+      "Hypothetical prices, anchored by a stated $150 typical price and distorted by a few extreme answers",
+      "'Creativity' includes liking and suitability for sale",
+      "No experiment varied how convincing the AI work was",
+      "Lay US online samples; four experiments were run before ChatGPT's release"
+    ],
+    "inconsistencies": [
+      "Exp 5 sample is 709 in the results and 710 in the methods and data",
+      "Exp 6 workload test is printed as t = 9.09, but the reported difference and confidence interval imply about 8.09, which is also what the data give. The conclusion is unaffected",
+      "The paper says its last experiment ran in 2023; the Exp 6 file is dated December 2022"
+    ]
+  },
+  "counter_evidence": [
+    "Within the paper: the monetary boost was not significant in Exps 4 and 5, and collaboration with AI lowered the value of a human artist's work.",
+    "Neef, Zabel, Papoli and Otto 2024 (AI & Society, N = 952; abstract only) report that evaluations differ only when AI and human works are shown together, and read the gap as human art being valued up and not AI art being valued down. This supports a human boost but disagrees with Horton et al. on the penalty, which Exp 2 found without side-by-side comparison.",
+    "de Rooij 2025 meta-analysis (abstract only) finds small to moderate negative effects of AI labels in visual art, with enough variation that the bias is 'unlikely to be a structural phenomenon'.",
+    "Bagratuni, Planing and Müller 2026 (abstract only, 186 participants) replicate the human-label advantage for creativity, but professional artists showed little difference between labels.",
+    "Two web searches and a search of citing papers found no direct replication, successful or failed, of the sequence effect. That is a limit of the search, not proof that none exists."
+  ],
+  "proposed_mechanism": "Mainly contrast: an AI-labelled work makes the next human-labelled one look more creative. The authors frame the penalty as a form of algorithm aversion and note that estimated production time falls sharply under an AI label, which fits an effort account, but they do not test effort as a cause. Attitudes to AI did not explain the results, and neither did artistic or technical experience (interaction p = 0.29 and p = 0.22).",
+  "intrinsic_or_psychological_value": "The image stayed the same and only the label or the preceding painting changed, so the shifts come from the viewer's beliefs and comparisons. Inference: the boost is awkward for a claim about intrinsic value, because the same human-labelled painting scores differently depending on what came before it. The study does not address whether origin ought to matter, or whether real human authorship adds value nobody can see.",
+  "fidelity_to_summary": "Not mentioned in source_summary.md. The outline's two caveats are confirmed: the 62% is a fall for AI-labelled art, not a rise for human art, and the monetary boost in Experiment 5 was not significant (p = 0.087).",
+  "use_in_the_piece": {
+    "supports": "The closest experimental evidence here for the thesis that AI can raise regard for human work: people rated a human-labelled painting as slightly more creative just after an AI-labelled one. Also strong support for the AI-label penalty.",
+    "does_not_support": "That people pay more for human art because AI exists, that better AI raises the value of human work, or that the effect lasts.",
+    "avoid": [
+      "'Human art is worth 62% more'. The 62% is the drop for the AI label in one experiment, in hypothetical prices. By medians it is nearer 47%",
+      "'Six experiments show AI raises the value of human creativity'. Three tested it",
+      "Saying the monetary result was zero. Say the rise was not statistically significant",
+      "Presenting our recalculations as the paper's findings"
+    ],
+    "safe_wording": "In three experiments, people rated a human-labelled painting a little higher after seeing one labelled AI. The prices they put on it did not reliably follow."
+  },
+  "urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10624838/",
+    "https://doi.org/10.1038/s41598-023-45202-3",
+    "https://osf.io/xs8bv/?view_only=96a2b4c29a5b4adf8cca18025e18811c",
+    "https://doi.org/10.1007/s00146-024-02020-z",
+    "https://doi.org/10.1037/aca0000833",
+    "https://doi.org/10.1016/j.chbr.2026.101536"
+  ],
+  "access_status": [
+    "Horton, White and Iyengar 2023: main text read in full from the Europe PMC XML of PMC10624838, 28 December 2026.",
+    "Supplementary Information (Tables S1 to S6): not opened; downloads failed. Results the paper gives only there are not reported as the paper's figures.",
+    "OSF: analysis script read in part; data for Exps 3 to 6 reanalysed, reproducing the figures checked in Table 3, the Exp 6 workload shares and the 62% and 77% falls. Exp 4 control figures came out within about $0.40 and 0.01 points of Table 2 (the public file has 792 rows, the paper 789). Exps 1 and 2 checked for dates only.",
+    "Preregistrations: not opened.",
+    "Neef et al. 2024, de Rooij 2025 and Bagratuni et al. 2026: abstracts only, via OpenAlex.",
+    "Columbia Business School research brief: blocked, not read."
+  ],
+  "uncertain": []
+}

@@ -1,0 +1,38 @@
+# Notes for research agents
+# - Write the JSON flat, with every field at the top level. The validator fails nested categories.
+# - Several agents share one scratchpad. Put any temporary files in a new subfolder named after
+#   your output file, and only run scripts from that subfolder.
+# - Write only your own output file. Do not edit other files in this project.
+# - Shenton's article has been read in full: see results/Shenton_AI_Hyperreality_and_the_Value_of_Creativity.json
+#   for what he cites. source_summary.md is the pasted summary.
+fields:
+  basic_info:
+    - {name: name, description: "Name of the text, study or case.", detail_level: brief}
+    - {name: author_or_owner, description: "Authors or organisation.", detail_level: brief}
+    - {name: date, description: "Publication date, and data collection dates where relevant.", detail_level: brief}
+    - {name: source_type, description: "Philosophical text, peer-reviewed study, working paper, preprint, company survey or journalism.", detail_level: brief}
+    - {name: funding_or_interest, description: "Who paid, and any interest in the answer.", detail_level: brief}
+    - {name: cited_by_shenton, description: "Yes or no, checked against the article.", detail_level: brief}
+  claim:
+    - {name: summary, description: "What it argues or finds, in plain words.", detail_level: moderate}
+    - {name: claim_tested, description: "AI-label penalty, boost to human work, real behaviour, or conceptual argument.", detail_level: brief}
+    - {name: key_figures, description: "Exact numbers with unit and denominator, and where in the source each appears.", detail_level: detailed}
+    - {name: exact_quotes, description: "Short verbatim quotes with source and section or page.", detail_level: moderate}
+  evidence:
+    - {name: method_and_sample, description: "Design, sample, materials and art form. State if not applicable.", detail_level: detailed}
+    - {name: label_and_comparison, description: "Whether origin was disclosed, hidden or falsified, and whether human and AI work were shown together or separately.", detail_level: moderate}
+    - {name: ai_quality, description: "Which model and when, and whether prompted, fine-tuned or human-curated.", detail_level: brief}
+    - {name: outcome_type, description: "Rating, hypothetical price, incentivised choice or market data.", detail_level: brief}
+    - {name: effect_size_and_direction, description: "Size, direction and significance, including null results.", detail_level: detailed}
+    - {name: limitations, description: "Stated limits and any others visible in the source.", detail_level: moderate}
+    - {name: counter_evidence, description: "Findings or critics that cut the other way, including failed replications.", detail_level: moderate}
+  relevance:
+    - {name: proposed_mechanism, description: "Effort, intention, contact with the maker, uniqueness, belief that creativity is human, or expected quality.", detail_level: moderate}
+    - {name: intrinsic_or_psychological_value, description: "What it implies about value in the work against a changed experience of it. Mark inference as inference.", detail_level: moderate}
+    - {name: fidelity_to_summary, description: "Whether the pasted summary (source_summary.md, in the same folder as this file) represents this source fairly. State if not mentioned there.", detail_level: moderate}
+    - {name: use_in_the_piece, description: "What it supports, what it does not, and any overclaim to avoid.", detail_level: moderate}
+  sources:
+    - {name: urls, description: "All sources consulted, primary first.", detail_level: brief}
+    - {name: access_status, description: "For each source: read in full, parts read, abstract only, secondary report or search snippet.", detail_level: moderate}
+
+uncertain: []
