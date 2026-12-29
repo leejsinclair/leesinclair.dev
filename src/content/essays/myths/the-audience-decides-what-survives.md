@@ -6,7 +6,7 @@ tldr:
   summary: "Audiences clearly change how a story is told on the night. I found no source that follows one audience's reaction through to a permanent change in a folktale. The better explanation is that tellers and writers propose changes, and the people who listen, read and retell decide which ones last."
   points:
     - "On the night, listeners matter. A Turkish minstrel cut his opening when the audience did not respond, and a Balkan singer let the Muslims win when he sang for Muslims."
-    - "Lasting change works more like selection. A folklore theory from 1929 says a tale only begins to exist once a community adopts it."
+    - "Lasting change works more like selection. A folklore theory from 1929 says a tale only becomes folklore once a community adopts it."
     - "Theatre shows this well. Nahum Tate never said his audience asked for a happy King Lear, but his ending held the stage, in whole or part, from 1681 to 1838."
     - "Audiences also hold stories in place. Yoruba experts interrupt a chanter who gets a detail wrong."
 references:
@@ -37,7 +37,7 @@ The best evidence comes from people who watched storytellers at work. Albert Lor
 
 Sometimes the content moved too. Lord describes a blind beggar, Stjepan Majstorović, who picked his songs to suit the company. For Muslim listeners he chose Muslim songs, or sang his own "in such a way that the Moslems won the battles".
 
-That is the actor reading the house. Still, each case is a single night, and the next audience could get the old version back. I have not found a source that follows a particular audience's reaction through to a permanent change in a folktale.
+That is the actor reading the house. But these singers were fitting a song to whoever was in front of them, and the next audience could get a different version. I have not found a source that follows a particular audience's reaction through to a permanent change in a folktale.
 
 The nearest I came was in theatre. Karin Barber writes that a Nigerian company's unscripted plays could stay in its repertoire for twenty years or more, "gradually evolving in response to audience taste and changing theatrical fashion". That sums up two decades, though. It doesn't follow any one change.
 
