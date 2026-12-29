@@ -1,0 +1,73 @@
+topic: "Athenian ostracism: did it protect Athens from powerful men, or did it become a weapon for them?"
+
+angle: >
+  Follow-up to "Athens Trusted One Man First", which ends on ostracism. Athens began by trusting
+  one man, then built a regular way to remove one. History essay. Test the question case by case;
+  the answer may be "both" (the people decided, but rivals could steer the vote). Do not re-tell
+  the first essay's account of Solon, Cleisthenes and the trittyes.
+
+time_range: "Unlimited"
+
+caveats_to_test:
+  - "Item descriptions come from a preliminary search. Open the source before using any claim or number."
+  - "Read modern books directly where possible. Where only a review or abstract was read, say so."
+  - "Do not state the Nicias-Alcibiades pact against Hyperbolus as fact; Barbato calls it a late invention."
+  - "The batch of Themistocles sherds does not prove vote-rigging; they may never have been used."
+  - "Sources disagree on whether 6,000 was the total turnout or the votes needed against one man."
+
+items:
+  # Round 1
+  - name: "Origins of ostracism"
+    category: "How it began"
+    description: "Whether Cleisthenes created it and why first use came about twenty years later (Ath. Pol. 22; Androtion in Harpocration). Include the 'bouleutic ostracism' text (Vaticanus Graecus 1144), which Wecowski rejects."
+  - name: "How an ostracism worked"
+    category: "How it began"
+    description: "Yearly question, sherds, exile without trial or loss of property. Test the 6,000 dispute (Plutarch against Philochorus and Pollux) and Philochorus' claim that ten years became five."
+  - name: "The first targets, 488/7 to 485/4 BC"
+    category: "Cases"
+    description: "Hipparchus son of Charmus, Megacles, an unnamed friend of the tyrants, then Xanthippus. When did the target shift from tyrants' friends to anyone too powerful?"
+  - name: "Aristides"
+    category: "Cases"
+    description: "Plutarch, Aristides 7: the voter tired of 'the Just', and the report that Themistocles spread a rumour of one-man rule."
+  - name: "The recall of 481/0 BC and the residence rule"
+    category: "Cases"
+    description: "Exiles recalled before Xerxes' invasion, then limits on where future exiles could live (Ath. Pol. 22.8; Philochorus; Figueira 1987)."
+  - name: "Themistocles and the prepared sherds"
+    category: "Cases"
+    description: "His own ostracism, and the group of about 190 sherds apparently by few writers. Open Broneer, Hesperia 7 (1938), for both figures."
+  - name: "The surviving sherds"
+    category: "Evidence from the ground"
+    description: "Kerameikos and Agora finds, totals, insults and drawings, the hoard's date and Megacles' possible second ostracism, and men known mainly from sherds (Callixenus, Callias son of Cratius)."
+  - name: "Cimon"
+    category: "Cases"
+    description: "Ostracism, the disputed early recall and Pericles' part in it (Plutarch, Cimon 17). Did exile end a career?"
+  # Round 2
+  - name: "Thucydides son of Melesias"
+    category: "Cases"
+    description: "Pericles' main rival, not the historian; about 444-442 BC. Plutarch, Pericles 14: the rival banished and his faction dissolved. Strongest 'weapon' case."
+  - name: "Damon, adviser to Pericles"
+    category: "Cases"
+    description: "Ath. Pol. 27.4 says he was ostracised over measures he suggested to Pericles. Test whether the case is secure and whether he was a proxy target."
+  - name: "Hyperbolus and the last ostracism"
+    category: "How it ended"
+    description: "About 417-415 BC. Plutarch's versions (Nicias 11, Aristides 7, and Alcibiades 13), Theophrastus with Phaeax, Thucydides 8.73.3, and hostile sources."
+  - name: "Kept in law, never used again"
+    category: "How it ended"
+    description: "Ath. Pol. 43.5 still lists the yearly question in the 320s. Whether the graphe paranomon replaced it, first attested 415 BC."
+  - name: "What was ostracism for?"
+    category: "Debate"
+    description: "Kagan, Forsdyke, Ober; Wecowski (2022) on forcing rivals to cooperate; Barbato (2021) on honour and envy."
+  - name: "Ancient verdicts"
+    category: "Debate"
+    description: "Aristotle, Politics 3.13 (some political justice, but used for factious purposes), Plutarch, Thucydides, Diodorus 11.55."
+  - name: "Ostracism outside Athens"
+    category: "Comparison"
+    description: "Petalism at Syracuse (Diodorus 11.87) and its repeal; Argos, Megara, Cyrene, Chersonesos and others. Dates and strength of evidence."
+  - name: "The full tally"
+    category: "Synthesis"
+    description: "Every secure, probable and doubtful case (including Alcibiades the Elder, Menon, Callias son of Didymus): date, evidence, who gained, what happened next. Does a pattern appear?"
+
+execution:
+  batch_size: 4
+  items_per_agent: 2
+  output_dir: ./research/athenian-ostracism/results

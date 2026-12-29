@@ -1,0 +1,145 @@
+{
+  "name": "The ostracism of Cimon",
+  "date": "461 BC (some say 462/1). Recall disputed: soon after the battle of Tanagra (457), after five years, or about 451 when the truce with Sparta was made. Died on campaign in Cyprus about 450/449. [uncertain: date of recall]",
+  "place": "Athens; also Ithome in Messenia, Tanagra in Boeotia, the Chersonese, Cyprus.",
+  "key_people": "Cimon son of Miltiades; Ephialtes; Pericles; Elpinice, his sister; the Spartans; his friends led by Euthippus of Anaphlystus.",
+  "geography": "The case turned on relations between Athens and Sparta. The Spartans sent home the Athenian force helping them at Ithome. In exile Cimon seems to have lived in the Chersonese (Andocides 3.3; Figueira), and he appeared at Tanagra, on the border of Attica.",
+  "what_happened": "Cimon was Athens' leading general and favoured friendship with Sparta. In 463 he was tried for taking a bribe from the king of Macedon and acquitted; Pericles was one of the prosecutors (Plutarch, Cimon 14-15). He persuaded the Athenians to help Sparta against a helot revolt, against Ephialtes' opposition. The Spartans then sent the Athenians alone of their allies home from Ithome (Thucydides 1.102). While Cimon was away on service, Ephialtes and his supporters stripped the Areopagus council of most of its powers; Cimon tried to reverse this. The Athenians came back from Ithome angry and ostracised him for ten years on what Plutarch calls a trifling pretext. At Tanagra he turned up in armour to fight with his tribe; the Council, afraid he meant to help the Spartans, barred him (in the Life of Pericles it is Pericles' friends who drive him off). Plutarch says about a hundred of his friends fought and died there, and that the Athenians then recalled him by a decree Pericles himself proposed. He made peace with Sparta, commanded a fleet of two hundred ships against Cyprus, and died there.",
+  "who_could_attend_and_speak": "Ephialtes and Cimon argued openly in the assembly over helping Sparta. Before the ostracism his enemies 'banded together to denounce him' and revived talk about his sister and Sparta. No source describes a debate at the vote.",
+  "who_decided": "The people, by sherds. The Council of Five Hundred barred him at Tanagra. The assembly recalled him by decree.",
+  "role_of_the_people": "They followed him in sending help to Sparta, turned on him when that failed, and (in Plutarch) wanted him back when war threatened. Plutarch has Pericles giving way to a public wish, not creating it.",
+  "who_was_excluded": "Women, slaves and resident foreigners did not vote. Elpinice appears only as a go-between in anecdote and as an insult on a sherd. [uncertain: general knowledge for the voting rule]",
+  "mechanism": "Ostracism settled a dispute over policy by removing its loser for a fixed term, without a conviction. Contrast the trial of 463, which failed to remove him. A decree could end the exile early, so the sentence was reversible.",
+  "outcome_and_durability": "With Cimon gone, Athens broke with Sparta and the Areopagus reform stood. The exile itself did not last in political terms: he came back to a command and a peace. Plutarch says he died about 449, still a general.",
+  "primary_passages": [
+    "Plutarch, Cimon 14-18 (trial, Ithome, ostracism, Tanagra, recall, Cyprus)",
+    "Plutarch, Pericles 9.4-10.5 (ostracism as a sign of Pericles' power; recall; secret pact)",
+    "Plato, Gorgias 516d (earliest explicit mention found here)",
+    "Andocides 3.3 (names 'Miltiades son of Cimon', recalled from the Chersonese)",
+    "Cornelius Nepos, Cimon 3 (recalled after five years)",
+    "Theopompus, FGrHist 115 F 88 (recalled to make peace with Sparta; via Connor and others)",
+    "Thucydides 1.102 (dismissal from Ithome), 1.112 (five years' truce, Cyprus); silent on the ostracism",
+    "Demosthenes 23.205 (Cimon acquitted by three votes and fined fifty talents)",
+    "Kerameikos 1336: 'take Elpinice and go away'"
+  ],
+  "gap_from_events": "Sherds: none. Thucydides: about 50 years, and he omits the ostracism. Andocides about 70. Plato's Gorgias about 75. Theopompus over a century. Nepos about 400. Plutarch about 550, though he draws on fifth-century writers (Stesimbrotus, Ion of Chios, Critias).",
+  "source_conflicts": "Length of exile: Plutarch and Plato say the sentence was ten years; Nepos says he was summoned back after five. Timing: Plutarch ties recall to the aftermath of Tanagra (457) and makes the peace follow at once, but Thucydides puts the truce years later (1.112; modern dates are 451 or 450). If he was home by 457 there is an unexplained gap; if he served the full ten years from 461 he returned in 451, which fits the truce but not Plutarch. Tanagra: the Council bars him (Cimon 17) against Pericles' friends (Pericles 10). Recall: public-spirited decree (Cimon 17) against a rumoured private deal, arranged by Elpinice, that Cimon take the fleet and Pericles the city (Pericles 10.4). Andocides muddles the name and the treaty. Thucydides mentions neither the ostracism nor the recall. Demosthenes' fine of fifty talents clashes with Plutarch's plain acquittal and may be an echo of his father Miltiades' fine (Goushchin, after Zaccarini). [uncertain: no source settles the date of return]",
+  "evidence_type": "Both. Literary accounts, plus 481 sherds by Consogno's 2005 count (a search snippet of Mattingly gives 490). [uncertain: how many belong to the vote of 461 rather than an earlier one]",
+  "source_bias": "Plutarch is drawing a moral: rivals who put the city above themselves. The Tanagra scene, with loyal friends dying round their leader's armour, is heroic and may reflect a fourth-century view (Zaccarini, as reported in BMCR 2018). Plato's speaker wants examples of ungrateful Athenians. Stesimbrotus and comic poets supplied gossip about Elpinice.",
+  "confidence_level": "Ostracism: secure (Plato, Andocides, sherds, Plutarch). Reason and link to Ephialtes: probable but questioned by recent work. Early recall and Pericles' decree: disputed.",
+  "verdict_on_question": "Both, leaning to 'the people settled a policy quarrel'. The vote followed a public failure of Cimon's Spartan policy, and it cleared the way for his rivals. It did not destroy him.",
+  "who_benefited": "Ephialtes and Pericles, whose policies went ahead. Plutarch cites the ostracism as proof of Pericles' power (Pericles 9.4). Ephialtes was murdered not long after, so Pericles gained most in the end.",
+  "stated_vs_likely_motive": "Stated: love of Sparta and hatred of the people (Pericles 9.4); anger over Ithome on 'a trifling pretext' (Cimon 17.2). Likely: a real policy dispute over Sparta and the Areopagus, sharpened by rivalry. The voters' own words include his sister.",
+  "evidence_of_organisation": "Plutarch says his enemies formed a coalition for the trial of 463 and later 'banded together to denounce him', reviving slanders. That is campaigning before the vote, reported some 550 years later. No sherd evidence of prepared ballots against him was found. The secret pact is given by Plutarch only as what 'some say'. [uncertain]",
+  "aftermath_for_target": "Turned away at Tanagra; recalled early or after his term; made or helped make peace with Sparta; led two hundred ships to Cyprus; died there about 449. Figueira: whether or not he was recalled early, 'it is tolerably clear' that he worked with Pericles' side on his return. Exile interrupted his career and cost him the argument over Sparta, but did not end it.",
+  "scholarly_positions": [
+    "Forsdyke (2005, 167-8): the outcome of his struggle with Ephialtes (reported by Barbato).",
+    "Barbato (2021), following Zaccarini (2018) and Harris (2019): that struggle is dubiously attested, because Ephialtes' importance and his reform are themselves doubted.",
+    "Goushchin (2019): Plutarch deserves more trust; there were two expeditions to Messenia, and the ostracism followed in 461.",
+    "Figueira (1987): ostracised 462/1; living in the Chersonese and appearing at Tanagra were both legal under the residence rule; leaves the early recall open.",
+    "Zaccarini (2017, via BMCR 2018 review): Plutarch's Tanagra narrative builds a hero and so justifies the early recall.",
+    "Connor (1963): Theopompus F 88 says only that Cimon was recalled to make peace; its chronology needs more context.",
+    "Older view (JHS note in 'When was Themistocles last in Athens?'): Cimon was 'certainly' sentenced to ten years."
+  ],
+  "common_misconceptions": [
+    "That Pericles simply had him ostracised: Plutarch's main account blames public anger after Ithome.",
+    "That the early recall by Pericles' decree is established fact.",
+    "That ostracism ended his career.",
+    "That the incest story is a known fact: it is hostile gossip, on a sherd and in comedy."
+  ],
+  "influence_or_parallel": "Compare the recall of 481/0: again exiles were wanted back when an invasion was feared. Compare also Themistocles, who was convicted of treason while in exile and never came back.",
+  "ancient_vs_modern_terms": "Philolakon: lover of Sparta. Misodemos: hater of the people. Proxenos: a citizen who looked after another state's interests at home, an open and respectable role that Cimon claimed for Sparta. None of these meant 'traitor' by itself.",
+  "link_to_central_question": "The best case for ostracism as a safety valve. A trial on a capital charge failed in 463; two years later a vote removed him for a time, with no death, no confiscation and a way back. It also shows the weapon: his rivals campaigned for it and gained from it. The disputed recall matters because, if true, the same men who gained by his exile could undo it.",
+  "best_example": "Tanagra, 457: the exiled general arrives in armour to fight for Athens, is refused, and asks his friends to clear his name. They set his armour in their midst and die around it, a hundred of them. Tell it as Plutarch's story, not as record.",
+  "exact_quotes": [
+    {
+      "quote": "Laying hold of a trifling pretext, they ostracised him for ten years.",
+      "source": "Plutarch, Cimon 17.2, tr. Bernadotte Perrin"
+    },
+    {
+      "quote": "They took his armour and set it in the midst of their company, supported one another ardently in the fight, and fell, to the number of one hundred",
+      "source": "Plutarch, Cimon 17.5, tr. Perrin"
+    },
+    {
+      "quote": "The decree which provided for his return was formally proposed by Pericles.",
+      "source": "Plutarch, Cimon 17.6, tr. Perrin"
+    },
+    {
+      "quote": "Even ambition, that master passion, paid deference to the country’s welfare.",
+      "source": "Plutarch, Cimon 17.6, tr. Perrin"
+    },
+    {
+      "quote": "on the charge of being a lover of Sparta and a hater of the people, was ostracized",
+      "source": "Plutarch, Pericles 9.4, tr. Perrin"
+    },
+    {
+      "quote": "Some, however, say that the decree for the restoration of Cimon was not drafted by Pericles until a secret compact had been made between them, through the agency of Elpinicé, Cimon’s sister",
+      "source": "Plutarch, Pericles 10.4, tr. Perrin"
+    },
+    {
+      "quote": "did not the people whom he tended ostracize him in order that they might not hear his voice for ten years?",
+      "source": "Plato, Gorgias 516d, tr. W. R. M. Lamb"
+    },
+    {
+      "quote": "he was summoned back to his country five years after he had been banished from it",
+      "source": "Cornelius Nepos, Cimon 3, tr. J. S. Watson"
+    },
+    {
+      "quote": "they acquitted him by a majority of three votes only on the capital charge, and made him pay fifty talents",
+      "source": "Demosthenes 23.205, tr. A. T. Murray"
+    },
+    {
+      "quote": "They accordingly dismissed them alone of the allies",
+      "source": "Thucydides 1.102, tr. Richard Crawley"
+    },
+    {
+      "quote": "take Elpinice and go away",
+      "source": "Kerameikos 1336, as translated by Barbato, CQ 2021"
+    },
+    {
+      "quote": "Whether or not we believe that Cimon was recalled or served out his ten years, it is tolerably clear that his activities on his return were undertaken in co-operation with Pericles and his faction",
+      "source": "Figueira, GRBS 28 (1987), 304"
+    }
+  ],
+  "urls": [
+    "https://lexundria.com/plut_cim/14-18/prr",
+    "https://lexundria.com/plut_per/9-10/prr",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0178%3Atext%3DGorg.%3Asection%3D516d",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0018%3Aspeech%3D3%3Asection%3D3",
+    "https://www.tertullian.org/fathers/nepos.htm",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0200%3Abook%3D1%3Achapter%3D102",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0200%3Abook%3D1%3Achapter%3D112",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0074%3Aspeech%3D23%3Asection%3D205",
+    "https://www.cambridge.org/core/product/BBCCE4B7D565DE1E93A10F71B8BF17B2/core-reader",
+    "https://grbs.library.duke.edu/article/download/4681/5469",
+    "https://grbs.library.duke.edu/index.php/grbs/article/download/16194/7209/19867",
+    "https://grbs.library.duke.edu/index.php/grbs/article/download/12111/4011/13843",
+    "https://bmcr.brynmawr.edu/2018/2018.09.43/",
+    "https://www.ledonline.it/acme/allegati/Acme-05-III-11-Consogno.pdf",
+    "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/abs/when-was-themistocles-last-in-athens/5E16F7AD12FE27304C431986E4720EF8",
+    "https://www.cambridge.org/core/journals/antichthon/article/practice-of-ostracism-at-athens/3B82787D6C44FAA755F1F14BAF3C483E"
+  ],
+  "access_status": {
+    "Plutarch, Cimon 14-18 (Perrin, Lexundria)": "those chapters read in full",
+    "Plutarch, Pericles 9-10 (Perrin, Lexundria)": "those chapters read in full",
+    "Plato, Gorgias 516d; Andocides 3.3; Demosthenes 23.205; Thucydides 1.102 and 1.112 (Perseus)": "passages read",
+    "Nepos, Cimon (Watson)": "chapter 3 read",
+    "Theopompus F 88": "text not accessed; known through Connor and Figueira",
+    "Figueira 1987": "read in part (passages on Cimon)",
+    "Goushchin 2019": "read in large part",
+    "Connor 1963": "read in part",
+    "Barbato 2021": "read in part",
+    "BMCR 2018.09.43 on Zaccarini, The Lame Hegemony": "read in part",
+    "Consogno 2005": "read nearly in full",
+    "JHS, 'When was Themistocles last in Athens?'": "notes read in part",
+    "Mattingly, Antichthon": "search snippet only (gives 490 sherds of Cimon)",
+    "Zaccarini 2011, 2017, 2018; Forsdyke 2005; Harris 2019; Blamire 1989; Raubitschek 1954/5": "not accessed; cited through others"
+  },
+  "uncertain": [
+    "date",
+    "who_was_excluded",
+    "evidence_type",
+    "source_conflicts",
+    "evidence_of_organisation"
+  ]
+}
