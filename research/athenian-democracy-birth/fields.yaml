@@ -1,0 +1,39 @@
+fields:
+  basic_info:
+    - {name: name, description: "Name of the event, institution, person or debate.", detail_level: brief}
+    - {name: date, description: "Date or range BC, noting any dispute.", detail_level: brief}
+    - {name: place, description: "City or region.", detail_level: brief}
+    - {name: key_people, description: "Main individuals and groups.", detail_level: brief}
+    - {name: geography, description: "Regions involved and how they connect. Say if not relevant.", detail_level: moderate}
+
+  substance:
+    - {name: what_happened, description: "Plain account, no stronger than the sources.", detail_level: detailed}
+    - {name: who_could_attend_and_speak, description: "Who attended, who spoke, and what happened to dissent.", detail_level: moderate}
+    - {name: who_decided, description: "Where the final decision lay.", detail_level: moderate}
+    - {name: role_of_the_people, description: "Initiated, approved, resisted or only listened.", detail_level: moderate}
+    - {name: who_was_excluded, description: "Groups with no voice.", detail_level: brief}
+    - {name: mechanism, description: "The device used (lot, quota, appeal, oath, written law) and the problem it addressed.", detail_level: moderate}
+    - {name: outcome_and_durability, description: "What followed and how long it lasted.", detail_level: moderate}
+
+  evidence:
+    - {name: primary_passages, description: "Ancient texts or inscriptions with exact citations.", detail_level: detailed}
+    - {name: gap_from_events, description: "How long after the events each source was written.", detail_level: brief}
+    - {name: source_conflicts, description: "Where ancient accounts disagree, side by side.", detail_level: moderate}
+    - {name: confidence_level, description: "Secure, probable, disputed or legendary, with the reason.", detail_level: brief}
+
+  debate:
+    - {name: scholarly_positions, description: "Main positions and who holds them.", detail_level: detailed}
+    - {name: common_misconceptions, description: "Popular claims the evidence does not support.", detail_level: moderate}
+    - {name: influence_or_parallel, description: "Proven influence on Athens, possible contact, or only similarity.", detail_level: moderate}
+    - {name: ancient_vs_modern_terms, description: "Greek terms such as stasis, isonomia, isegoria, demokratia, and what they meant then.", detail_level: moderate}
+
+  essay_use:
+    - {name: link_to_central_question, description: "What this adds to the central question in outline.yaml.", detail_level: moderate}
+    - {name: best_example, description: "The most concrete detail or scene.", detail_level: moderate}
+    - {name: exact_quotes, description: "Short verbatim quotes with source, translator and passage.", detail_level: moderate}
+
+  sources:
+    - {name: urls, description: "All sources consulted, primary first.", detail_level: brief}
+    - {name: access_status, description: "For each source: read in full, read in part, abstract only, search snippet or not accessed.", detail_level: moderate}
+
+uncertain: []

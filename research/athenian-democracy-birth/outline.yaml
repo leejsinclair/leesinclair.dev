@@ -1,0 +1,100 @@
+topic: "The birth of Athenian democracy: from the brink of civil war and the choice of Solon to Cleisthenes and the trittyes"
+central_question: >
+  What did it take for Athens to become a democracy? Why did a city on the edge of civil war
+  first trust one man, Solon, and why did a lasting answer need regions mixed together?
+threads:
+  crisis: "What brought Athens to the edge of civil war, and how close it came."
+  assembly: "How far a habit of assembly and open discussion already existed, from Homer onward."
+  one_person: "Why Solon, how he was chosen, and what one man could not fix."
+  geography: "Regional factions, then trittyes joining city, coast and inland."
+open_question: >
+  Does the link hold between Homeric assemblies and Athenian democracy, or is it only a
+  resemblance? Treat this as something to test, not a finding.
+research_date: 2026-12-29
+time_range: "Unlimited"
+
+# Notes marked UNVERIFIED come from model knowledge or search summaries. Open the source before relying on them.
+# Ath. Pol. = the Aristotelian Constitution of the Athenians: https://www.gutenberg.org/cache/epub/26095/pg26095.txt
+items:
+  # A. Crisis
+  - id: attica-before-solon
+    name: "Attica before Solon: aristocratic rule, Cylon and Draco"
+    category: crisis
+    description: "Aristocratic archons, the Areopagus, Cylon's failed coup and Draco's laws. Check whether Cylon was son-in-law of Theagenes, tyrant of Megara. UNVERIFIED."
+  - id: debt-crisis-stasis
+    name: "The debt crisis and the threat of civil war"
+    category: crisis
+    description: "Debt, enslavement, the hektemoroi, and how close stasis really was. Compare Solon's poems, Ath. Pol. 2 and 5, and Plutarch, Solon 13. UNVERIFIED."
+
+  # B. Assembly culture
+  - id: homeric-assemblies
+    name: "Assemblies in Homer and Hesiod"
+    category: assembly
+    description: "PRIORITY. Iliad 1, 2 (Thersites), 9 and 18 (trial on Achilles' shield), Odyssey 2 (Ithaca), Hesiod Theogony 80-93. Who may speak, who decides, and what happens to dissent. Passages not yet opened. UNVERIFIED."
+  - id: greek-assemblies-elsewhere
+    name: "Assemblies elsewhere in Greece: Sparta, Dreros and Chios"
+    category: assembly
+    description: "The Great Rhetra with Tyrtaeus fr. 4, the law from Dreros, and the Chios inscription with its people's council. UNVERIFIED."
+  - id: early-popular-governments
+    name: "Popular governments outside Athens before 508/7, including Megara"
+    category: assembly
+    description: "Robinson, The First Democracies (1997); many cases are only probable or possible. Megara is the neighbour with a debt crisis and a different outcome: creditors made to repay interest (Plutarch, Greek Questions 18). UNVERIFIED."
+  - id: assemblies-beyond-greece
+    name: "Assemblies beyond Greece: Near Eastern and Phoenician parallels"
+    category: assembly
+    description: "Separate proven influence from resemblance. Near Eastern origins are a contested position. UNVERIFIED."
+
+  # C. One person
+  - id: how-solon-was-chosen
+    name: "How Solon was chosen"
+    category: one-person
+    description: "PRIORITY. Ath. Pol. 5: mediator and archon by common consent, prompted by a poem. Plutarch, Solon 14 (https://lexundria.com/plut_sol/14/prr): the rich accepted him as well-to-do, the poor as honest; also Phanias' hostile version, with secret promises to both sides. Add the Salamis story."
+  - id: why-one-person
+    name: "Why one person: lawgivers, mediators and tyrants"
+    category: one-person
+    description: "Solon refusing tyranny (Plutarch, Solon 14), Pittacus of Mytilene, Demonax at Cyrene (Herodotus 4.161: https://lexundria.com/hdt/4.161/mcly) and the Parians at Miletus (Herodotus 5.29: https://lexundria.com/hdt/5.29/mcly)."
+  - id: solons-reforms
+    name: "What Solon changed"
+    category: one-person
+    description: "Debt relief, property classes, appeal to the people, the disputed Council of 400 and the disputed neutrality law (Ath. Pol. 8). Include the dispute over dating. UNVERIFIED."
+  - id: after-solon
+    name: "After Solon: the settlement breaks down"
+    category: one-person
+    description: "Years without an archon, Damasias expelled by force, and a compromise board of ten archons (Ath. Pol. 13)."
+
+  # D. Geography
+  - id: plain-coast-hill-peisistratus
+    name: "Plain, Coast and Hill, and the Peisistratid tyranny"
+    category: geography
+    description: "Sources conflict on timing: Plutarch, Solon 13 puts the factions before Solon's appointment, Ath. Pol. 13 after his departure. Follow through the tyranny (Ath. Pol. 16) to its fall."
+  - id: how-united-was-attica
+    name: "How united was Attica before 508/7?"
+    category: geography
+    description: "Anderson, The Athenian Experiment, argues integration came quickly through Cleisthenes; the BMCR reviewer finds this overstated: https://bmcr.brynmawr.edu/?p=24119"
+  - id: cleisthenes-trittyes
+    name: "Cleisthenes and the trittyes"
+    category: geography
+    description: "PRIORITY. Ath. Pol. 21 and Herodotus 5.66-78. Thirty groups of demes: ten city, ten coast, ten inland, one of each per tribe, assigned by lot. The four old tribes already had twelve trittyes. Purpose disputed: mixing, military mustering or family advantage. Stanton (1994): https://publications.dainst.org/journals/chiron/article/download/1066/5433"
+  - id: first-test-of-system
+    name: "The first test: Council of 500, ostracism and the victories of about 506"
+    category: geography
+    description: "Did the mixed tribes work? Herodotus 5.78 on freedom and military success; Ath. Pol. 22 on ostracism."
+
+  # E. How we know, and what counts as democracy
+  - id: when-did-democracy-begin
+    name: "When did democracy begin: Solon, Cleisthenes or Ephialtes?"
+    category: interpretation
+    description: "Raaflaub, Ober and Wallace, Origins of Democracy in Ancient Greece (2007). Review: https://bmcr.brynmawr.edu/?p=25321. Include when the word demokratia appears."
+  - id: evidence-problem
+    name: "The evidence problem: Solon's poems, Aristotle and Plutarch"
+    category: interpretation
+    description: "What the poems themselves support, and what rests on writers centuries later. UNVERIFIED."
+
+held_back:
+  - "Where Athenians met: older agora, classical Agora, Pnyx"
+  - "Hoplites and political voice, including van Wees's challenge"
+
+execution:
+  batch_size: 4
+  items_per_agent: 2
+  output_dir: ./research/athenian-democracy-birth/results

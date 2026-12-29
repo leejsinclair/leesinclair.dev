@@ -1,0 +1,64 @@
+{
+  "name": "After Solon: the settlement breaks down",
+  "date": "About 590 to 579 BC. Usual reconstruction: no archon in 590/89 and again in 586/5; Damasias in office 582/1, 581/0 and two months of 580/79; the ten archons for the rest of 580/79, or in 579/8 (Figueira). The years depend on how Ath. Pol. 13's intervals are counted, and some scholars shift them by a year.",
+  "place": "Athens.",
+  "key_people": "Damasias; the ten archons (five Eupatridae, three Agroeci, two Demiurgi). Later faction leaders: Lycurgus, Megacles, Peisistratus. Solon was abroad for much of the time, according to the tradition.",
+  "geography": "The board of ten was divided by social group, not region. Ath. Pol. 13 then describes three regional parties: Shore, Plain and Highlands. Figueira argues that the board represented only groups in and around the city and ignored the other regional parties, which helps explain why it did not last. That is his inference, not something an ancient source says.",
+  "what_happened": "Ath. Pol. 13 is the main account and it is brief. After Solon left there were four quiet years. In the fifth the Athenians could not elect an archon because of their divisions, and the same happened again after a similar interval. After another such interval Damasias was elected. He held on for two years and two months until he was driven out by force. The Athenians then agreed, as a compromise, to choose ten archons: five Eupatridae, three Agroeci and two Demiurgi, who governed for the year after Damasias. The author adds that Athens stayed in constant internal disorder. Some had been ruined by the cancellation of debts, some disliked the new constitution, and some were driven by personal rivalry.",
+  "who_could_attend_and_speak": "[uncertain] No source describes the meetings where elections failed or where the ten were agreed. Figueira thinks the wording of Ath. Pol. 13 ('it was agreed') suggests a decision of the assembly; Gernet found the phrase vague.",
+  "who_decided": "[uncertain] The archonship was filled by some form of election, but the procedure is disputed. Damasias was removed by force, and the source does not say by whom. The board of ten came from an agreement among Athenians; its exact authority is not recorded.",
+  "role_of_the_people": "Not described directly. Ath. Pol. 13 speaks of the Athenians collectively, and the inclusion of farmers and craftsmen in the board suggests that non-aristocrats had to be taken into account. How much ordinary people drove events is unknown.",
+  "who_was_excluded": "Women and slaves, as background. Landless labourers are not mentioned among the ten. Figueira argues the followers of the Shore and Highland parties were left out.",
+  "mechanism": "A quota. Splitting the top office ten ways, five places to the Eupatridae and five to the other two groups, meant no single man held it and the aristocrats could not outvote the rest. It addressed the problem the author names: the archon had the greatest power, so every conflict centred on that post. This is the nearest thing before Cleisthenes to a built-in sharing of power between groups, but it shared out one office and did not reorganise the citizen body.",
+  "outcome_and_durability": "The board lasted one year as far as the source tells us, and nothing is said about how it ended. Single archons evidently returned. Disorder continued, regional parties formed or re-emerged, and Peisistratus seized power in the archonship of Comeas (561/0), which Ath. Pol. 14 places 31 years after Solon's legislation.",
+  "primary_passages": [
+    "Ath. Pol. 13.1-2: the failed elections, Damasias and the ten archons (tr. Kenyon). Read in full.",
+    "Ath. Pol. 13.3-5: causes of discontent and the three parties. Read in full.",
+    "Ath. Pol. 14.1: Peisistratus' bodyguard and seizure of the Acropolis.",
+    "Plutarch, Solon 29: quarrels and parties after Solon left. It does not mention the missing archons, Damasias or the ten.",
+    "Marmor Parium (FGrHist 239 A 38): dates a Delphic event by 'Damasias the Second', which Cadoux and Figueira take to mean the younger Damasias, not his second year. Cited through Figueira.",
+    "Berlin papyrus of the Ath. Pol.: has 'apoikoi' where the London papyrus has 'agroikoi'. Cited through Figueira."
+  ],
+  "gap_from_events": "The Ath. Pol. was written about 250 years later, in the 320s BC or slightly before. Its information on this episode probably goes back to a note on the official list of archons, through the local historians of Athens (Figueira). Plutarch wrote about 700 years later.",
+  "source_conflicts": "(1) Ath. Pol. 13 has two years without an archon, Damasias and the ten; Plutarch, Solon 29 has only party quarrels after Solon's departure. (2) Parties: Ath. Pol. 13 describes them after Solon; Plutarch describes them both before his appointment (Solon 13) and after his departure (Solon 29). (3) Within Ath. Pol. 13 itself, conflict is between social groups in the board of ten but between regions a few lines later. (4) Constitution: Solon's classes were based on wealth, yet the ten were chosen by status or occupation. (5) Damasias' year: the sources point to both 582/1 and 580/79; Flament argues both are right because his name stood in the archon list for all three years.",
+  "confidence_level": "The failed elections, Damasias and his removal are probable, since they likely rest on the archon list. The exact years are disputed. The board of ten is more contested: some scholars think later theory has coloured it. The motives of those involved are unknown.",
+  "scholarly_positions": [
+    "Figueira (1984): the ten were real, a short-lived scheme by self-styled Eupatrids hostile to Solon's wealth classes. He sees Damasias as a populist or reformist figure. He also notes crises every four years and links them to the Panathenaia.",
+    "Wade-Gery: Damasias stood for a Eupatrid reaction against Solon's reforms (reported by Figueira, who disagrees).",
+    "Gernet (1938): the ten archons were invented by a late 5th-century theorist of the type of Critias (reported by Figueira). Levi, and Day and Chambers, also saw later theorising in the story.",
+    "Cavaignac, revived by Rhodes: the report may garble a rule about the shortlist of candidates for the archonship. Figueira argues against this.",
+    "Length of the board: the usual view is that the ten filled the last ten months of Damasias' third year, and Cadoux has each hold office for a month. Figueira rejects this and gives them the full following year, 579/8.",
+    "Chronology: Hammond, Cadoux, Jacoby and Hignett place the first year without an archon in 590/89 (as listed by Figueira). Others, noted by Cadoux, count three years instead of four.",
+    "Hignett used the difficulty of fitting this turmoil soon after Solon as a reason to date Solon's laws later. Figueira thinks his own reading removes much of the difficulty.",
+    "Valdes Guia (2025) suggests the four-year rhythm may be tied to election of the Solonian Council every four years (abstract only)."
+  ],
+  "common_misconceptions": "(1) 'Solon's reforms brought peace.' They brought about four quiet years. (2) 'Anarchia means lawless chaos.' Here it means a year with no archon. (3) 'Damasias was a tyrant.' Ath. Pol. 13 never calls him one; it says he was elected and then removed by force. (4) 'The ten archons were the usual college.' The normal number was nine, and this board was a one-off replacement for the chief archon. (5) 'The ten represented Attica's three regions.' They were drawn from three social groups.",
+  "influence_or_parallel": "No proven influence on Cleisthenes. The resemblance is that both answered rivalry by fixing shares for different groups. The difference is that the board of ten kept the groups separate and labelled, while Cleisthenes' tribes combined people from city, coast and inland. Figueira compares collective offices elsewhere in Greece, such as the ephors at Sparta and the damiourgoi at Argos, as parallels only.",
+  "ancient_vs_modern_terms": "Anarchia: literally 'no archon', a year with the office vacant; not modern anarchy. Stasis: factional strife. Archon: the chief magistrate, who gave his name to the year. Eupatridae: 'of good fathers', the aristocrats; whether they were a closed legal class is disputed. Agroeci (agroikoi): country people or farmers; Figueira hears an insult, 'boors'. Demiurgi (demiourgoi): craftsmen, or those who work for the public.",
+  "link_to_central_question": "This is the clearest evidence that one man's settlement was not enough. Solon changed the laws but left one powerful annual office to fight over, and rivals fought over it within five years. The board of ten shows Athenians trying to solve rivalry by sharing office between groups. It did not end the conflict. The reform that lasted longer, Cleisthenes', mixed the groups instead of only dividing the posts between them.",
+  "best_example": "In the fifth year after Solon the Athenians could not agree on a chief magistrate at all. Later one was elected, stayed for two years and two months, and had to be thrown out by force. His replacement was a committee of ten: five aristocrats, three farmers and two craftsmen (Ath. Pol. 13).",
+  "exact_quotes": [
+    "\"After his retirement the city was still torn by divisions.\" (Ath. Pol. 13, trans. Kenyon)",
+    "\"in the fifth year after Solon's government they were unable to elect an Archon on account of their dissensions\" (Ath. Pol. 13, trans. Kenyon)",
+    "\"he governed for two years and two months, until he was forcibly expelled from his office\" (Ath. Pol. 13, trans. Kenyon)",
+    "\"it was agreed, as a compromise, to elect ten Archons, five from the Eupatridae, three from the Agroeci, and two from the Demiurgi\" (Ath. Pol. 13, trans. Kenyon)",
+    "\"it is always in connexion with this office that conflicts are seen to arise\" (Ath. Pol. 13, trans. Kenyon)",
+    "\"though the city still used the new laws, yet all looked for and desired a change of government\" (Plutarch, Solon 29, Dryden-Clough translation)"
+  ],
+  "urls": [
+    "https://www.gutenberg.org/cache/epub/26095/pg26095.txt",
+    "https://www.gutenberg.org/cache/epub/674/pg674.txt",
+    "https://www.ascsa.edu.gr/uploads/media/hesperia/148022.pdf",
+    "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/athenian-archons-from-kreon-to-hypsichides/9CC803CFADF59734EB7A7B6AD55F68C8",
+    "https://isidore.science/document/20.500.13089/d765",
+    "https://docta.ucm.es/entities/publication/1f6f3a8f-368d-44d0-8e25-006e669372cd/full",
+    "https://repository.upenn.edu/server/api/core/bitstreams/7a32f177-2399-470e-a0d4-21c9e9bb7d9c/content",
+    "https://ojs.unito.it/index.php/historika/article/download/568/447",
+    "https://www.csun.edu/~hcfll004/AthPol.html"
+  ],
+  "access_status": "Primary: Ath. Pol. 13 read in full and 14 in part (Kenyon); Plutarch, Solon 29 read in part (Dryden-Clough). Marmor Parium not opened, cited through Figueira. Modern: Figueira (Hesperia 1984) read in part, including the constitutional, chronological and concluding sections and the start of the appendix. Cadoux 1948: footnotes only, through a page summary. Flament 2017: search summary of the abstract only, page did not load. Valdes Guia 2025: abstract only. Bartzoka and Sagstetter read in part. CSUN chronology table read in full. Wade-Gery, Gernet, Cavaignac, Rhodes, Levi, Day and Chambers, Hignett and Hammond: not opened, cited through Figueira.",
+  "uncertain": [
+    "who_could_attend_and_speak",
+    "who_decided"
+  ]
+}
