@@ -1,6 +1,6 @@
 ---
 title: "Nobody Gave Up Power in Athens"
-date: 2026-12-29
+date: 2026-12-30
 athensTimeline: { from: 594, to: 403 }
 dek: "Each step towards democracy cost the great families of Athens something, and I found no sign that they agreed to it as a class. Nobles brought ordinary people into their quarrels to beat each other, and then could not send them home."
 tldr:
