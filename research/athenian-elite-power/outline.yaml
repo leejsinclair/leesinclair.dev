@@ -1,0 +1,77 @@
+topic: "Why Athens' powerful families gave up power on the way to democracy, from Solon to about 450 BC"
+
+central_question: >
+  Each step took power from the powerful, and they would not have wanted that. So what forced,
+  persuaded or tempted them, and how much did they really lose?
+
+angle: >
+  Third Athens piece. The first two cover what changed and how ostracism worked; this asks why the
+  losers let it happen. Treat "they would not do this willingly" as a claim to test. Rival answers:
+  forced, tempted, miscalculated, or little lost. Do not re-tell the earlier essays.
+
+time_range: "Unlimited"
+research_date: 2026-12-29
+
+caveats_to_test:
+  - "Item descriptions come from a preliminary search. Open the source before using any claim or number."
+  - "Motive is the weakest part of the evidence. Say who states it, or that it is inferred."
+  - "'The powerful' did not act as one. Name the family or faction."
+  - "Read modern works directly where possible. Where only a review or abstract was read, say so."
+  - "Reuse research/athenian-democracy-birth/report.md and research/athenian-ostracism/report.md; do not repeat them."
+
+items:
+  # Round 1
+  - name: "What the Eupatrids held before Solon"
+    category: "Starting point"
+    description: "Offices, Areopagus, cults, law and land. Whether they were a closed caste at all is disputed. Include why Cylon's coup and Draco's law might make families want limits on feuding."
+  - name: "Solon's bargain"
+    category: "Steps"
+    description: "Fear of revolt or tyranny, and what each side kept. Solon's own poems first."
+  - name: "Office by wealth, not birth"
+    category: "Steps"
+    description: "Who actually got in under the property classes. Include the zeugitae becoming eligible for the archonship in 457/6 (Ath. Pol. 26) as a check on how long the richest kept it."
+  - name: "Failed resistance after Solon"
+    category: "Steps"
+    description: "Years without an archon, Damasias, and the board of ten (Ath. Pol. 13)."
+  - name: "The tyranny and the great families"
+    category: "Steps"
+    description: "How Peisistratus and his sons weakened or co-opted them. Include the archon-list fragment (Agora I 4120, partly restored) and families who left, such as Miltiades to the Chersonese (Hdt. 6.35)."
+  - name: "The Alcmaeonids and the fall of the tyranny"
+    category: "Steps"
+    description: "Exile, Delphi, Sparta and 510 BC. Test the claim of constant exile against the archon list."
+  - name: "Cleisthenes against Isagoras"
+    category: "Steps"
+    description: "Losing, then turning to the people (Hdt. 5.66, 5.69; Ath. Pol. 20). The text of 5.69 is uncertain here; quote with care."
+  - name: "The rising of 508/7"
+    category: "Steps"
+    description: "The Council resists, 700 families are expelled, Cleomenes is besieged. Did people or leaders drive it?"
+  # Round 2
+  - name: "Tribes, trittyes and the Council of 500"
+    category: "Steps"
+    description: "50 councillors came from each TRIBE, not each trittys. Which local power was broken, and what was left alone (clans, phratries, priesthoods)."
+  - name: "Who counted as a citizen, 510 to 451 BC"
+    category: "Steps"
+    description: "Roll revision after the tyranny (Ath. Pol. 13), Cleisthenes' enfranchisement (Ath. Pol. 20-21; Aristotle, Politics 1275b), and Pericles' law of 451/0 and its disputed motive."
+  - name: "The 480s to 450s"
+    category: "Steps"
+    description: "Archons by lot, the navy, Ephialtes against the Areopagus, and his murder. Mention ostracism only as a safer way to lose, reusing research/athenian-ostracism/report.md."
+  - name: "Who paid for it"
+    category: "Testing the answer"
+    description: "506 BC victory, ransoms and 4,000 allotments on Chalcidian land (Hdt. 5.77); Cimon's private generosity against Pericles' jury pay (Ath. Pol. 27). Did conquest and public money spare the Athenian rich? That link is a hypothesis."
+  - name: "What the elite kept"
+    category: "Testing the answer"
+    description: "Wealth, priesthoods, generalships, public speaking and liturgies. Include curbs on display such as funeral rules."
+  - name: "Those who never accepted it"
+    category: "Testing the answer"
+    description: "The plot of 457, the Old Oligarch, and the coups of 411 and 404. End briefly with the amnesty of 403."
+  - name: "Modern explanations"
+    category: "Testing the answer"
+    description: "Ober (popular revolution), Forsdyke (exile), Acemoglu and Robinson (threat of revolution), Lyttkens (elite rivalry with unforeseen results), Fleck and Hanssen, Simonton, and critics such as Anderson."
+  - name: "Cities where elites did not yield"
+    category: "Comparison"
+    description: "Sparta, Corinth and Megara. What differed from Athens?"
+
+execution:
+  batch_size: 4
+  items_per_agent: 2
+  output_dir: ./research/athenian-elite-power/results
