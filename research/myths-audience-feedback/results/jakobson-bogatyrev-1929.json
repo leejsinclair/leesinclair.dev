@@ -1,0 +1,49 @@
+{
+  "name": "Folklore as a Special Form of Creation (often cited as '... of Creativity'); German original 'Die Folklore als eine besondere Form des Schaffens'",
+  "author": "Petr Bogatyrev and Roman Jakobson. English translation by John M. O'Hara, introduction by Felix J. Oinas.",
+  "date": "1929 (German, Donum Natalicium Schrijnen, pp. 900-913). Translation read: Folklore Forum 13(1), 1980, pp. 1-21. No fieldwork reported.",
+  "place": "General theory. Examples are mostly Russian, plus a French poet (Lautreamont) and the Vedic hymns.",
+  "evidence_type": "Theory, argued by analogy with Saussure's langue and parole. Not a field study.",
+  "transmission_medium": "Oral, defined by contrast with written literature. One mixed case: Pushkin's poem 'The Hussar' taken into folk theatre.",
+  "claim_addressed": "B mainly. Some bearing on A and on the restaging half of C.",
+  "direction": "A: supports in part (only forms useful to the community last), without showing a tale mirroring a society. B: supports in theory, as selection by a community, not as live reaction. C: mixed; it treats folk performance and authored literature as different in kind.",
+  "what_the_source_says": "Checked against the full translation. The outline note is right but weaker than the text. The authors say an item does not merely survive through acceptance: it only begins to exist as folklore once the community adopts it, and only in the aspects adopted (pp. 4-5). A rejected oral work vanishes unless a collector happens to write it down, whereas a rejected book can be rediscovered. Rejection can also be partial: single traits or motifs may be dropped, so the environment 'prunes' the work (p. 5). They call this the 'preventive censure' of the community and make it a basic principle of folklore research (p. 7). Individuals do innovate, but their innovations count only when they fit the community's demands (p. 9). Where tellers and listeners are separate groups, the censure is more independent of the consumer (pp. 19-20). Where a priesthood guards a fixed canon, as with the Vedic hymns, creative censure stops altogether (p. 20). They do not document any audience rejecting or altering a particular tale.",
+  "key_figures": "None. The essay gives no counts, samples or measurements.",
+  "what_changed": "In principle anything the community dislikes: whole works, single motifs, features of form, or the order of telling. Its hypothetical examples are a community wanting the outcome told first, and one that dislikes descriptions of nature (p. 6). In the Pushkin case, some folk-theatre variants keep only a plot outline with jests added (pp. 13-15).",
+  "what_stayed_fixed": "The shared work as a set of norms (the counterpart of langue), which each performer realises differently. Forms that keep a function for the community are retained.",
+  "who_drove_the_change": "Individuals supply variations; the community decides which last. The authors say the folk poet has no wish to change the environment and that conflict with the censure is fruitless (p. 11).",
+  "feedback_type": "Selective retelling (adoption or non-adoption), and anticipated demand. Live reaction in the room is not discussed as a mechanism.",
+  "observed_or_inferred": "Inferred. The central examples are thought experiments or analogies from linguistics.",
+  "timescale_of_change": "Between tellings and across generations.",
+  "persistence": "Lasting change is what the theory is about: only accepted features carry on. But it is asserted, with no tale traced from an audience's rejection to a later version.",
+  "teller_status": "Mostly amateurs who are also listeners, with professional exceptions such as the kaliki perekhozhie, wandering beggars who performed religious poetry for a living (p. 19).",
+  "comparison_available": "None systematic. One loose comparison: Pushkin's 'The Hussar' and its variants in the folk play 'Tsar Maximilian'.",
+  "collection_context": "Not applicable, as no collection is reported. The authors do warn that a transcription 'inevitably distorts' a folklore work by moving it into another category (p. 17).",
+  "criticisms_and_limits": "(1) No case evidence is offered. (2) Their own exceptions limit the claim: professional performers and guarded canons. (3) Albert Lord, in The Singer of Tales (note 7 to chapter 1, pp. 279-280), calls the paper important and its use of Saussure interesting, but says his own view differs somewhat, stresses the performer's creative role, and suggests oral epic may be neither langue nor parole. (4) The Soviet folklorist Yuri Sokolov argued in 1931 against separating folklore from literary study, as reported by Lurie (2024); Sokolov's article was not opened. (5) Oinas's introduction says Soviet folklorists generally favoured treating folklore and literature as the same kind of thing. No published criticism aimed specifically at 'preventive censure' was found in a limited search.",
+  "competing_explanations": "Features may drop out through forgetting, or because one performer dislikes them, or because a performer never passes them on. All would look the same as community rejection in the surviving record. This is our inference; the essay does not test these alternatives.",
+  "best_example": "Lautreamont. His poetry was ignored in his lifetime and he died at twenty-four, yet the surrealists later made him a master because the books still existed. Had he been an oral poet, the authors say, his work would have disappeared at his death without a trace (p. 5). A neat way to explain why a listener has power over a tale that a reader lacks over a book.",
+  "exact_quotes": [
+    "'An item of folklore per se begins its existence only after it has been adopted by a given community, and only in those of its aspects which the community has accepted.' (Jakobson and Bogatyrev, trans. O'Hara, pp. 4-5)",
+    "'In these instances the environment prunes the created work to its own taste.' (p. 5)",
+    "'In folklore research the preventive censure of the community must be kept in mind constantly as a fundamental principle.' (p. 7)",
+    "'the existence of a work of folklore requires a group to accept and sanction it for its continuation.' (p. 7)",
+    "Note: quotes are cleaned of OCR spacing errors. The translation says 'censure'; the Russian text has 'predvaritel'naia tsenzura', which is closer to 'preliminary censorship'."
+  ],
+  "theatre_analogy_type": "Neither fits well. The process is selection across many tellings, not adjustment within a run. The Pushkin case, a literary poem reworked by folk actors for another public, resembles restaging. Their economic comparison (literature as 'market production', folklore as 'production on demand', p. 11) is a better analogy for claim B.",
+  "overlap_with_existing_essays": "No essay in src/content/essays covers this text or idea. Slight thematic contact with beowulf-and-gilgamesh.md, which suggests audiences preserved those epics for a reason.",
+  "urls": [
+    "https://scholarworks.iu.edu/dspace/items/49ae89e1-da8d-416e-b4a5-59e698803cee",
+    "https://folklore.elpub.ru/jour/article/download/306/274",
+    "https://folklore.elpub.ru/jour/article/download/307/275",
+    "https://chs.harvard.edu/book/the-singer-of-tales-3rd-edition/"
+  ],
+  "access_status": {
+    "https://scholarworks.iu.edu/dspace/items/49ae89e1-da8d-416e-b4a5-59e698803cee": "Read in full (O'Hara translation PDF from this record; OCR text, 21 pages)",
+    "https://folklore.elpub.ru/jour/article/download/306/274": "Russian authorial text, edited by M. Lurie, 2024. Searched only, to confirm the wording on censorship",
+    "https://folklore.elpub.ru/jour/article/download/307/275": "Lurie's 2024 article in Russian. English abstract and the passages on the Soviet reception read; not read in full",
+    "https://chs.harvard.edu/book/the-singer-of-tales-3rd-edition/": "Lord's note on the paper read in full (see parry-lord.json)",
+    "German original, 1929": "Not accessed",
+    "Sokolov 1931": "Not accessed; reported through Lurie"
+  },
+  "uncertain": []
+}

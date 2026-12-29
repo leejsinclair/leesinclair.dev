@@ -1,0 +1,47 @@
+{
+  "name": "The Singer of Tales (the Parry-Lord study of oral epic)",
+  "author": "Albert B. Lord, building on fieldwork begun by Milman Parry",
+  "date": "Published 1960; third edition 2019 (David Elmer, ed.) read here. Parry recorded in 1933-35, with Lord assisting from 1934; then Lord's re-recordings in 1950-51.",
+  "place": "Yugoslavia, chiefly Bosnia, Herzegovina and the Novi Pazar and Bijelo Polje districts. A brief Bulgarian check in 1958.",
+  "evidence_type": "Fieldwork, with comparison of recorded texts and some staged experiments",
+  "transmission_medium": "Oral (sung epic), with some texts taken by dictation and some songs learned from printed songbooks",
+  "claim_addressed": "B mainly. Some evidence for A and C.",
+  "direction": "A: mixed; one singer dropped a mosque scene, possibly for political reasons, yet the basic story held. B: mixed; audiences affect length, ornament and sometimes which side wins, but Lord says straying singers are corrected by the tradition, not by listeners. C: supports the live-adjustment half within a performance; does not show a run-like build-up from audience notes.",
+  "what_the_source_says": "Verified: Lord says oral epic is composed 'not for but in performance' (p. 13). On audiences he makes three claims. First, length: listeners in homes and coffee houses come and go, so the singer lengthens the song for keen listeners, shortens it for restless ones, or never finishes; 'the length of the song depends upon the audience' (pp. 16-17). Ornament also depends on audience demand once a singer is trained (p. 25). Second, content in some cases: the blind beggar Stjepan Majstorovic chose songs to suit his company, and for Muslim listeners sang his own songs so that the Muslims won (p. 19). Third, a limit: when a singer strays too far on an essential theme he is brought back 'not by the audience but by the songs and singers of the tradition itself' (p. 118). Lord's summary of how songs change between singers and over time stresses conservatism: the basic story is carefully preserved (p. 123). His list of change types there names no audience cause.",
+  "key_figures": "Tempo: 10 to 20 ten-syllable lines a minute (p. 17). Avdo Medjedovic re-sang Mumin Vlahovljak's song at 6,313 lines against 2,294 (p. 103); one theme grew from 176 lines to 558 (p. 79). Sulejman Fortic, same song: 875 lines in 1934, 812 in 1950 (p. 118; Lord then calls the later version '1951', an inconsistency in the book). Halil Bajgoric, same song: 464 lines in 1935, 209 in 1950, when he was in a hurry (p. 116). Muslim singers often claimed 30 songs, one per night of Ramazan (p. 15). None of these figures measures an audience effect.",
+  "what_changed": "Length, ornament and completeness, tied by Lord to audiences. Choice of song and which side wins, in the Majstorovic case. Between singers and over years: details, order, added or omitted material, swapped themes, and endings, which vary most. Lord partly links unstable endings to interrupted performances, since the end is sung less often (p. 17).",
+  "what_stayed_fixed": "The basic story and its essential themes. Wording was never fixed. Djemo Zogic's song was 'remarkably close' to the earlier version seventeen years later, though hardly word for word (p. 28).",
+  "who_drove_the_change": "Mostly the singer, working with inherited formulas and themes. The live audience for length. Paying listeners for Majstorovic. Possibly the political climate for Fortic, who left out a mosque scene, 'possibly because' he was president of the local National Front (p. 118). Other singers' versions for correction.",
+  "feedback_type": "Live reaction (length), anticipated reaction and payment (Majstorovic), possible self-censorship (Fortic)",
+  "observed_or_inferred": "Mixed. The restless coffee-house audience is described as a general pattern from fieldwork, not as a measured case. Majstorovic is reported in an account based on a recorded interview. Lord's reason for Fortic's cut is a stated guess.",
+  "timescale_of_change": "Within a telling (length); between tellings (song choice, winners); 15 to 17 years (re-recordings)",
+  "persistence": "Not shown for audience-driven change. No case follows a listener's reaction into later versions. The nearest claim is general: audiences and their setting affected the length of earlier singers' songs and will affect the young singer's (p. 26). Fortic's omission is known from one later recording, so its survival is unknown. His earlier odd ending disappeared, which Lord credits to hearing other singers, not to listeners (p. 118).",
+  "teller_status": "Mostly non-professionals: farmers, a waiter, a coffee-house keeper. Semi-professionals during Ramazan. Only beggars lived entirely by singing.",
+  "comparison_available": "Same singer at intervals up to about 17 years; one singer learning from another. No controlled comparison of one singer with two different audiences.",
+  "collection_context": "Recorded by Parry, Lord and their assistant Nikola Vujnovic, himself a singer. Many texts were sung for the recording machine or dictated, often for payment, not before an ordinary crowd. The introduction to the second edition raises the effect of arranging and paying for performances, and quotes Parry saying that wearied singers give a shortened, 'worthless' version. So the recorded texts are weak evidence on normal audience effects, and the collector was an audience too. Avdo's great expansion was made for collectors he knew valued him highly (p. 78).",
+  "criticisms_and_limits": "Ruth Finnegan (Oral Poetry, chapter 3) credits Lord with showing each performance as unique, but argues that composition in performance does not cover all oral poetry. Somali poetry, for example, separates composing from performing and relies on memorisation. She also rejects formulaic style as proof of oral composition, citing Benson on written Old English texts. Lord's own limits: dictation and recording conditions affect length, and he gives no counts for audience effects.",
+  "competing_explanations": "Lord offers several himself: the singer's skill and training, time available, lack of practice with a song, fatigue, hearing other singers' versions, and themes that pull towards one another. He denies that ordinary failure to remember a fixed text is the cause, because there is no fixed text (p. 120).",
+  "best_example": "Stjepan Majstorovic, a blind beggar in Bihac, fifty-five in 1935. Among Muslims he sang Muslim songs, or his own songs 'in such a way that the Moslems won the battles'. Among Serbs, whose company he preferred, he sang theirs. If he failed to please, he expected no reward (p. 19). Pair it with Lord's caution that listeners do not police the essential story. Note that Lord did not rate him a skilled singer.",
+  "exact_quotes": [
+    "'An oral poem is not composed for but in performance.' (Lord, p. 13)",
+    "'the essential element of the occasion of singing that influences the form of the poetry is the variability and instability of the audience.' (Lord, p. 16)",
+    "'one can say that the length of the song depends upon the audience.' (Lord, p. 17; he first sets aside the singer's talent)",
+    "'Thus when he was with Turks he sang Moslem songs, or his own songs in such a way that the Moslems won the battles.' (Lord on Majstorovic, p. 19)",
+    "'he is brought back into line, not by the audience but by the songs and singers of the tradition itself.' (Lord, p. 118)",
+    "'The basic story is carefully preserved.' (Lord, p. 123)",
+    "Note: page numbers follow the page markers in the online edition, read as marking the end of each page."
+  ],
+  "theatre_analogy_type": "Adjusting during a run, in part. The singer reads the room as an actor does, but he also composes the text as he goes, so the freedom is greater. Lord shows adjustment on the night, not a version refined over a run by audience response. Fortic's missing mosque scene is closer to restaging for a new era, though the reason is Lord's guess.",
+  "overlap_with_existing_essays": "No essay discusses Parry, Lord or live audiences. Nearby: the-chair-of-memory.md (Homer's singer and the Muses) and gilgamesh.md (mentions earlier oral tradition).",
+  "urls": [
+    "https://chs.harvard.edu/book/the-singer-of-tales-3rd-edition/",
+    "https://chs.harvard.edu/read/the-singer-of-tales-3rd-edition/",
+    "https://books.openbookpublishers.com/10.11647/obp.0428.03.pdf"
+  ],
+  "access_status": {
+    "https://chs.harvard.edu/book/the-singer-of-tales-3rd-edition/": "Third edition, opened in full through the Center for Hellenic Studies' online reader. Every audience mention searched; the passages cited, including those on performance, learning and song transmission (chapters 2, 4 and 5), read directly. Not read cover to cover",
+    "https://books.openbookpublishers.com/10.11647/obp.0428.03.pdf": "Finnegan, Oral Poetry (2025 edition), chapter 3. Passages on Lord and on audiences read; not read in full",
+    "Parry Collection recordings and interviews": "Not accessed; reported through Lord"
+  },
+  "uncertain": []
+}

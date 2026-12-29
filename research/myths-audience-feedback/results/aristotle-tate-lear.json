@@ -1,0 +1,53 @@
+{
+  "name": "Aristotle, Poetics 13, and Nahum Tate's happy-ending King Lear",
+  "author": "Aristotle; Nahum Tate, adapting Shakespeare. Later figures: Samuel Johnson (critic), Edmund Kean and William Charles Macready (actors).",
+  "date": "Poetics: 4th century BC [uncertain: no exact date checked]. Tate's Lear: printed 1681. Johnson's note: 1765 edition of Shakespeare. Kean restored the tragic ending on 10 February 1823. Macready dropped Tate in 1838.",
+  "place": "Athens (Aristotle); London (Tate and the later stagings)",
+  "evidence_type": "Theory (Aristotle); textual comparison and stage history (Lear), with first-person testimony from Tate and Johnson",
+  "transmission_medium": "Stage and print. Not evidence about oral tellers.",
+  "claim_addressed": "B (audience mechanism) and C (theatre analogy). A only weakly.",
+  "direction": "B: mixed. Aristotle asserts that poets follow audience wishes. The Lear record shows an audience keeping a changed ending in place, but Tate gives other reasons for making the change. C: supports the restaging half of the analogy. A: little direct evidence.",
+  "what_the_source_says": "Aristotle ranks second the plot in which the good end well and the bad end badly. He says some people rank it first only because audiences are weak, and that poets write what their public wishes. He treats this as a fault: the pleasure belongs to comedy. He names no poet who altered a play after a bad reception. In the same chapter he says plays that end unhappily are, when well worked out, the most tragic in performance, so he is not saying audiences reject them. Tate's 1681 dedication explains his happy ending differently. A friend advised the revival. Tate added a love story between Edgar and Cordelia to make the plot more regular and probable, and he says that 'necessarily' led him to a happy ending. He was afraid of so bold a change until he found it 'well receiv'd by my Audience'. So the audience approved the change after it was made; Tate does not say it asked for it. Johnson later argued that 'the public has decided' for Tate's ending. Kean put the tragic ending back in 1823, played it only a few times, and returned to Tate. Macready staged a shortened Shakespeare text without Tate in 1838, with success.",
+  "key_figures": "Tate's version held the English stage, in whole or part, from 1681 to 1838: 157 years. Kean's tragic ending: 'a few nights' in an account printed in 1835; Wikipedia's King Lear article says three performances. Lear was kept off the London stage from about 1810 or 1811 to 1820, during George III's illness.",
+  "what_changed": "Ending: Lear lives and regains the crown, Cordelia lives and is to marry Edgar. Plot: a love story between Edgar and Cordelia is added. Characters: the Fool is cut. Moral: the last line says 'Truth and Vertue shall at last succeed'. Kean in 1823 changed the last act back but left much of Tate in the earlier acts.",
+  "what_stayed_fixed": "The main story of Lear dividing his kingdom and being cast out, the Gloucester plot, and much of Shakespeare's language. Shakespeare's own text stayed in print throughout.",
+  "who_drove_the_change": "The change: Tate, on a friend's advice, for reasons of plot. Keeping it: audiences, actors and managers. Restoring the tragic ending: critics and actors. The Drury Lane playbill of 1823 credits 'men of literary eminence from the time of Addison', not the public.",
+  "feedback_type": "Aristotle: anticipated reaction. Tate: anxiety beforehand, then live approval. Afterwards: selective restaging of the version that drew audiences.",
+  "observed_or_inferred": "Partly observed. Tate reports his audience's approval himself. That audience taste is what kept his version on stage is Johnson's inference, shared by later historians.",
+  "timescale_of_change": "Across revivals and generations. Kean's reversal took place within one short run.",
+  "persistence": "Long but not permanent. Tate's ending lasted about 157 years on stage, then was dropped. It never replaced Shakespeare's printed text, which is why the older ending could be brought back.",
+  "teller_status": "Professional playwright, actors and managers",
+  "comparison_available": "Successive versions of one play: Shakespeare, Tate 1681, Garrick 1756, Kean 1823, Macready 1838",
+  "collection_context": "Tate's account is a dedication printed with the play, written to present it well, so his claims of success are self-interested. His epilogue is conventional flattery of the pit. Johnson's note is criticism in an edition, not a report of a performance. The two accounts of Kean's reception come from biographies: one printed in 1835, two years after his death, and Molloy's, written later in the century.",
+  "criticisms_and_limits": "Aristotle's remark is a general complaint, not a documented case. Addison, in The Spectator no. 40 (1711), said Lear had 'lost half its Beauty' in Tate's form, and argued that unhappy endings please audiences more, citing Aristotle for it. Lamb and Hazlitt also attacked Tate. The accounts of Kean's 1823 ending conflict: Molloy says it moved all beholders to tears; the note in the 1835 biography says the effect 'was not equal to his expectations'. No 1823 newspaper review was opened, so why he went back to Tate is not settled.",
+  "competing_explanations": "Neoclassical taste for regular plots and poetic justice, which Tate's dedication partly invokes. Politics: one thesis abstract, seen only in a search summary, reports critics who link the restored king to support for Charles II. Habit and star casting: Betterton, Garrick and Kemble all played versions of Tate. The happy ending may also have come before Shakespeare: Johnson notes that Cordelia's death goes against 'the faith of chronicles', so Tate's ending is in one respect closer to the older story.",
+  "best_example": "Kean in 1823. He had said London could have no notion of what he could do until it saw him over Cordelia's dead body. Drury Lane gave him Shakespeare's last act on 10 February. After a few nights he went back to the version in which she lives.",
+  "exact_quotes": [
+    "Aristotle, Poetics 13, tr. S. H. Butcher: 'It is accounted the best because of the weakness of the spectators; for the poet is guided in what he writes by the wishes of his audience.'",
+    "Aristotle, Poetics 13, tr. Ingram Bywater: 'It is ranked as first only through the weakness of the audiences; the poets merely follow their public, writing as its wishes dictate.'",
+    "Tate, dedication to The History of King Lear (1681): 'Yet was I Rackt with no small Fears for so bold a Change, till I found it well receiv'd by my Audience'",
+    "Tate, epilogue, spoken by Mrs Barry (1681): 'This Play's Reviver humbly do's admit / Your abs'lute Pow'r to damn his Part of it'",
+    "Johnson, note on King Lear, Notes to Shakespeare vol. III: 'In the present case the public has decided. Cordelia, from the time of Tate, has always retired with victory and felicity.'",
+    "Johnson, same note: 'I was many years ago so shocked by Cordelia's death, that I know not whether I ever endured to read again the last scenes of the play till I undertook to revise them as an editor.'",
+    "Unnamed writer quoted in the notes to Procter's Life of Edmund Kean, vol. II (1835), p. 254: 'it was thus played a few nights, but the effect (!) was not equal to his expectations, and he relinquished Shakspeare, and resumed Tate's tragedy.' (Scanning errors in the online text corrected.)"
+  ],
+  "theatre_analogy_type": "Mainly restaging for a new era: Tate rewrote an older play for the Restoration stage. Kean's return to Tate after a few nights is closer to adjusting during a run, though the reason is disputed.",
+  "overlap_with_existing_essays": "None. A search of src/content found no treatment of Aristotle's Poetics or King Lear.",
+  "urls": [
+    "https://www.gutenberg.org/ebooks/1974",
+    "https://www.gutenberg.org/ebooks/6763",
+    "https://jacklynch.net/Texts/tatelear.html",
+    "https://www.gutenberg.org/ebooks/15566",
+    "https://www.gutenberg.org/ebooks/12030",
+    "https://archive.org/details/lifeedmundkean02corngoog",
+    "https://archive.org/details/lifeadventuresof02molliala",
+    "https://www.folger.edu/blogs/shakespeare-and-beyond/william-charles-macready-king-lear-restoration",
+    "https://en.wikipedia.org/wiki/The_History_of_King_Lear",
+    "https://en.wikipedia.org/wiki/King_Lear",
+    "https://daily.jstor.org/happy-king-lear"
+  ],
+  "access_status": "Poetics: full texts of the Butcher and Bywater translations downloaded; chapter 13 read in both. Tate's Lear (Jack Lynch's transcription of the 1681 edition): dedication, prologue, closing scene and epilogue read, not the whole play. Johnson's notes: the Lear passage read. Spectator no. 40: the passage on tragedy read. Procter vol. II and Molloy vol. II: only the passages on Lear read, in scanned text. Folger article: read in full. Wikipedia: relevant sections, secondary. JSTOR Daily: relevant paragraphs, secondary. Thesis on Charles II politics: search snippet only. No 1823 reviews accessed.",
+  "uncertain": [
+    "date"
+  ]
+}

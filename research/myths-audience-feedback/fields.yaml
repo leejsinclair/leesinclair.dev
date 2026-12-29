@@ -1,0 +1,42 @@
+fields:
+  basic_info:
+    - {name: name, description: "Name of the study, text, theory or case.", detail_level: brief}
+    - {name: author, description: "Author, teller or researcher.", detail_level: brief}
+    - {name: date, description: "Publication date, and date of fieldwork or performance.", detail_level: brief}
+    - {name: place, description: "Society or place the evidence comes from.", detail_level: brief}
+    - {name: evidence_type, description: "Fieldwork, experiment, quantitative study, textual comparison, theory or anecdote.", detail_level: brief}
+    - {name: transmission_medium, description: "Oral, print, stage or mixed. Keeps print and stage cases from standing as evidence about oral tellers.", detail_level: brief}
+
+  claim:
+    - {name: claim_addressed, description: "A (reflection), B (audience mechanism), C (theatre analogy), or several.", detail_level: brief}
+    - {name: direction, description: "Supports, challenges or mixed, for each claim.", detail_level: brief}
+    - {name: what_the_source_says, description: "The finding in plain words, no stronger than the source.", detail_level: detailed}
+    - {name: key_figures, description: "Exact numbers with unit and sample, where given.", detail_level: moderate}
+
+  mechanism:
+    - {name: what_changed, description: "Plot, characters, ending, moral, wording, length or delivery.", detail_level: moderate}
+    - {name: what_stayed_fixed, description: "Same levels as above.", detail_level: moderate}
+    - {name: who_drove_the_change, description: "Teller, audience, editor, patron, authority, or memory.", detail_level: moderate}
+    - {name: feedback_type, description: "Live reaction, anticipated reaction, selective retelling, censorship or punishment, sales, or none.", detail_level: brief}
+    - {name: observed_or_inferred, description: "Was the audience reaction observed or only inferred?", detail_level: brief}
+    - {name: timescale_of_change, description: "Within a telling, between tellings, across a run or revival, or across generations.", detail_level: brief}
+    - {name: persistence, description: "Did the change last into later tellings? Say if unknown.", detail_level: moderate}
+    - {name: teller_status, description: "Professional, amateur, ritual specialist or author.", detail_level: brief}
+
+  reliability:
+    - {name: comparison_available, description: "Same teller with different audiences, same tale across societies, successive editions, or none.", detail_level: brief}
+    - {name: collection_context, description: "Who recorded it, for whom, and whether a normal audience was present.", detail_level: moderate}
+    - {name: criticisms_and_limits, description: "Published criticism and stated limits.", detail_level: moderate}
+    - {name: competing_explanations, description: "Other causes that fit the same evidence.", detail_level: moderate}
+
+  essay_use:
+    - {name: best_example, description: "The most concrete example or scene.", detail_level: moderate}
+    - {name: exact_quotes, description: "Short verbatim quotes with speaker, source and page or paragraph.", detail_level: moderate}
+    - {name: theatre_analogy_type, description: "Adjusting during a run, restaging for a new era, both or neither, with the reason.", detail_level: moderate}
+    - {name: overlap_with_existing_essays, description: "Overlap with essays already in src/content/essays.", detail_level: brief}
+
+  sources:
+    - {name: urls, description: "All sources consulted, primary first.", detail_level: brief}
+    - {name: access_status, description: "For each source: read in full, abstract only, secondary report, search snippet or not accessed.", detail_level: moderate}
+
+uncertain: []

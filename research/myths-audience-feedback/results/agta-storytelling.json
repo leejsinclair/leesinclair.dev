@@ -1,0 +1,43 @@
+{
+  "name": "Cooperation and the evolution of hunter-gatherer storytelling",
+  "author": "Daniel Smith, Philip Schlaepfer, Katie Major, Mark Dyble, Abigail E. Page, James Thompson, Nikhil Chaudhary, Gul Deniz Salali, Ruth Mace, Leonora Astete, Marilyn Ngales, Lucio Vinicius and Andrea Bamberg Migliano. Tellers of the recorded stories: three unnamed Agta elders.",
+  "date": "Published 5 December 2017, Nature Communications 8, article 1853. Fieldwork April to June 2013 and February to October 2014.",
+  "place": "Agta foragers of Palanan and Maconacon, Isabela Province, north-east Luzon, Philippines. Story comparison covers seven forager societies.",
+  "evidence_type": "Fieldwork with a quantitative study: reputation surveys, a resource-sharing game, family histories and a content analysis of stories",
+  "transmission_medium": "Oral",
+  "claim_addressed": "A (reflection) mainly. B only indirectly, through listeners' preference for good storytellers. C not addressed.",
+  "direction": "A: supports, with limits; the stories carry the norms the society is described as living by, but the authors' argument is that stories help produce cooperation, not merely mirror it. B: no direct evidence; it shows listeners valuing tellers, not changing tales. C: no evidence.",
+  "what_the_source_says": "Three elders told four stories over three nights. The authors read all four as promoting cooperation, sex equality or social equality. In 89 stories from seven forager societies, about 70% had content about social behaviour. Camps where people named more good storytellers also shared more rice in a game. Skilled storytellers were more often chosen as people to live with, received more in the game, and had more living children. The authors conclude that storytelling may help organise cooperation, but say the findings are 'largely correlational' and that cooperative camps might simply tell more stories. The study does not look at stories changing or at how listeners react during a telling.",
+  "key_figures": "Storyteller nominations: 297 Agta in 18 camps. Sharing game: 290 adults, who kept on average 62.6% of tokens (each worth 125 g of rice). A 1% increase in storyteller nominations went with 2.2 percentage points more given away (p = 0.012; the coefficient implies this means one percentage point). Camp-mate choice: 291 people, 857 nominations; skilled storytellers had about double the odds of being chosen (odds ratio 1.95 with other reputations controlled; good fishers 1.5). Children: 0.53 more living offspring for skilled storytellers (95% CI 0.10 to 0.96; 125 skilled, 199 less skilled). Content: about 70% of 89 stories had social content; natural phenomena came second at 39%. Stories could count under more than one heading.",
+  "what_changed": "No change to any story is reported. The variation measured is between camps (number of nominated storytellers) and between people (reputation).",
+  "what_stayed_fixed": "Not studied. Where sources gave several versions of a story, only the longest or most elaborate was analysed, which removes the variation this essay is interested in.",
+  "who_drove_the_change": "Not applicable: no change was tracked. The authors propose that storytellers spread norms and that camp-mates reward them.",
+  "feedback_type": "None measured during telling. The nearest thing is social reward: reputation, preference as a camp-mate, and gifts in the game.",
+  "observed_or_inferred": "Audience reaction to stories was not observed. People's preference for storytellers was measured by survey and game; that the stories earned it is inferred.",
+  "timescale_of_change": "Not measured. The authors' argument is evolutionary, across generations.",
+  "persistence": "Unknown. No story was followed over time.",
+  "teller_status": "Community members, not described as professionals. The four stories came from elders. 'Skilled' meant above the camp average in nominations. Women and older people were more likely to be named, though the sex difference shrank once women's habit of naming more people, mostly women, was allowed for.",
+  "comparison_available": "Camps compared with each other, and stories compared across forager societies. No comparison of one teller or one tale before different audiences.",
+  "collection_context": "Researchers asked three elders for stories 'they normally tell children and each other'. The paper does not say who else was listening. The wider set came from published ethnographies. The game was played in private, on the last days of roughly ten-day camp visits.",
+  "criticisms_and_limits": "Stated by the authors: the findings are largely correlational; storytelling reputation was measured, not the amount of storytelling; unbiased samples of forager stories are hard to get; others might code the stories differently, or the society itself might read them differently. They say they 'specifically selected' stories about social norms from Southeast Asian groups for their comparison table; the 70% figure is described as covering all stories collected, but how far that selection affected the 89 is not clear from the main text. This researcher's assessment: only four Agta stories were recorded, the camp-level result rests on 18 camps, and the morals are the researchers' readings. No published critique was found in a limited search.",
+  "competing_explanations": "Cooperative or close-knit camps may tell more stories (raised by the authors, who found the result held when controlling for repeated interaction in a subset of 11 camps). Storytellers may be liked for useful knowledge, or for entertainment. General popularity may lift both storytelling nominations and camp-mate choices, although the authors controlled for other reputations. Larger families might improve storytelling reputation, instead of the reverse (this researcher's suggestion).",
+  "best_example": "The sun (male) and the moon (female) fight over who should light the sky. The moon proves as strong as the sun, so they agree to share: one takes the day, the other the night. The authors read it as a story about equality and cooperation between the sexes.",
+  "exact_quotes": [
+    "Smith et al. 2017, Results: 'We asked three elders to tell us stories they normally tell children and each other.'",
+    "Same, Results: 'more cooperative camps may tell a greater number of stories, perhaps because they are more socially cohesive'",
+    "Same, Discussion: 'these findings are largely correlational and further studies are required to conclusively demonstrate that storytelling performs a causal role in facilitating cooperative behaviour.'",
+    "Same, Discussion: 'It is therefore possible that cooperation and storytelling co-evolved via a process of mutual reinforcement.'",
+    "Same, Methods: 'among the Bantu in southern Africa most stories concern maintaining the status quo to preserve the leader's authority, which is quite the opposite of hunter-gatherer stories' (citation number removed)"
+  ],
+  "theatre_analogy_type": "Neither. No performance is compared with another and no story is reworked for a new era. The most it offers is that a community rewards its good tellers, which gives a motive for pleasing listeners. That step is inference, not a finding.",
+  "overlap_with_existing_essays": "None found: a keyword search of src/content/essays for Agta, storytelling and hunter-gatherer terms, with the matching files not read in full, showed no mention of the study.",
+  "related_leads": "The contrast between forager and Bantu stories is the paper's closest support for claim A, but it is one sentence resting on a cited source (reference 71) that was not opened. Trace it before using it.",
+  "urls": [
+    "https://doi.org/10.1038/s41467-017-02036-8",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5717173/",
+    "https://time.com/5043166/storytelling-evolution/",
+    "https://www.theatlantic.com/science/archive/2017/12/the-origins-of-storytelling/547502/"
+  ],
+  "access_status": "Smith et al. 2017: main text and methods read in full through Europe PMC's copy of the PMC article; supplementary tables and the published peer review file not accessed. Time article: secondary report, read through an automated page summary. Atlantic article: not accessed (blocked), search snippet only and not relied on.",
+  "uncertain": []
+}

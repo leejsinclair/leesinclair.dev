@@ -1,0 +1,156 @@
+topic: "Myths and folktales as a reflection of the society they were told in, and whether audiences are what changes them"
+hypothesis: >
+  Storytellers adjust stories over time in response to audience reactions, the way actors
+  adjust performances during a run, or the way plays are adjusted each time they are restaged.
+claims:
+  A: "Reflection: stories mirror the society telling them."
+  B: "Mechanism: audience reaction is what changes them."
+  C: "Analogy: like an actor adjusting during a run (live feedback), or a play restaged for a new era (reinterpretation). Two different processes."
+  D: "Kingship: stories about rulers show what people want from a king. Must be separated from what kings wanted people to believe."
+open_question: >
+  Can any source trace an audience reaction through to a lasting change in a tale? The
+  preliminary search found none, but it was limited. Treat this as a gap to test, not a finding.
+research_date: 2026-12-29
+time_range: "Unlimited"
+
+# Notes marked UNVERIFIED come from model knowledge or search summaries. Open the source before relying on them.
+items:
+  # A. Audience as editor
+  - id: jakobson-bogatyrev-1929
+    name: "Jakobson and Bogatyrev, Folklore as a Special Form of Creativity (1929)"
+    category: audience-as-editor
+    description: "A tale survives only if the community accepts it. UNVERIFIED."
+  - id: parry-lord
+    name: "Milman Parry and Albert Lord, The Singer of Tales"
+    category: audience-as-editor
+    description: "Epic singers compose as they perform. Check what Lord says about audiences affecting length and content. UNVERIFIED."
+  - id: degh-folktales-society
+    name: "Linda Dégh, Folktales and Society"
+    category: audience-as-editor
+    description: "Fieldwork on tellers and listeners in a Hungarian community. Include Azadovskii on the Siberian teller Vinokurova, where the teller's own life drives the change. UNVERIFIED."
+  - id: bauman-performance
+    name: "Richard Bauman and performance theory"
+    category: audience-as-editor
+    description: "The story as an event shared with an audience. UNVERIFIED."
+  - id: bohannan-shakespeare-bush
+    name: "Laura Bohannan, Shakespeare in the Bush (1966)"
+    category: audience-as-editor
+    description: "Tiv elders correct Hamlet as she tells it. UNVERIFIED."
+  - id: basgoz-tale-singer
+    name: "İlhan Başgöz, The Tale-Singer and His Audience (fieldwork 1967)"
+    category: audience-as-editor
+    description: "PRIORITY. Closest direct test: the minstrel Müdami told one tale to two audiences on consecutive nights. Delivery and length reportedly changed while plot held. Original not yet opened; Pehlivan 2021 confirms the recordings: https://dergipark.org.tr/en/download/article-file/1541997"
+  - id: bavelas-co-narrators
+    name: "Bavelas, Coates and Johnson, Listeners as Co-Narrators (2000)"
+    category: audience-as-editor
+    description: "Experiment: distracted listeners made stories worse. Covers one telling between strangers, not a tradition. 2002 follow-up opened: https://talkbank.org/ca/access/0docs/bavelas2002.pdf"
+  - id: finnegan-oral-literature
+    name: "Ruth Finnegan, Oral Literature in Africa (1970), chapter 1"
+    category: audience-as-editor
+    description: "Performers omit material for some audiences; listeners interrupt with additions and criticism. Open access: https://books.openedition.org/obp/1187"
+
+  # B. Stories tracking society
+  - id: goody-watt-bagre
+    name: "Goody and Watt (1963), and Goody's Bagre recordings"
+    category: stories-tracking-society
+    description: "Oral traditions shift to fit the present. Include Vansina's position on oral tradition as history. UNVERIFIED."
+  - id: malinowski-bascom
+    name: "Malinowski and Bascom on the functions of myth and folklore"
+    category: stories-tracking-society
+    description: "Myth as social charter, against tales that break the norms. UNVERIFIED."
+  - id: michalopoulos-xue
+    name: "Michalopoulos and Xue, Folklore"
+    category: stories-tracking-society
+    description: "Quantitative test across societies. UNVERIFIED."
+  - id: agta-storytelling
+    name: "Smith et al., Agta storytelling and cooperation"
+    category: stories-tracking-society
+    description: "Stories and cooperation among hunter-gatherers. UNVERIFIED."
+  - id: red-riding-hood-cinderella
+    name: "Little Red Riding Hood and Cinderella variants, including Darnton's reading"
+    category: stories-tracking-society
+    description: "What changed between versions, and the criticisms of reading them as social history. UNVERIFIED."
+  - id: grimm-revisions
+    name: "The Grimms' revisions across editions"
+    category: stories-tracking-society
+    description: "Change made by editors in print, so not evidence about oral tellers. UNVERIFIED."
+  - id: ecotype-ross-2013
+    name: "Von Sydow's ecotype, and Ross, Greenhill and Atkinson (2013)"
+    category: stories-tracking-society
+    description: "The folklore term for local adaptation, with a quantitative check. In 700 variants of one tale, only 9.1% of variation lay between populations. https://pmc.ncbi.nlm.nih.gov/articles/PMC3574383 Consider newer computational work (EMNLP 2023)."
+
+  # C. Theatre
+  - id: greek-tragedy-audiences
+    name: "Euripides' two Hippolytus plays, and Phrynichus' Capture of Miletus"
+    category: theatre
+    description: "Greek tragedy reworking myth, and a play fined and barred from restaging after the audience wept (Herodotus 6.21: https://lexundria.com/hdt/6.21/mcly). Hippolytus claims UNVERIFIED."
+  - id: aristotle-tate-lear
+    name: "Aristotle, Poetics 13, and Nahum Tate's happy-ending King Lear"
+    category: theatre
+    description: "An ancient complaint that poets write to their public's wishes, then a famous case of an ending changed. UNVERIFIED; open a full Poetics translation."
+  - id: ibsen-alternative-ending
+    name: "Ibsen's alternative ending to A Doll's House"
+    category: theatre
+    description: "Establish who asked for it and why. UNVERIFIED."
+  - id: previews-tryouts-standup
+    name: "Previews, tryouts and stand-up"
+    category: theatre
+    description: "Live adjustment to an audience. Look for studies or documented cases of actors changing performances during a run. UNVERIFIED."
+  - id: barber-generation-of-plays
+    name: "Karin Barber, The Generation of Plays (2000)"
+    category: theatre
+    description: "Nigeria's improvised Oyin Adejobi Theatre, a possible bridge between storytelling and theatre. Catalogue text only so far. UNVERIFIED."
+
+  # D. Evidence against, and rival explanations
+  - id: anderson-self-correction
+    name: "Walter Anderson's law of self-correction"
+    category: counter-evidence
+    description: "Audiences keep stories stable. UNVERIFIED."
+  - id: bartlett-cultural-attraction
+    name: "Bartlett's serial reproduction and cultural attraction theory"
+    category: counter-evidence
+    description: "Stories change because of memory, not audiences. UNVERIFIED."
+  - id: tale-phylogenies
+    name: "Tehrani and da Silva on tale phylogenies"
+    category: counter-evidence
+    description: "Some plots may be very old and stable. Include critics of the method. UNVERIFIED."
+  - id: traditions-that-resist-change
+    name: "Aboriginal sea-level stories and Vedic recitation"
+    category: counter-evidence
+    description: "Traditions built to resist change. Include critics of the dating. UNVERIFIED."
+  - id: oral-origins-dispute
+    name: "The oral-origins dispute: Bottigheimer against Ziolkowski and Zipes"
+    category: counter-evidence
+    description: "If a tale began in print, its changes came from authors and publishers, not live audiences. UNVERIFIED."
+  - id: retelling-experiments
+    name: "Retelling experiments: Breithaupt et al. (2018), Eriksson and Coultas (2014), Echterhoff et al. (2005)"
+    category: counter-evidence
+    description: "Surprise survives retelling with no live audience; emotional content is favoured at each stage; tailoring a story may bias the teller's own memory. The last is a possible route from one-night change to lasting change, but applying it to folktales is inference. Breithaupt: https://www.frontiersin.org/articles/10.3389/fpsyg.2018.02210/full"
+
+  # E. Kings: stories about the ruler people want (added 2026-12-29 from Lee's suggestions)
+  # Test for each: whose wish is it? The people's, the king's, or the class that wrote it down?
+  - id: alexander-native-parentage
+    name: "Alexander the Great given native parents: Persia and Egypt"
+    category: kings
+    description: "Lee's example. The Shahnama makes him son of the Persian king Darab; the Alexander Romance makes him son of Egypt's last native king. Researched."
+  - id: robin-hood
+    name: "Robin Hood across the centuries"
+    category: kings
+    description: "Do the tales show what people wanted from a king? Check how early ballads treat the king, when he starts giving to the poor, and when he becomes a nobleman loyal to King Richard. UNVERIFIED."
+  - id: king-arthur
+    name: "King Arthur from Welsh tradition to Geoffrey, Malory and the Tudors"
+    category: kings
+    description: "Ideal king for the people, or a tool of real kings? Check royal use of Arthur and the hope of his return. UNVERIFIED."
+  - id: gilgamesh-marduk-kingship
+    name: "Gilgamesh and Marduk as models of kingship"
+    category: kings
+    description: "Gilgamesh: Uruk's people suffer under him and the gods respond. Marduk: Enuma Elish as royal and priestly propaganda, with Ashur swapped in by Assyrian scholars. Start from research/marduk-enuma-elish-leadership and the existing essays; avoid repeating them."
+
+held_back:
+  - "Okpewho, Blood on the Tides (Ozidi saga performed in Ibadan)"
+  - "African American trickster tales withheld from collectors. No source found for tales being told differently to white listeners."
+
+execution:
+  batch_size: 4
+  items_per_agent: 2
+  output_dir: ./research/myths-audience-feedback/results
