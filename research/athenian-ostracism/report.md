@@ -1617,7 +1617,7 @@ Closest parallel is Hyperbolus' case, where two rivals again faced one vote but,
 
 **Link to central question**
 
-The strongest case for ostracism as a weapon, with a twist. The man presented as the check on one-man power was the one removed, and the man who looked more like a single ruler stayed. Yet it took a public vote that Pericles also risked, so it was a weapon only a majority could fire.
+The strongest case for ostracism as a weapon, with a twist. The man presented as the check on one-man power was the one removed, and the man who looked more like a single ruler stayed. Yet it took a public vote that Pericles also risked. On the turnout reading of the 6,000, the most votes were enough, even without a majority.
 
 **Best example**
 
