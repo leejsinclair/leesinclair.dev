@@ -17,8 +17,9 @@ references:
   - "Homer. Iliad, books 1, 2 and 9. Translated by A. T. Murray (1924)."
   - 'Kinzl, K. H. (1989). "On the Consequences of Following AP 21,3 (on the Phylai of Attika)." Chiron 19, 347–366.'
   - "Law of Dreros. Text, translation and commentary by G. Falco. Politeia, University of Milan."
-  - "Plutarch. Life of Solon 13–14. Translated by Bernadotte Perrin."
+  - "Plutarch. Life of Solon 1–2 and 13–14. Translated by Bernadotte Perrin."
   - "Rhodes, P. J. Review of K. A. Raaflaub, J. Ober and R. W. Wallace, Origins of Democracy in Ancient Greece (2007). Bryn Mawr Classical Review."
+  - 'Schwuchow, S. C., and Tridimas, G. (2022). "The Political Economy of Solon''s Law Against Neutrality in Civil Wars." Public Choice 192, 249–272.'
 ---
 
 In one of his poems, the Athenian lawgiver Solon describes bringing home people who had been sold abroad as slaves, some illegally and some legally, along with others who had fled in desperation. They had wandered so far that they were "no longer speaking the Attic tongue".
@@ -50,6 +51,10 @@ He adds a story that a saying of Solon's pleased both sides: "equality bred no w
 ## What One Man Could Fix
 
 Solon banned loans secured on the debtor's person and freed those already enslaved. Later writers say he also tied public office to wealth, and gave the poorest a place in the assembly and the courts.
+
+Was he helping his own kind? Plutarch says Solon came from a leading family whose money had run down, and went into trade as a young man. The _Constitution_ says officials had once been chosen by birth and wealth. Under Solon, property alone was the test, which opened office to rich men outside the old families.
+
+No ancient source I read says that was his motive. The test also counted produce from a man's own land, so trade alone may not have been enough. But the man both sides trusted was not outside the contest. He knew the old families by birth and, if Plutarch is right, the world of trade by experience.
 
 Plutarch says leading men on both sides urged him to become tyrant. He is said to have replied that tyranny was "a lovely place, but there was no way down from it". Then he left Athens.
 
