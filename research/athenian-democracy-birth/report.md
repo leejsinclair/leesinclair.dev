@@ -1900,7 +1900,7 @@ No source describes the meeting at which the reform was approved, or any debate 
 
 **Role of the people**
 
-Decisive in the crisis, unrecorded in the design. The people besieged Cleomenes while Cleisthenes was in exile. Ober reads this as a leaderless uprising to which Cleisthenes then responded. Raaflaub thinks this 'extracting too much from the texts' (both as reported by Rhodes). Anderson sees the reform as planned from above. Nothing suggests the people asked for trittyes.
+Decisive in the crisis, unrecorded in the design. The people besieged Cleomenes while Cleisthenes was in exile. Ober reads this as a leaderless uprising to which Cleisthenes then responded. Rhodes, summarising Raaflaub's opposing chapter, calls this 'extracting too much from the texts'; the wording is Rhodes', and he says he broadly agrees with Raaflaub's view. Anderson sees the reform as planned from above. Nothing suggests the people asked for trittyes.
 
 **Who was excluded**
 
@@ -2152,7 +2152,7 @@ This is the heart of the dispute. Under Solon, Ath. Pol. 8 keeps the Areopagus a
 
 **Role of the people**
 
-Wallace gives the demos an active part at every stage, including the rising that led to Solon's appointment. Ober makes a leaderless uprising of the demos in 508/7 the founding act, with Cleisthenes responding to it. Rhodes, reviewing the book, thinks this is 'extracting too much from the texts', and doubts that the thetes mattered in Cleisthenes' demos. Raaflaub ties the full role of ordinary citizens to the navy, which was rowed by thetes year after year in the mid fifth century.
+Wallace gives the demos an active part at every stage, including the rising that led to Solon's appointment. Ober makes a leaderless uprising of the demos in 508/7 the founding act, with Cleisthenes responding to it. Rhodes, summarising Raaflaub's opposing chapter, calls this 'extracting too much from the texts' and thinks it unlikely that the thetes mattered in Cleisthenes' demos; the wording is Rhodes', and he says he broadly agrees with Raaflaub's view. Raaflaub ties the full role of ordinary citizens to the navy, which was rowed by thetes year after year in the mid fifth century.
 
 **Who was excluded**
 
