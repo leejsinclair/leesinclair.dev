@@ -27,6 +27,20 @@ const essays = defineCollection({
       points: z.array(z.string().min(1)).min(2).max(4),
     }),
     references: z.array(z.string().min(1)).optional(),
+    /**
+     * Set on every essay about Athenian democracy: the period it covers, in years BC.
+     * Shows the shared timeline with that period highlighted.
+     */
+    athensTimeline: z
+      .object({
+        from: z.number().int().positive(),
+        to: z.number().int().positive(),
+      })
+      .refine(
+        ({ from, to }) => from >= to,
+        "BC years count down: from must be >= to",
+      )
+      .optional(),
   }),
 });
 

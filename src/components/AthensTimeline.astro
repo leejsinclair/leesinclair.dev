@@ -1,0 +1,136 @@
+---
+/**
+ * Timeline of Athenian democracy, shared by every essay on the subject. `from` and `to` are
+ * years BC and mark the period the essay covers; milestones inside it are highlighted.
+ */
+import { athensMilestones } from "../data/athens-timeline";
+
+interface Props {
+  from: number;
+  to: number;
+}
+
+const { from, to } = Astro.props;
+const lastYear = athensMilestones.at(-1)!.year;
+const milestones = athensMilestones.map((milestone) => ({
+  ...milestone,
+  covered: milestone.year <= from && milestone.year >= to,
+}));
+---
+
+<section
+  class="timeline measure"
+  id="timeline"
+  aria-labelledby="timeline-title"
+>
+  <h2 id="timeline-title">From Solon to Democracy</h2>
+  <p class="timeline-note">
+    The gold entries fall in the period this essay covers, {from} to {to} BC.
+    {to < lastYear && " The essay carries on after the timeline ends."}
+  </p>
+
+  <ol role="list">
+    {
+      milestones.map(({ when, title, text, covered }) => (
+        <li class:list={{ covered }}>
+          <p class="timeline-when">
+            {when}
+            {covered && (
+              <span class="timeline-tag">In this essay's period</span>
+            )}
+          </p>
+          <h3>{title}</h3>
+          <p>{text}</p>
+        </li>
+      ))
+    }
+  </ol>
+
+  <p class="timeline-note">
+    Most dates are conventional, and several are disputed. Main sources: Solon,
+    fr. 36, and the <cite>Athenian Constitution</cite>, chapters 5 to 9, 14, 19,
+    21, 22 and 25 to 27. The historians' views come from P. J. Rhodes' review of <cite
+      >Origins of Democracy in Ancient Greece</cite
+    >.
+  </p>
+</section>
+
+<style>
+  .timeline {
+    margin-top: var(--space-xl);
+    padding-top: var(--space-l);
+    border-top: 1px solid var(--border);
+    scroll-margin-top: var(--header-offset);
+  }
+
+  .timeline-note {
+    margin-top: var(--space-s);
+    color: var(--text-muted);
+    font-size: var(--step--1);
+  }
+
+  .timeline cite {
+    font-style: italic;
+  }
+
+  .timeline ol {
+    margin-block: var(--space-m);
+  }
+
+  .timeline li {
+    position: relative;
+    padding: 0 0 var(--space-m) var(--space-m);
+    border-inline-start: 2px solid var(--border-strong);
+    color: var(--text-muted);
+  }
+
+  .timeline li:last-child {
+    padding-bottom: 0;
+  }
+
+  /* Hollow marker by default, filled when the essay covers the milestone. */
+  .timeline li::before {
+    content: "";
+    position: absolute;
+    top: 0.3rem;
+    left: -0.45rem;
+    width: 0.75rem;
+    height: 0.75rem;
+    background: var(--bg);
+    border: 2px solid var(--border-strong);
+    border-radius: 50%;
+  }
+
+  .timeline li.covered {
+    border-color: var(--accent);
+    color: var(--text);
+  }
+
+  .timeline li.covered::before {
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+
+  .timeline-when {
+    font-size: var(--step--1);
+  }
+
+  .covered .timeline-when {
+    color: var(--accent);
+  }
+
+  .timeline-tag {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .timeline h3 {
+    margin-block: 0.15rem;
+    color: inherit;
+    font-size: var(--step-0);
+  }
+</style>

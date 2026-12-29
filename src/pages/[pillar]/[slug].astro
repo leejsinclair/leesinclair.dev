@@ -12,6 +12,7 @@ import { getCollection, render } from "astro:content";
 import type { GetStaticPaths } from "astro";
 import Base from "../../layouts/Base.astro";
 import SEO from "../../components/SEO.astro";
+import AthensTimeline from "../../components/AthensTimeline.astro";
 import { contentPillars } from "../../data/editorial";
 
 export const getStaticPaths = (async () => {
@@ -30,7 +31,7 @@ export const getStaticPaths = (async () => {
 }) satisfies GetStaticPaths;
 
 const { entry } = Astro.props;
-const { title, dek, tldr, references } = entry.data;
+const { title, dek, tldr, references, athensTimeline } = entry.data;
 const { Content } = await render(entry);
 ---
 
@@ -50,6 +51,13 @@ const { Content } = await render(entry);
       <header class="essay-header">
         <h1>{title}</h1>
         <p class="essay-dek measure">{dek}</p>
+        {
+          athensTimeline && (
+            <p class="essay-timeline-link">
+              <a href="#timeline">See this period on the timeline</a>
+            </p>
+          )
+        }
       </header>
 
       <div class="essay-layout">
@@ -65,6 +73,8 @@ const { Content } = await render(entry);
           <Content />
         </div>
       </div>
+
+      {athensTimeline && <AthensTimeline {...athensTimeline} />}
 
       {
         references && references.length > 0 && (
@@ -108,6 +118,11 @@ const { Content } = await render(entry);
     margin-top: var(--space-s);
     color: var(--text-muted);
     font-size: var(--step-1);
+  }
+
+  .essay-timeline-link {
+    margin-top: var(--space-s);
+    font-size: var(--step--1);
   }
 
   .essay-layout {
