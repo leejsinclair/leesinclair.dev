@@ -1,0 +1,135 @@
+{
+  "name": "Thucydides son of Melesias (politician, not the historian)",
+  "date": "About 444-442 BC. Kuokkanen: most likely 444/3. Perrin's note: 442. Matthaiou, citing Rhodes and Brenne: possibly 443/2. Krentz (1984): 437 or 436, as reported by Fornara and Samons. Janko: Plutarch's fifteen years, taken strictly, point to 445.",
+  "place": "Athens. He belonged to the deme Alopece.",
+  "key_people": "Thucydides son of Melesias; Pericles; Cimon (Thucydides' relative and predecessor as leader of the upper-class side); the group calling itself the 'Good and True'; later the prosecutor Cephisodemus.",
+  "geography": "Mostly an Athenian contest. The money dispute drew in the allies, because the building fund came from tribute once kept on Delos. Exile stories place him in Sparta (the Archidamus anecdote, if it belongs to his exile, as Figueira suggests) and on Aegina (a muddled later biography).",
+  "what_happened": "After Cimon, the aristocrats put Thucydides forward so that someone would stand up to Pericles. Plutarch says he gathered the upper-class citizens, who had been scattered among the crowd, into one body so that their combined weight would count. His side attacked Pericles for spending allied money on Athenian buildings. Plutarch then tells of an assembly at which Pericles offered to pay himself and put his own name on the buildings, and the people shouted that he should spend freely. 'Finally' Pericles went into an ostracism contest with Thucydides. Thucydides was banished and his faction broke up. Plutarch says Pericles then held the generalship every year for no less than fifteen years.",
+  "who_could_attend_and_speak": "Citizens met in the assembly, where Plutarch has both sides speaking openly about the building money. No source records a speech or debate at the ostracism itself. Dissent was legal and organised until the vote removed its leader; no source says his followers were punished.",
+  "who_decided": "Citizens voting with sherds. Neither Pericles nor a court could impose the exile. No source gives the vote total.",
+  "role_of_the_people": "They decided. In Plutarch they also changed the mood of the money debate, first saying Pericles had spent far too much, then telling him to spare nothing. The sources do not say who proposed holding an ostracism that year.",
+  "who_was_excluded": "Women, enslaved people and resident foreigners (metics) could not vote. This is general background on Athenian citizenship, not something the sources for this case discuss.",
+  "mechanism": "Ostracism: a citizen vote that sent one man away for ten years. The problem here was a deadlock between two leaders. Plutarch presents it as a contest that Pericles himself 'ventured to undergo', which implies he too could have lost.",
+  "outcome_and_durability": "The opposition lost its leader and, in Plutarch, dissolved. Pericles led for about fifteen years, though the people did depose and fine him in 430. Fornara and Samons doubt that the ostracism was the turning point: they argue that Pericles was already dominant and that later writers used the event to divide his career neatly in two.",
+  "primary_passages": [
+    "Plutarch, Pericles 11.1-3: put forward to oppose Pericles; groups the 'Good and True' into one body.",
+    "Plutarch, Pericles 12 and 14.1-2: the building-money quarrel, the assembly scene, the ostracism.",
+    "Plutarch, Pericles 6.2-3: the one-horned ram and the prophecy that one man would master both parties.",
+    "Plutarch, Pericles 8.4 (8.5 in other numbering): the wrestling remark to Archidamus.",
+    "Plutarch, Pericles 16.2-3: fifteen unbroken years after the ostracism.",
+    "Cratinus, Thracian Women, in Plutarch, Pericles 13.6 (13.10 in other numbering): Pericles wears the Odeum on his head now the ostracism is over.",
+    "Ath. Pol. 28.2 and 28.5: leader of the opposition to Pericles; ranked among the best statesmen.",
+    "Plutarch, Nicias 2.1-2 and 11.5: praise after Aristotle; the people saw ostracism as a chastisement with dignity in his case.",
+    "Plato, Meno 94c-d: his sons Melesias and Stephanus were the best wrestlers in Athens; he was a man of influence.",
+    "Aristophanes, Acharnians 703ff. and Wasps 947: an old Thucydides overwhelmed or tongue-tied in court.",
+    "Scholion on Wasps 947 (Theopompus F 91; Androtion F 37): disagreement about his father's name.",
+    "Satyrus in Diogenes Laertius 2.12 (as translated by Janko): Thucydides prosecuted Anaxagoras.",
+    "Anonymous Life of Thucydides 6-7: mixes in a trial involving Xenocritus, a ten-year ostracism and exile on Aegina."
+  ],
+  "gap_from_events": "Sherds: contemporary. Cratinus: probably close to the event. Aristophanes: about 20 years (425 and 422 BC). Plato and the Ath. Pol.: roughly 60 to 120 years. Plutarch: over 500 years. The anonymous Life is late and undated here.",
+  "source_conflicts": "(1) Father: Androtion says Melesias; Theopompus says Pantaenus. Raubitschek reports Jacoby's view that this is probably the same man wrongly named, perhaps through a garbled word for 'wrestler'. (2) Verdict: Plutarch 11 credits him with bringing politics into balance; Plutarch 14 shows him routed. (3) Exile: the anonymous Life says Aegina, but it is confused with the historian, and Figueira doubts it as evidence. (4) Order of trial and ostracism: the anonymous Life puts a court case before the exile; Aristophanes attests a trial in old age. (5) Anaxagoras' accuser: Satyrus names Thucydides, Sotion names Cleon.",
+  "evidence_type": "Both. Literary texts plus sherds. Brenne's Kerameikos catalogue numbers for him run 8546 to 8598, cited by Matthaiou, which would be 53 entries if every number is a sherd against him (our count from the range; the catalogue was not opened). An older count of 13 comes from Vanderpool 1949, cited by Luginbill.",
+  "source_bias": "Plutarch builds a drama of two parties and two champions, and uses the ostracism as the hinge between Pericles the crowd-pleaser and Pericles the statesman. Andrewes (1978, as quoted on Wikipedia) called chapters 11-12 and 14 'no good guide to the character or policy of Thucydides'. The Ath. Pol. favours upper-class moderates. The comic passages exaggerate for sympathy.",
+  "confidence_level": "Secure that he was ostracised. Disputed for the exact year, and doubtful for the dialogue in the money debate and the size of his party.",
+  "verdict_on_question": "Both, leaning weapon: the people voted, but the result removed the leading opponent of the most powerful man in Athens.",
+  "who_benefited": "Pericles. Plutarch says so directly. Fornara and Samons argue that the gain was smaller than it looks because Thucydides never seriously threatened him.",
+  "stated_vs_likely_motive": "[uncertain] No surviving source gives the voters' reasons. Plutarch implies rivalry and the building dispute. Elsewhere he says the people regarded ostracism in this case as a chastisement. It was not aimed at a would-be tyrant: Plutarch says Thucydides was put forward to stop Pericles' power becoming 'an out and out monarchy'.",
+  "evidence_of_organisation": "No evidence of prepared sherds, a pact or a rumour campaign was found for this vote. What is attested is organisation on the losing side: Plutarch says Thucydides massed his supporters. Four sherds name Pericles son of Xanthippus and have been tentatively linked to this same vote (Matthaiou), which would fit a two-sided contest. Anderson suggests Pericles may have had a private club that could influence ostracism votes, but says this cannot be proved.",
+  "aftermath_for_target": "Exiled for ten years, presumably served in full, though no source states the date of return. Aristophanes shows him back in Athens as an old man, bullied by a prosecutor (425 BC) and once struck dumb in court (422 BC). Janko and Kienast (cited by Figueira) think he returned and joined attacks on Pericles' friends in the 430s; Fornara and Samons reject a late trial of Anaxagoras. No secure evidence shows him holding office again.",
+  "scholarly_positions": [
+    "Wade-Gery (JHS 1932; extract read): he withstood Pericles 'for a little while, until he was swept aside'; the last important ostracism.",
+    "Fornara and Samons (1991): he posed no perceptible danger to Pericles; his fame is mostly symbolic; the ostracism is conventionally put in 444.",
+    "Andrewes (JHS 1978; second-hand): Plutarch's chapters misrepresent him and the mood of mid-century Athens.",
+    "Krentz (Historia 1984; second-hand): ostracism in 437 or 436, making him the general at Samos in 440/39. Luginbill says Phillips (1991) effectively refuted this.",
+    "Figueira (1987): the Aegina exile is weak evidence; the wrestling remark to Archidamus makes best sense during the exile.",
+    "Janko (2020): dates the ostracism to 445 and has him return to help prosecute Anaxagoras in 430."
+  ],
+  "common_misconceptions": [
+    "He is not the historian Thucydides, son of Olorus, though ancient biographers already mixed them up.",
+    "His ostracism did not make Pericles untouchable: the people deposed and fined Pericles in 430.",
+    "The scene of Pericles offering to pay for the buildings is Plutarch's story, written over 500 years later, not a record.",
+    "The two parties of 'the People' and 'the Few' should not be pictured as modern political parties."
+  ],
+  "influence_or_parallel": "Closest parallel is Hyperbolus' case, where two rivals again faced one vote but, in Plutarch's version, combined against a third man. In 11.5 of the Nicias, Plutarch himself contrasts the two. Similarity only; no source claims that one caused the other.",
+  "ancient_vs_modern_terms": "'Good and True' is Perrin's rendering of the upper-class self-description (kaloi kagathoi). 'Demos' and 'Oligoi' are the labels Plutarch says the quarrel produced. They mean the people and the few, not registered parties. Perrin's 'faction' in 14.2 is likewise a loose grouping.",
+  "link_to_central_question": "The strongest case for ostracism as a weapon, with a twist. The man presented as the check on one-man power was the one removed, and the man who looked more like a single ruler stayed. Yet it took a public vote that Pericles also risked. On the turnout reading of the 6,000, the most votes were enough, even without a majority.",
+  "best_example": "The wrestling joke. Asked by the Spartan king Archidamus whether he or Pericles was the better wrestler, Thucydides, from a famous wrestling family, says that whenever he throws Pericles, Pericles disputes the fall and persuades the very people who saw it. Second choice: Cratinus' joke, probably close to the event, of Pericles strutting with the Odeum on his head now that the ostracism is over.",
+  "exact_quotes": [
+    {
+      "quote": "Whenever I throw him in wrestling, he disputes the fall, and carries his point, and persuades the very men who saw him fall.",
+      "source": "Plutarch, Pericles 8.4 (Lexundria numbering; 8.5 elsewhere), tr. Perrin"
+    },
+    {
+      "quote": "And finally he ventured to undergo with Thucydides the contest of the ostracism, wherein he secured his rival’s banishment, and the dissolution of the faction which had been arrayed against him.",
+      "source": "Plutarch, Pericles 14.2, tr. Perrin (footnote marker omitted)"
+    },
+    {
+      "quote": "that it might not be an out and out monarchy",
+      "source": "Plutarch, Pericles 11.1, tr. Perrin"
+    },
+    {
+      "quote": "let it not have been spent on your account, but mine, and I will make the inscriptions of dedication in my own name.",
+      "source": "Plutarch, Pericles 14.1, tr. Perrin"
+    },
+    {
+      "quote": "The squill-head Zeus! lo! here he comes, The Odeum like a cap upon his cranium, Now that for good and all the ostracism is o’er.",
+      "source": "Cratinus, Thracian Women, in Plutarch, Pericles 13.6 (Lexundria numbering), tr. Perrin"
+    },
+    {
+      "quote": "I think he has got what happened once to Thucydides in court; his jaws suddenly set fast.",
+      "source": "Aristophanes, Wasps 947, MIT Internet Classics Archive text (translator not named in the file)"
+    },
+    {
+      "quote": "a man, bent with age like Thucydides, should be brow-beaten by this braggart advocate, Cephisodemus",
+      "source": "Aristophanes, Acharnians 703ff., Project Gutenberg 3012 (translator uncredited; footnote marker omitted)"
+    },
+    {
+      "quote": "Nor did Thucydides son of Melesias pose any perceptible danger to Pericles' predominance after Cimon's death.",
+      "source": "Fornara and Samons, Athens from Cleisthenes to Pericles (1991), ch. 1, p. 29"
+    }
+  ],
+  "urls": [
+    "https://lexundria.com/plut_per/6/prr",
+    "https://lexundria.com/plut_per/8/prr",
+    "https://lexundria.com/plut_per/11/prr",
+    "https://lexundria.com/plut_per/12/prr",
+    "https://lexundria.com/plut_per/13/prr",
+    "https://lexundria.com/plut_per/14/prr",
+    "https://lexundria.com/plut_per/16/prr",
+    "https://lexundria.com/plut_nic/2/prr",
+    "https://lexundria.com/plut_nic/11/prr",
+    "https://www.gutenberg.org/cache/epub/26095/pg26095.txt",
+    "https://www.gutenberg.org/cache/epub/1643/pg1643.txt",
+    "https://www.gutenberg.org/cache/epub/3012/pg3012.txt",
+    "http://classics.mit.edu/Aristophanes/wasps.pl.txt",
+    "https://www.attalus.org/info/Life_of_Thucydides.pdf",
+    "http://www.csun.edu/~hcfll004/ostracis.html",
+    "https://publishing.cdlib.org/ucpressebooks/public/book/athens-from-cleisthenes-to-pericles.html",
+    "https://cyathens.org/wp-content/uploads/2022/07/THUCYDIDES-THE-ATHENIAN-FINAL-23-05-2022.pdf",
+    "https://grbs.library.duke.edu/index.php/grbs/article/download/4681/5469/0",
+    "https://tidsskrift.dk/classicaetmediaevalia/article/download/135538/180301/291972",
+    "https://www.ascsa.edu.gr/uploads/media/hesperia/147151.pdf",
+    "https://websites.umich.edu/~rjanko/Anaxagoras%20Janko%20revised%202020.pdf",
+    "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/thucydides-the-son-of-melesias-a-study-of-periklean-policy/3BACC5508552D83ACBCB80C7809A3FE5",
+    "https://journals.openedition.org/pallas/21077?lang=en",
+    "https://en.wikipedia.org/wiki/Thucydides,_son_of_Melesias"
+  ],
+  "access_status": [
+    "Plutarch, Pericles 6, 8, 11, 14, 16 and Nicias 2, 11, tr. Perrin: chapters read in full. Pericles 12 and 13: read in part.",
+    "Ath. Pol. 27-28, tr. Kenyon: read in full.",
+    "Plato, Meno 94c-d, tr. Jowett: passage only.",
+    "Aristophanes, Acharnians and Wasps: the Thucydides passages only.",
+    "Anonymous Life of Thucydides, tr. W. B. Allen: read in full. The PDF heads it as by Marcellinus, but it is the shorter anonymous Life.",
+    "Scholion on Wasps 947 with Theopompus and Androtion: read in Adams' translation (CSUN page), which was read in part.",
+    "Fornara and Samons 1991: read in part (ch. 1 pp. 29-31 and 33-34, relevant notes).",
+    "Thucydides the Athenian (2022): read in part (Matthaiou's pages on the ostraka and Anderson's on clubs).",
+    "Figueira 1987, Luginbill, Raubitschek 1955, Janko 2020: relevant pages only.",
+    "Wade-Gery 1932: opening extract only.",
+    "Kuokkanen 2020 (Pallas 112): relevant sentences, through a page-reading tool, not the full article.",
+    "Wikipedia: used only for its quotation of Andrewes 1978.",
+    "Not accessed: Andrewes 1978, Krentz 1984, Phillips 1991, Frost 1964, Brenne 2018, Rhodes 2006, Vanderpool 1949, and the Oxford Classical Dictionary entry (blocked)."
+  ],
+  "uncertain": [
+    "stated_vs_likely_motive"
+  ]
+}

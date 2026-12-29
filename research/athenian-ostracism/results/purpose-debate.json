@@ -1,0 +1,122 @@
+{
+  "name": "What was ostracism for? The modern debate over its purpose",
+  "date": "Institution: law of about 508/7 BC (Ath. Pol. 22; date disputed), first used 488/7, last used about 417-415. Debate here: Kagan 1961 to Węcowski 2022.",
+  "place": "Athens",
+  "key_people": "Cleisthenes as reputed author; Hipparchus son of Charmus as reputed first target. Modern: Donald Kagan, Sara Forsdyke, Josiah Ober, Christian Mann, Peter Siewert, Matteo Barbato, Marek Węcowski; reviewers Peter Hunt, P. J. Rhodes and Thomas Hooper.",
+  "geography": "Mainly Athens. Forsdyke sets it against exile politics in Mytilene, Megara, Samos and Corinth (via Hunt). Węcowski argues that the versions elsewhere came later and probably copied Athens (chapter 1 abstract).",
+  "what_happened": "Ancient writers do not agree on what ostracism was meant to do. The Ath. Pol. says it was enacted out of suspicion of men in power, because Peisistratus had gone from popular leader and general to tyrant, and that Cleisthenes' main aim was to remove Hipparchus. It then says the target widened after three years to anyone who seemed too great. Aristotle's Politics makes it a tool of democratic equality. Diodorus says it lowered the presumption of men who had risen too high. Plutarch says it vented envy.\n\nModern scholars divide on whether it served leaders, restrained them, or expressed the community's judgement. Kagan sees a threat designed to win cooperation, later used by Themistocles and Pericles against rivals. Forsdyke sees the people taking control of exile away from the elite. Ober calls it a yearly re-enactment of the revolution. Węcowski sees a trap that made rivals cooperate. Barbato sees a way of policing honour. No surviving text gives the lawgiver's own reasons.",
+  "who_could_attend_and_speak": "The debate turns partly on this. The fourth-century speech [Andocides] 4 complains that there was no accusation, no defence and a secret vote. It adds that in an ostracism every member of the community had a voice, unlike the courts, where judges were chosen by lot. Campaigning took place outside any formal hearing.",
+  "who_decided": "The mass of voting citizens, twice: first whether to hold an ostracism, then whom to remove (procedure as set out by Barbato). Modern theories differ on how far leaders could steer the second vote.",
+  "role_of_the_people": "Kagan: they are led; Themistocles and Pericles used the device \"as leaders of the majority\". Forsdyke: they step in to settle elite conflict. Barbato: they are a political actor in their own right, not an umpire between nobles. Węcowski: they are the unpredictable danger that gives leaders a reason to compromise.",
+  "who_was_excluded": "Women, slaves and resident foreigners (general background, not argued in the sources read).",
+  "mechanism": "Exile for ten years with property kept, by mass vote, at most once a year, with no charge. Each theory stresses a different part: the unused threat (Kagan, Węcowski), the mildness and the yearly question (Forsdyke), the 6,000 quorum shared with votes on citizenship and restored rights (Barbato).",
+  "outcome_and_durability": "About ninety years of possible use. Kagan counts nine certain cases, Hunt reports Forsdyke's count of ten secure ones, and Hooper reports Węcowski's list of twelve definite and two probable. Kagan and Węcowski both read rarity as success. After Hyperbolus it was never used again, though Barbato (n. 92) notes that the yearly question stayed in law.",
+  "primary_passages": [
+    "[Aristotle], Ath. Pol. 22.1-8",
+    "Aristotle, Politics 3.13, 1284a-b; 5.3, 1302b; 5.8, 1308b",
+    "[Andocides] 4.2-6 and 4.35",
+    "Diodorus 11.55.1-3",
+    "Thucydides 8.73.3",
+    "Plutarch, Aristides 7; Themistocles 22; Nicias 11; Pericles 14",
+    "Kerameikos ostrakon 8463, against Themistocles \"on account of honour\" (via Barbato)"
+  ],
+  "gap_from_events": "Sherds are contemporary. Thucydides wrote within a few years of the last case. The Ath. Pol. and Politics are roughly 180 years after the presumed law. Diodorus is over 400 years after it, Plutarch about 600.",
+  "source_conflicts": "(1) Purpose: fear of tyranny (Ath. Pol.), equality and excessive power (Politics), presumption (Diodorus), envy (Plutarch), men too strong for the courts ([Andocides] 4.35). (2) Tyranny: Barbato says no fifth-century source explicitly links it to ostracism; Hunt defends the fourth-century tradition. (3) Reasons for votes: many sherds allege treason or Persian sympathies, which Barbato says the literary sources never mention. (4) Date of the law: Kagan argues that Androtion does not really contradict Cleisthenic authorship.",
+  "evidence_type": "Both. Literary texts for purpose, sherds for what some voters said.",
+  "source_bias": "Fourth-century theorists explain the law by its supposed first target, which may be inference from results (Hignett's point, reported by Kagan). Modern accounts also carry assumptions: a two-party model in Kagan, game theory in Węcowski, an honour model in Barbato.",
+  "confidence_level": "Disputed. That it removed prominent men by mass vote is secure. The original intention is not recoverable with certainty; Hooper calls the question \"very much wide open\".",
+  "verdict_on_question": "Both. It could restrain leaders as a group while still being useful to one leader against another. The scholars differ on which side was the design and which the by-product.",
+  "who_benefited": "Kagan: whoever led the majority, first Cleisthenes, then Themistocles, then Pericles. Forsdyke and Ober: the people, whose authority over exile was displayed. Węcowski: the elite collectively, spared from open conflict. Barbato: the citizen community.",
+  "stated_vs_likely_motive": "Stated: to stop another Peisistratus. Kagan thinks this public aim also hid a precise one, to make Hipparchus cooperate without naming him. Forsdyke doubts that preventing tyranny was the aim; Hunt objects that ostracism needed no charge, so it could reach a dangerous man before any attempt was made.",
+  "evidence_of_organisation": "[Andocides] 4.4 says men with political associates and confederates had an advantage. Kagan assumes that leaders could deliver votes. Against this, Hunt doubts that even the most influential politician could aim an ostracism reliably, and Forsdyke, followed by Barbato, rejects manipulation as the explanation of the Hyperbolus case. Barbato treats the pact story as a late fourth-century invention.",
+  "aftermath_for_target": "Mild by Greek standards: a fixed term, property kept, little stigma, and some men returned to distinguished careers (Forsdyke via Hunt). That mildness is central to her case that it replaced a harsher politics of exile.",
+  "scholarly_positions": [
+    "Kagan 1961: Cleisthenes made it to check the friends of the tyrants and win their leader's cooperation, and also to check future tyrants. It worked as a threat. Political use was not a perversion; it was a safety valve against civil strife.",
+    "Forsdyke 2005 (via Hunt): before democracy, elite factions exiled each other wholesale. Ostracism put that power in the people's hands in a mild, limited and symbolic form. She rejects prevention of tyranny as the aim.",
+    "Hunt 2006: accepts most of Forsdyke but keeps fear of tyranny as one real motive among several.",
+    "Ober 2007 (via Rhodes): a controlled \"annual reperformance of the revolutionary moment\" of 508/7. Rhodes doubts the wider theory of a spontaneous revolutionary people.",
+    "Mann and Siewert (via Barbato): control of influential men for the sake of equality; pressure on the elite to respect the community's norms.",
+    "Barbato 2021: it policed honour in two directions, punishing men who claimed too much of it and men whose conduct was shameful. He rejects elite competition as the main explanation.",
+    "Węcowski 2022 (via Hooper and publisher abstracts): a deliberate prisoner's dilemma. Any leader might gain by calling a vote, but none could be sure of surviving it, so all did better by cooperating.",
+    "Hooper 2023: praises Węcowski's survey of the evidence but is not persuaded about purpose. Short-term aims overtaken by events are just as plausible."
+  ],
+  "common_misconceptions": [
+    "That the purpose is known. The ancient explanations differ and the earliest detailed ones are from the fourth century.",
+    "That modern scholars all see it as a weapon of faction, or all as a shield against tyrants.",
+    "That ostracism was a punishment for a crime. No charge was needed, and Diodorus says it was not for punishing wrongdoing.",
+    "That use against a rival shows the law had been corrupted. Kagan argues that it was built to be used politically."
+  ],
+  "influence_or_parallel": "Węcowski argues that similar practices elsewhere are later and probably modelled on Athens (chapter 1 abstract). The prisoner's dilemma is a modern analogy, not something Athenians described.",
+  "ancient_vs_modern_terms": "Stasis is faction or civil strife, wider than party politics. Phthonos can mean envy or justified indignation (Barbato). Time means honour, but also office and standing. Kagan's \"party\" and \"vote of confidence\" are modern terms and should not be taken literally.",
+  "link_to_central_question": "It shows why \"both\" is a real answer and not a dodge. The same feature, a mass vote without a charge, made ostracism a restraint on every leader and an opening for any leader with followers. The live dispute is how well a leader could aim it.",
+  "best_example": "Kagan's sword in its sheath: on his reading, the law worked for twenty years without being used, because Hipparchus preferred cooperation to exile. This is his inference, not a report in any ancient source.",
+  "exact_quotes": [
+    {
+      "quote": "it was also used to remove any other person who seemed to be too great",
+      "source": "[Aristotle], Ath. Pol. 22.6, tr. H. Rackham (Loeb)"
+    },
+    {
+      "quote": "not for the purpose of punishing wrongdoing, but in order to lower through exile the presumption of men who had risen too high",
+      "source": "Diodorus 11.55.3, tr. C. H. Oldfather (Loeb)"
+    },
+    {
+      "quote": "That the device was from the beginning used for political purposes must not be regarded as a perversion of its original aim.",
+      "source": "Donald Kagan, \"The Origin and Purposes of Ostracism\", Hesperia 30 (1961), p. 401"
+    },
+    {
+      "quote": "It was a safety valve that helped avoid the explosion of stasis",
+      "source": "Kagan 1961, p. 401"
+    },
+    {
+      "quote": "Athenian democracy was not so much concerned with policing intra-elite conflict as much as it was designed to foster a balance between competitive and cooperative values",
+      "source": "Matteo Barbato, Classical Quarterly 71 (2021), abstract"
+    },
+    {
+      "quote": "in the absence of political organizations even the most influential politician would have trouble directing an ostracism in the direction he wanted",
+      "source": "Peter Hunt, review of Forsdyke, BMCR 2006.06.02"
+    },
+    {
+      "quote": "the underlying question of Athenian ostracism and its original purpose(s) remains very much wide open",
+      "source": "Thomas Hooper, review of Węcowski, BMCR 2023.08.53"
+    },
+    {
+      "quote": "those who have political associates and confederates have an advantage over the rest",
+      "source": "[Andocides] 4.4, tr. K. J. Maidment (Loeb)"
+    }
+  ],
+  "urls": [
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0046:chapter=22",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0058:book=3:section=1284a",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0058:book=3:section=1284b",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0058:book=5:section=1302b",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0058:book=5:section=1308b",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0018:speech=4:section=4",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0084:book=11:chapter=55",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0200:book=8:chapter=73",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0009:chapter=7",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0066:chapter=22",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0051:chapter=11",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:2008.01.0055:chapter=14",
+    "https://www.ascsa.edu.gr/uploads/media/hesperia/147043.pdf",
+    "https://www.cambridge.org/core/product/BBCCE4B7D565DE1E93A10F71B8BF17B2/core-reader",
+    "https://bmcr.brynmawr.edu/2023/2023.08.53/",
+    "https://bmcr.brynmawr.edu/?p=24656",
+    "https://bmcr.brynmawr.edu/?p=25321",
+    "https://academic.oup.com/book/44884",
+    "https://academic.oup.com/book/44884/chapter/384622494"
+  ],
+  "access_status": [
+    "[Aristotle], Ath. Pol. 22 (Rackham): chapter read in full",
+    "Aristotle, Politics 1284a-b (3.13), 1288a (3.17), 1302b (5.3), 1308b (5.8), Rackham: each section read in full; the rest of the books not read",
+    "[Andocides] 4 (Maidment): sections 1-8, 35, 36, 39 and 40 read; the rest not read",
+    "Diodorus 11.55 (Oldfather): chapter read with notes",
+    "Thucydides 8.73, Plutarch Aristides 7, Themistocles 22, Nicias 11, Pericles 14: chapters read in full",
+    "Kagan 1961: read in full from the scanned PDF (Greek garbled in the text layer)",
+    "Barbato 2021: main text read in full; footnotes only in part",
+    "Hooper on Węcowski and Hunt on Forsdyke: reviews read in full",
+    "Rhodes on Raaflaub, Ober and Wallace: read in part, including the whole paragraph on Ober",
+    "Węcowski 2022: publisher abstracts only, read through a summarising tool; the book and chapter 1 are paywalled",
+    "Forsdyke 2005, Ober, Mann, Siewert: not accessed; known only through the reviews and Barbato"
+  ],
+  "uncertain": []
+}

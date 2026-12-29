@@ -1,0 +1,128 @@
+{
+  "name": "Kept in law, never used again: ostracism after Hyperbolus",
+  "date": "From about 416 BC to the 320s BC. The law was still in force when the Aristotelian Constitution of the Athenians was written (Ath. Pol. 43.5, usually dated about 328-325).",
+  "place": "Athens.",
+  "key_people": "The Athenian assembly; the author of Ath. Pol.; Leogoras (father of Andocides) and Speusippus, in the first known graphe paranomon; Aristophon of Azenia; Aeschines. Modern: Hansen, Rhodes, Christ, Whitehead, Wecowski, Heftner.",
+  "geography": "Not relevant beyond Athens.",
+  "what_happened": "After Hyperbolus no ostracism is recorded, but the law was not repealed. Ath. Pol. 43.5 says that in the sixth prytany (one of ten divisions of the council year) the assembly votes on whether to hold one. If that was done every year, Athenians kept being asked and kept saying no for about 90 years, with likely breaks under the oligarchies. No source records an actual vote or its numbers. Meanwhile the graphe paranomon, a prosecution of anyone who proposed an illegal decree, appears in the record from 415 and became a regular way to fight politicians in court.",
+  "who_could_attend_and_speak": "The yearly question went to the ordinary assembly of citizens. Ath. Pol. does not say whether it was debated. In the courts, by contrast, both accuser and accused spoke, which ostracism did not allow ([Andocides] 4.3 complains of this).",
+  "who_decided": "The assembly decided whether to hold an ostracism. In a graphe paranomon a citizen jury decided. In the 415 case Andocides says all 6,000 jurors sat, the same number as the ostracism threshold; I found no source linking the two.",
+  "role_of_the_people": "The people kept the power and did not use it. Whether they refused by choice each year or passed over a dead formality is not recorded.",
+  "who_was_excluded": "Not discussed in the sources read. The assembly and juries were made up of citizen men. [uncertain]",
+  "mechanism": "Two steps: a yearly yes-or-no question, then a sherd vote if the answer was yes. The first step let the law sit idle without repeal. The graphe paranomon worked differently: it attacked a proposal and its proposer, needed a charge, gave the defendant a hearing, and could be used any number of times against any number of men.",
+  "outcome_and_durability": "The question was still on the calendar in the 320s, about 90 years after the last use. Democracy itself was curtailed in 322, and no later ostracism is known. [The 322 date is general knowledge.]",
+  "primary_passages": [
+    "[Aristotle], Ath. Pol. 43.5: the yearly question in the sixth prytany, beside complaints against malicious accusers and broken promises to the people",
+    "Philochorus FGrH 328 F 30: a preliminary vote 'before the 8th Prytany'; the practice ended after Hyperbolus",
+    "Scholion on Aristophanes, Knights 855: the law was not used later 'because of the weakness' in Athenian affairs",
+    "Plutarch, Aristides 7.3-4 and Nicias 11: abandoned out of disgust",
+    "Andocides 1.17, 1.22: Leogoras prosecutes Speusippus for an illegal proposal (events of 415)",
+    "Aeschines 3.191, 3.194: illegal-motion trials in earlier days; Aristophon's 75 acquittals",
+    "[Andocides] 4.3-6, 35: a fourth-century argument against ostracism, comparing it with trial"
+  ],
+  "gap_from_events": "Ath. Pol. 43.5 describes its own day. Andocides 1 was delivered about 15 years after 415. Aeschines 3 dates from 330. Philochorus wrote roughly 100 to 150 years after Hyperbolus, Plutarch about 500. The scholion is of unknown date.",
+  "source_conflicts": "Why it stopped: disgust at the choice of Hyperbolus (Plutarch); weakness in public affairs (scholion on Knights 855); Philochorus only links the end to Hyperbolus and gives no further reason. Plutarch writes that the people 'put an end to it', and the scholion that it 'ended with him', yet Ath. Pol. 43.5 shows the yearly question still in the law. Timing: 'sixth prytany' (Ath. Pol.) and 'before the 8th' (Philochorus) can be reconciled if the second refers to the whole procedure.",
+  "evidence_type": "Literary only for the fourth century. No fourth-century ostracism sherds were reported in anything read for this item.",
+  "source_bias": "Plutarch explains the end by a moral, that a noble penalty was wasted on a base man. Barbato says he supplied his own views to explain why the practice vanished. Aeschines praises the old illegal-motion trials because he was bringing one. Ath. Pol. lists duties and does not say whether the vote was a live issue.",
+  "confidence_level": "Secure: still in the law in the 320s, and no known use after Hyperbolus. Disputed: why it lapsed, and whether the graphe paranomon replaced it.",
+  "verdict_on_question": "Unclear for the fourth century, since it was not used. Its idleness suggests Athenians found better tools, or that the threat alone was enough.",
+  "who_benefited": "Unknown. In general, leading politicians no longer faced ten years' exile without a charge, but they faced repeated prosecution instead.",
+  "stated_vs_likely_motive": "Ancient reason: disgust or civic weakness. Modern reasons: ostracism was a blunt tool (Rhodes, second-hand); the courts did the same job better (Hansen, second-hand); it was still working as a silent deterrent (Wecowski, through Hooper).",
+  "evidence_of_organisation": "None for an ostracism after Hyperbolus. Aeschines says illegal-motion cases were brought by political rivals and even by friends, so the contest between leaders moved to the courts and did not stop.",
+  "aftermath_for_target": "No targets after Hyperbolus. For comparison, Aeschines says Aristophon boasted of being acquitted 75 times on illegal-motion charges: a politician could be attacked again and again and stay in public life.",
+  "scholarly_positions": [
+    "Hansen (1999, p. 205, reported by Lyttkens, Tridimas and Lindgren): about 415 ostracism was for practical purposes replaced by the graphe paranomon as a way to discipline politicians.",
+    "Lyttkens, Tridimas and Lindgren (2017 working paper, read in part): the change moved the focus from individuals to decisions, and the Sicilian disaster made that attractive.",
+    "Rhodes (1994, via Wikipedia): ostracism was abandoned because it was too imprecise, and more targeted ways to hold office-holders to account took over.",
+    "Whitehead (via Wikipedia): rejects the replacement idea, since the graphe paranomon was a legal process with a crime and shame attached and ostracism was not.",
+    "Christ (1992, extract read): the matters in Ath. Pol. 43.5 were tools for controlling behaviour against the people's interests, 'symbolic, as well as practical', and were most likely grouped in the early years of the restored democracy.",
+    "Wecowski (2022, extract and review): Athenians kept it 'on the books' for at least 80 years after the democracy was restored; 403 meant almost a fresh start for it. Hooper reports that he calls it a 'constitutional fossil' that still did its job.",
+    "Barbato (2021): never formally abolished, simply fell into disuse.",
+    "Heftner (2012, search summary only): treats the stasis law, ostracism and graphe paranomon together as ways to manage conflict."
+  ],
+  "common_misconceptions": [
+    "That Athens abolished ostracism after Hyperbolus.",
+    "That the graphe paranomon was created in 415 to replace it. 415 is only the first case we know of; its date of origin is not recorded.",
+    "That we have records of yearly 'no' votes. We have the rule, not the results.",
+    "That exile and political prosecution ended with ostracism."
+  ],
+  "influence_or_parallel": "The link between ostracism and graphe paranomon is an overlap in time (last known use of one, first known use of the other, both about 415) plus some overlap in purpose. No ancient source read here says one replaced the other.",
+  "ancient_vs_modern_terms": "Graphe paranomon: public prosecution for an illegal proposal. Prytany: one-tenth of the council year. Probole: a preliminary complaint voted on in the assembly. Sycophant: a malicious accuser, not a flatterer. Kyria ekklesia: the principal assembly meeting of a prytany.",
+  "link_to_central_question": "Athenians kept the shield on the wall and stopped taking it down. If the graphe paranomon did take over, they had moved from removing a man without a charge to trying a proposal with a hearing. That answers the main complaint against ostracism, but rivals used the new tool against each other just as readily.",
+  "best_example": "Every year, in the sixth prytany, the assembly was still due to be asked whether it wanted an ostracism, some 90 years after the last one. Second choice: Aristophon boasting of 75 acquittals.",
+  "exact_quotes": [
+    {
+      "quote": "In the sixth prytany, in addition to the business already stated, the question is put to the vote whether it is desirable to hold a vote of ostracism or not",
+      "source": "[Aristotle], Ath. Pol. 43.5, tr. Frederic G. Kenyon (Gutenberg)"
+    },
+    {
+      "quote": "they take a vote on the desirability of holding an ostracism",
+      "source": "[Aristotle], Ath. Pol. 43.5, tr. H. Rackham (Perseus)"
+    },
+    {
+      "quote": "no accusation has been made, no defence allowed, and the voting is secret",
+      "source": "[Andocides] 4, Against Alcibiades, tr. K. J. Maidment (Perseus), section 3"
+    },
+    {
+      "quote": "After him the practice was abandoned",
+      "source": "Philochorus F 30, as translated on John Paul Adams' CSUN source page (translator not named on the page)"
+    },
+    {
+      "quote": "they did not employ the law later on, because of the weakness which came about in Athenian public affairs",
+      "source": "Scholion on Aristophanes, Knights 855, as translated on John Paul Adams' CSUN source page (translator not named on the page)"
+    },
+    {
+      "quote": "brought an action against Speusippus for making an illegal proposal",
+      "source": "Andocides 1.17, tr. K. J. Maidment (Perseus)"
+    },
+    {
+      "quote": "Once the famous Aristophon of Azenia dared in your presence to boast that he had been acquitted seventy-five times on charge of making illegal motions.",
+      "source": "Aeschines 3.194, tr. Charles Darwin Adams (Perseus)"
+    },
+    {
+      "quote": "they are all symbolic, as well as practical, instruments for controlling behaviour inimical to the demos' interests",
+      "source": "Matthew R. Christ, Classical Quarterly 42 (1992), extract"
+    },
+    {
+      "quote": "This suggests that ostracism was never formally abolished but simply fell into disuse.",
+      "source": "Barbato, Classical Quarterly 2021, n. 92"
+    }
+  ],
+  "urls": [
+    "https://www.gutenberg.org/cache/epub/26095/pg26095.txt",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0046%3Achapter%3D43",
+    "https://lexundria.com/plut_arist/7/prr",
+    "https://fgh.perseids.org/read/greekLit/tlg0007/tlg038/perseus-eng2/11.1-12.1",
+    "https://www.csun.edu/~hcfll004/ostracis.html",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0018%3Aspeech%3D1%3Asection%3D17",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0002%3Aspeech%3D3%3Asection%3D194",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0018%3Aspeech%3D4%3Asection%3D2",
+    "https://www.cambridge.org/core/journals/classical-quarterly/article/ostracism-sycophancy-and-deception-of-the-demos-arist-athpol-435/6DFE6D0DB882EA2C383D2BE2AF500C57",
+    "https://www.cambridge.org/core/product/BBCCE4B7D565DE1E93A10F71B8BF17B2/core-reader",
+    "https://bmcr.brynmawr.edu/2023/2023.08.53/",
+    "https://academic.oup.com/book/44884/chapter/384626534",
+    "https://lucris.lub.lu.se/ws/portalfiles/portal/28268064/wp17_10.pdf",
+    "https://en.wikipedia.org/wiki/Graphe_paranomon",
+    "https://en.wikipedia.org/wiki/Hyperbolus",
+    "https://riviste.unimi.it/index.php/Dike/article/download/3490/3665/12649"
+  ],
+  "access_status": {
+    "Ath. Pol. 43.5 (Kenyon; Rackham)": "passage read in both",
+    "Plutarch, Aristides 7 and Nicias 11": "chapters read",
+    "Philochorus F 30 and scholion on Knights 855 (CSUN page)": "translations read; Greek not checked",
+    "Andocides 1.17 and 1.22 (Maidment)": "sections read, with note identifying the graphe paranomon",
+    "Aeschines 3.191 and 3.194 (Adams)": "sections read",
+    "[Andocides] 4": "read in part",
+    "Christ 1992": "extract and visible notes only",
+    "Barbato 2021": "read in part",
+    "Hooper, BMCR 2023.08.53": "read in full",
+    "Wecowski 2022, epilogue": "publisher's extract only, partly through a page summariser",
+    "Lyttkens, Tridimas and Lindgren 2017": "read in part (passages on ostracism); working paper, published 2018",
+    "Wikipedia, Hyperbolus and Graphe paranomon": "read in part; used only to report Rhodes and Whitehead",
+    "Heftner, Dike 15 (2012)": "not accessed (bot check); search summary only",
+    "Rhodes 1994; Hansen 1999; Whitehead": "not accessed"
+  },
+  "uncertain": [
+    "who_was_excluded"
+  ]
+}
