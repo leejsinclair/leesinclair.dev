@@ -23,7 +23,7 @@ export const athensMilestones: AthensMilestone[] = [
     year: 594,
     when: "594 BC or a few years later",
     title: "One set of laws for rich and poor",
-    text: "In his own poem, Solon says he wrote laws alike for the lowly and the noble. High office still depends on wealth.",
+    text: "In his own poem, Solon says he wrote laws alike for the lowly and the noble. Property, no longer birth, is the test for office.",
   },
   {
     year: 594,
@@ -109,5 +109,5 @@ export const athensTimelineCopy = {
   coveredLabel: "In this essay's period",
   /** Contains markup: titles are set in <cite>. */
   sourcesHtml:
-    "Most dates are conventional, and several are disputed. Main sources: Solon, fr. 36, and the <cite>Athenian Constitution</cite>, chapters 5 to 9, 14, 19, 21, 22 and 25 to 27. The historians' views come from P. J. Rhodes' review of <cite>Origins of Democracy in Ancient Greece</cite>.",
+    "Most dates are conventional, and several are disputed. Main sources: Solon, fr. 36, and the <cite>Athenian Constitution</cite>, chapters 3, 5 to 9, 14, 19, 21, 22 and 25 to 27. The historians' views come from P. J. Rhodes' review of <cite>Origins of Democracy in Ancient Greece</cite>.",
 };
