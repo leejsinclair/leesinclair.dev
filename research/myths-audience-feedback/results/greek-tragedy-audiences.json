@@ -1,0 +1,50 @@
+{
+  "name": "Euripides' two Hippolytus plays, and Phrynichus' Capture of Miletus",
+  "author": "Euripides and Phrynichus, Athenian tragic poets. Main reporters: Herodotus, and the anonymous ancient preface (hypothesis) to Hippolytus, usually credited to Aristophanes of Byzantium.",
+  "date": "[uncertain] Surviving Hippolytus: 428 BC by the usual dating. The lost Hippolytus: undated, usually placed earlier. Capture of Miletus: after the city fell in 494 BC; traditionally 493/2, but Roisman and Ryan put it after 480/79. Herodotus wrote later in the fifth century.",
+  "place": "Athens, at the dramatic festivals",
+  "evidence_type": "Textual testimony: a historian's report (Miletus), and an ancient editor's note plus fragments (Hippolytus)",
+  "transmission_medium": "Stage, by named authors working from myth or recent events. Not evidence about oral tellers.",
+  "claim_addressed": "B (audience mechanism) and C (theatre analogy)",
+  "direction": "B: mixed. Miletus shows a strong audience reaction followed by official action against a play, but the result was suppression, not revision. Hippolytus is often told as a rewrite after offence, but the audience's part is inferred. C: supports the reinterpretation half, since one poet staged the same myth twice; it gives no evidence of adjustment during a run.",
+  "what_the_source_says": "Miletus: Herodotus (6.21) says that when Phrynichus staged his Capture of Miletus the spectators fell to weeping, the Athenians fined him a thousand drachmas for reminding them of their own calamities, and they ordered that no one should put the play on in future. He tells it as proof of how deeply Athens grieved for Miletus. Hippolytus: the ancient preface says the surviving play is the second, that it was evidently written later, and that what was unseemly and open to reproach has been corrected in it. It also records a first prize. It does NOT say that the audience objected, that the first play lost, or that Euripides rewrote because of either. Those steps are modern reconstruction. Gibert (1997) argues that even the order of the plays rests on weak evidence, and calls the 'correction' theory speculative.",
+  "key_figures": "Fine: 1,000 drachmas (Herodotus 6.21; repeated in the Suda). Contest result in the preface: Euripides first, Iophon second, Ion third, in the archonship of Epameinon, Olympiad 87, year 4. About twenty fragments of the lost Hippolytus survive, by Murray's count.",
+  "what_changed": "[uncertain] Hippolytus: probably the handling of Phaedra. In the lost play she apparently declared her love to Hippolytus herself, while in the surviving one she resists it. This is reconstructed from fragments and later echoes; the preface does not say what was corrected. Newton also argues that the surviving play reverses the order of the two deaths. Miletus: nothing in the play is known to have changed; it was removed from the stage.",
+  "what_stayed_fixed": "Hippolytus: the core myth, in which Phaedra desires her stepson, he is falsely accused, and Theseus brings about his death. Miletus: not applicable, as the text is lost.",
+  "who_drove_the_change": "Hippolytus: the author; his motive is unknown. Miletus: an authority. Herodotus says only 'the Athenians'. Ryan argues from the size of the fine and the ban that the citizen assembly was involved, sitting partly as a court. The audience wept, but the penalty was a public decision.",
+  "feedback_type": "Miletus: live reaction followed by punishment and censorship. Hippolytus: supposed disapproval, not directly attested.",
+  "observed_or_inferred": "Miletus: reported by Herodotus, who was writing decades later and was not a witness. Hippolytus: inferred.",
+  "timescale_of_change": "Between productions. Hippolytus: from one staging to a new play on the same myth, interval unknown. Miletus: a ban on all future use.",
+  "persistence": "Hippolytus: the version now regarded as the second survived complete and the other did not, but survival is not proof that audiences chose it. The bolder Phaedra may have lived on: Murray presumes Seneca used the earlier play as his model. Miletus: the play is lost. Whether the ban caused that is unknown.",
+  "teller_status": "Professional-level authors: tragic poets competing at public festivals",
+  "comparison_available": "Hippolytus: two plays by one author on one myth, but only one survives whole. Miletus: none.",
+  "collection_context": "Miletus: Herodotus uses the story to contrast Athenian sympathy with the indifference of the Sybarites, so it serves a point. Hippolytus: the preface is a scholar's note transmitted with the play, written long after the performance. Aristophanes' Frogs (405 BC) has Aeschylus attack Euripides for his Phaedras; it is comedy and does not say which play is meant.",
+  "criticisms_and_limits": "Gibert argues that nothing shows a trustworthy source behind the preface's claim, that doubting it also puts the 428 date and first prize in question, and that nobody knows how Euripides responded to failure. He notes that similar tales of offended audiences grew up around other Euripides plays. In 1997 he also said that, to his knowledge, the lost play's priority was universally accepted, so his doubt was a minority view. On Miletus, Ryan holds that Herodotus misread the phrase 'their own calamities', which he takes to mean the Persian destruction of Athens in 480. Ryan also argues that the ban covered any use of the play, not just restaging. Lloyd-Jones, quoted by Ryan, found the reported charge 'suspiciously aesthetic'.",
+  "competing_explanations": "Hippolytus: Euripides may have wanted a better tragedy (Murray's suggestion, though he also supposes the first play somehow failed; Griffin likewise prefers an aesthetic motive), or the order of the plays may be wrong. Miletus: political fear of Persia, guilt or embarrassment over Athens' part in the Ionian Revolt, or fresh memory of the sack of Athens, instead of simple grief.",
+  "best_example": "The theatre at Athens in tears over a play about a captured city, and the poet fined a thousand drachmas for it. The audience was moved as deeply as any playwright could wish, and the play was banned.",
+  "exact_quotes": [
+    "'the body of spectators fell to weeping, and the Athenians moreover fined the poet a thousand drachmas on the ground that he had reminded them of their own calamities; and they ordered also that no one in future should represent this drama.' Herodotus 6.21, trans. G. C. Macaulay",
+    "'That it is a later version is clear in the text; what was unseemly and open to reproach has been corrected.' Ancient argument to Hippolytus, trans. Gilbert Murray, introduction to his Hippolytus",
+    "'the theory of ‘correction’ remains speculative even in these circumstances.' Gibert 1997, note 28",
+    "'we do not know how Euripides responded to failure, and neither did the ancient scholars and biographers.' Gibert 1997, note 34",
+    "'But Phaedras and Stheneboeas? No! no harlotry business deformed my plays.' Aeschylus in Aristophanes, Frogs (line 1043 in the Greek), MIT Classics translation"
+  ],
+  "theatre_analogy_type": "Restaging for a new occasion, in the case of Hippolytus: the same author reworked the same myth as a new play. Miletus is neither, because the play was stopped, not adjusted. Neither case shows adjusting during a run; tragedies were normally written for a single festival performance (general background, not checked here).",
+  "overlap_with_existing_essays": "No direct overlap found. A text search of src/content and src/data found no treatment of Hippolytus, Phaedra, Phrynichus or Miletus. Greek myth itself appears in the Athena and Talos essays.",
+  "urls": [
+    "https://lexundria.com/hdt/6.21/mcly",
+    "https://archive.org/details/cu31924014274058",
+    "https://resolve.cambridge.org/core/journals/classical-quarterly/article/abs/euripides-hippolytus-plays-which-came-first/AB77A106F17245B6223D1AF448C66D63",
+    "https://ojs.utlib.ee/index.php/sht/article/download/6.A.1/ryan5/14188",
+    "http://classics.mit.edu/Aristophanes/frogs.pl.txt",
+    "https://grbs.library.duke.edu/index.php/grbs/article/download/6941/5003/14869",
+    "https://www.uni-koeln.de/phil-fak/ifa/zpe/downloads/1994/102pdf/102023.pdf",
+    "https://cs.uky.edu/~raphael/sol/sol-entries/phi/765",
+    "https://en.wikipedia.org/wiki/Hippolytus_(play)"
+  ],
+  "access_status": "Herodotus 6.21: read in full (Macaulay). Hippolytus preface: read as quoted in Murray's introduction and cast page (Cornell scan, machine-read text), not in a Greek edition. Murray's printed equivalent for Olympiad 87.4 is garbled or differs between scans (429 and 439), so 428 is taken from Wikipedia and Newton. Gibert 1997: body paywalled; the opening line and the footnotes on the Cambridge page were read as far as note 45, not the main argument. Ryan 2005 (in German): read in full; Roisman, Rosenbloom, Munn, Marx and Lloyd-Jones are known only through it. Frogs: relevant passage read. Newton 1980: opening pages and search extracts. Luppe 1994, on papyrus scraps of the lost play's plot summary: opening pages only. Suda entry: read. Barrett's 1964 commentary and Griffin 1990: not accessed; Griffin is reported by Gibert.",
+  "uncertain": [
+    "date",
+    "what_changed"
+  ]
+}

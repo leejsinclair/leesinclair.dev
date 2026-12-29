@@ -1,0 +1,50 @@
+{
+  "name": "Alexander the Great given native parents: Persia and Egypt",
+  "author": "Firdausi (Shahnama); anonymous author known as Pseudo-Callisthenes (Alexander Romance); anonymous Zoroastrian author (Book of Arda Viraf); modern analysis by Warner and Warner, and Mahmoud Omidsalar",
+  "date": "[uncertain] Persian parentage was current by the early ninth century AD: Dinawari (d. 896) and Tabari (d. 922) knew it (Warner, pp. 16-17). Shahnama: about AD 1010, from general knowledge. The Romance's materials were written down about AD 140-340 (Harland). Arda Viraf's date was not checked.",
+  "place": "Iran and Egypt, both conquered by Alexander",
+  "evidence_type": "Textual comparison across rival traditions",
+  "transmission_medium": "Mixed: written chronicle, epic and romance. Omidsalar's abstract also refers to Alexander's popularity in oral tradition. This is not evidence of a live audience changing a tale.",
+  "claim_addressed": "A mainly; C (restaging for a new public)",
+  "direction": "A: supports strongly, though who made the change is disputed. B: no direct evidence; no audience reaction is recorded. C: supports the restaging half.",
+  "what_the_source_says": "In the Shahnama, Sikandar is the elder son of the Persian king Darab and Nahid, daughter of Failakus (Philip). Darab sends her home; Philip passes the boy off as his own. His war with Dara is therefore a war between half-brothers, and he takes the throne as an heir. In the Greek Alexander Romance his father is Nectanebus, the last native king of Egypt. In the Zoroastrian Book of Arda Viraf he is 'the accursed Alexander, the Roman', who burned the scriptures and killed the priests.",
+  "key_figures": "About 2,408 couplets on Alexander in the Shahnama (Omidsalar abstract). Wikipedia says roughly 2,500 verses.",
+  "what_changed": "Parentage, legitimacy and moral standing: from accursed destroyer in a Zoroastrian text to rightful king in the national epic.",
+  "what_stayed_fixed": "A foreign-raised conqueror defeats the Persian king and takes his empire.",
+  "who_drove_the_change": "Disputed. Warner: writers legitimating the conqueror, with the Persian story substituted for the Egyptian one. Omidsalar lists several possibilities that may overlap: Iranians softening defeat, Alexander's own propagandists, or mixed Greco-Persian and Greco-Egyptian nobility.",
+  "feedback_type": "None recorded",
+  "observed_or_inferred": "Inferred",
+  "timescale_of_change": "Across generations",
+  "persistence": "Yes. The Persian parentage was known by the ninth century and became part of the national epic.",
+  "teller_status": "Authors, compilers and translators",
+  "comparison_available": "Strong: the same historical figure given a local royal father in two conquered countries, plus a hostile portrait from within Iran.",
+  "collection_context": "Literary texts, not recorded performances.",
+  "criticisms_and_limits": "Omidsalar says the face-saving explanation is plausible but 'this plausibility is not the same thing as proof'. The 'accursed' and 'rightful heir' portraits should not be presented as a simple before and after: they come from different circles, religious and epic, and their relative dates were not established here. Warner is early twentieth-century scholarship with dated attitudes.",
+  "competing_explanations": "Propaganda by the conqueror; elites of mixed descent; literary borrowing from the Egyptian version.",
+  "best_example": "Alexander takes the dying Dara's head on his lap, weeps, and says 'we twain are of one root and piece'. The conquest of Persia has become a family tragedy.",
+  "exact_quotes": [
+    "'Because we twain are of one root and piece: Why for ambition should we wreck our race?' Sikandar to the dying Dara, Shahnama, Warner translation, vol. 6, reign of Dara. Text from OCR; check the page.",
+    "'None named Darab, / Sikandar was the son and Cesar sire' Shahnama, Warner, vol. 6, p. 26. OCR; the book prints Caesar.",
+    "'What Egyptians had done the Persians could do, the necessary story was substituted for that of Nectanebus' Warner and Warner, vol. 6, p. 16.",
+    "'the accursed Alexander, the Roman, who was dwelling in Egypt' Book of Arda Viraf, ch. 1, Haug and West translation.",
+    "'this plausibility is not the same thing as proof' Omidsalar, abstract."
+  ],
+  "theatre_analogy_type": "Restaging for a new era: the same plot recast so that a new public can own the hero.",
+  "overlap_with_existing_essays": "None found on Alexander. The theme of a myth legitimating a king overlaps with marduk-after-the-battle.md.",
+  "urls": [
+    "https://archive.org/details/shahnamaoffirdau06arth",
+    "https://avesta.org/mp/viraf.html",
+    "https://www.philipharland.com/Blog/2022/10/egyptian-wisdom-king-nektanebos-the-astrologer-and-diviner-in-the-alexander-romance/",
+    "https://jls.um.ac.ir/article_30525.html?lang=en",
+    "https://asia-archive.si.edu/learn/shahnama/iskandar",
+    "https://en.wikipedia.org/wiki/Alexander_the_Great_in_the_Shahnameh"
+  ],
+  "access_status": "Warner vol. 6: relevant passages read in OCR text. Arda Viraf ch. 1: read. Harland's Romance page: parts read; Nectanebus as father taken from Warner's summary. Omidsalar: English abstract only. Smithsonian and Wikipedia: relevant passages. Encyclopaedia Iranica and a University of Exeter thesis: blocked, not read.",
+  "related_leads": [
+    "Herodotus says the Egyptians likewise claimed Cambyses, their Persian conqueror, as the son of an Egyptian princess, Nitetis (reported by Warner, p. 16; open Herodotus 3.2 before using).",
+    "Encyclopaedia Iranica articles on Alexander, blocked to automated access."
+  ],
+  "uncertain": [
+    "date"
+  ]
+}
