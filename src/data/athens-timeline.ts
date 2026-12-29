@@ -98,3 +98,16 @@ export const athensMilestones: AthensMilestone[] = [
     text: "Historians differ on the start. Paul Cartledge says Cleisthenes. Kurt Raaflaub says Ephialtes and the changes that followed. By now both would call Athens a democracy, though women, slaves and resident foreigners had no vote.",
   },
 ];
+
+export const athensTimelineCopy = {
+  jumpLink: "See this period on the timeline",
+  heading: "From Solon to Democracy",
+  period: (from: number, to: number) =>
+    `The gold entries fall in the period this essay covers, ${from} to ${to} BC.`,
+  runsOn: "The essay carries on after the timeline ends.",
+  /** Read out by screen readers on each highlighted milestone. */
+  coveredLabel: "In this essay's period",
+  /** Contains markup: titles are set in <cite>. */
+  sourcesHtml:
+    "Most dates are conventional, and several are disputed. Main sources: Solon, fr. 36, and the <cite>Athenian Constitution</cite>, chapters 5 to 9, 14, 19, 21, 22 and 25 to 27. The historians' views come from P. J. Rhodes' review of <cite>Origins of Democracy in Ancient Greece</cite>.",
+};

@@ -3,7 +3,10 @@
  * Timeline of Athenian democracy, shared by every essay on the subject. `from` and `to` are
  * years BC and mark the period the essay covers; milestones inside it are highlighted.
  */
-import { athensMilestones } from "../data/athens-timeline";
+import {
+  athensMilestones,
+  athensTimelineCopy as copy,
+} from "../data/athens-timeline";
 
 interface Props {
   from: number;
@@ -23,10 +26,10 @@ const milestones = athensMilestones.map((milestone) => ({
   id="timeline"
   aria-labelledby="timeline-title"
 >
-  <h2 id="timeline-title">From Solon to Democracy</h2>
+  <h2 id="timeline-title">{copy.heading}</h2>
   <p class="timeline-note">
-    The gold entries fall in the period this essay covers, {from} to {to} BC.
-    {to < lastYear && " The essay carries on after the timeline ends."}
+    {copy.period(from, to)}
+    {to < lastYear && ` ${copy.runsOn}`}
   </p>
 
   <ol role="list">
@@ -35,9 +38,7 @@ const milestones = athensMilestones.map((milestone) => ({
         <li class:list={{ covered }}>
           <p class="timeline-when">
             {when}
-            {covered && (
-              <span class="timeline-tag">In this essay's period</span>
-            )}
+            {covered && <span class="timeline-tag">{copy.coveredLabel}</span>}
           </p>
           <h3>{title}</h3>
           <p>{text}</p>
@@ -46,13 +47,7 @@ const milestones = athensMilestones.map((milestone) => ({
     }
   </ol>
 
-  <p class="timeline-note">
-    Most dates are conventional, and several are disputed. Main sources: Solon,
-    fr. 36, and the <cite>Athenian Constitution</cite>, chapters 5 to 9, 14, 19,
-    21, 22 and 25 to 27. The historians' views come from P. J. Rhodes' review of <cite
-      >Origins of Democracy in Ancient Greece</cite
-    >.
-  </p>
+  <p class="timeline-note" set:html={copy.sourcesHtml} />
 </section>
 
 <style>
@@ -69,7 +64,7 @@ const milestones = athensMilestones.map((milestone) => ({
     font-size: var(--step--1);
   }
 
-  .timeline cite {
+  .timeline :global(cite) {
     font-style: italic;
   }
 

@@ -13,6 +13,7 @@ import type { GetStaticPaths } from "astro";
 import Base from "../../layouts/Base.astro";
 import SEO from "../../components/SEO.astro";
 import AthensTimeline from "../../components/AthensTimeline.astro";
+import { athensTimelineCopy } from "../../data/athens-timeline";
 import { contentPillars } from "../../data/editorial";
 
 export const getStaticPaths = (async () => {
@@ -54,7 +55,7 @@ const { Content } = await render(entry);
         {
           athensTimeline && (
             <p class="essay-timeline-link">
-              <a href="#timeline">See this period on the timeline</a>
+              <a href="#timeline">{athensTimelineCopy.jumpLink}</a>
             </p>
           )
         }
