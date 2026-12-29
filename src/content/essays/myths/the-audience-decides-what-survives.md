@@ -5,7 +5,7 @@ dek: "Storytellers adjust a tale to the room, much as actors do during a run. Wh
 tldr:
   summary: "Audiences clearly change how a story is told on the night. I found no source that follows one audience's reaction through to a permanent change in a folktale. The better explanation is that tellers and writers propose changes, and the people who listen, read and retell decide which ones last."
   points:
-    - "On the night, listeners matter. A Turkish minstrel cut his opening when the audience did not respond, and a Balkan singer let the Muslims win when he sang for Muslims."
+    - "On the night, listeners matter. A Turkish minstrel cut his opening when the audience did not respond, and a Balkan singer let the Muslim side win the battles in his songs when he sang for Muslims."
     - "Lasting change works more like selection. A folklore theory from 1929 says a tale only becomes folklore once a community adopts it."
     - "Theatre shows this well. Nahum Tate never said his audience asked for a happy King Lear, but his ending held the stage, in whole or part, from 1681 to 1838."
     - "Audiences also hold stories in place. Yoruba experts interrupt a chanter who gets a detail wrong."
@@ -35,7 +35,7 @@ The hunch is half right. Audiences change the telling. What they do to the tale 
 
 The best evidence comes from people who watched storytellers at work. Albert Lord studied epic singers in Yugoslavia, who composed as they performed. Their listeners came and went, so a singer stretched the song for a keen crowd and shortened it for a restless one. In Lord's words, "the length of the song depends upon the audience".
 
-Sometimes the content moved too. Lord describes a blind beggar, Stjepan Majstorović, who picked his songs to suit the company. For Muslim listeners he chose Muslim songs, or sang his own "in such a way that the Moslems won the battles".
+Sometimes the content moved too. Lord describes a blind beggar, Stjepan Majstorović, who "had to please his audience or else expect no reward". For Muslim listeners he sang Muslim songs, or changed his own so that the Muslim side won the battles in the story.
 
 That is the actor reading the house. But these singers were fitting a song to whoever was in front of them, and the next audience could get a different version. I have not found a source that follows a particular audience's reaction through to a permanent change in a folktale.
 
@@ -47,15 +47,15 @@ In 1929 Roman Jakobson and Petr Bogatyrev offered a different way to think about
 
 On this view a teller can change a story for any reason, or by accident. The change lasts if somebody wants to hear it again.
 
-It would explain how stories come to resemble the people who tell them. Around 1900 the founder of the Gonja state, in what is now Ghana, was said to have had seven sons, one for each of its seven divisions. Some sixty years later two divisions had disappeared, and so had two of the sons. Nobody recorded an audience objecting. Jack Goody and Ian Watt, who described the case in 1963, thought people remember what still matters to them and usually forget the rest.
+That would explain how stories come to resemble the people who tell them. Around 1900 the founder of the Gonja state, in what is now Ghana, was said to have had seven sons, one for each of its seven divisions. Some sixty years later two divisions had disappeared, and so had two of the sons. Nobody recorded an audience objecting. Jack Goody and Ian Watt, who described the case in 1963, thought people remember what still matters to them and usually forget the rest.
 
 ## The Happy Lear
 
 Theatre leaves better records, and they show the same pattern.
 
-In 1681 Nahum Tate rewrote _King Lear_ so that Cordelia lives and marries Edgar. It looks like a playwright giving the crowd what it wants, which Aristotle was already complaining about: the poet, he said, "is guided in what he writes by the wishes of his audience". But Tate gave other reasons. The love story made the plot more regular, he explained, and a happy ending followed. He worried about so bold a change "till I found it well receiv'd by my Audience".
+In 1681 Nahum Tate rewrote _King Lear_ so that Cordelia lives and marries Edgar. It looks like a playwright giving the crowd what it wants, which Aristotle had complained about long before: the poet, he said, "is guided in what he writes by the wishes of his audience". But Tate gave other reasons. The love story made the plot more regular, he explained, and a happy ending followed. He worried about so bold a change "till I found it well receiv'd by my Audience".
 
-He never says the audience asked for the new ending, but it kept it. Tate's version held the stage, in whole or part, until 1838. "In the present case the public has decided," wrote Samuel Johnson. When Edmund Kean restored the tragic ending in 1823, he played it for a few nights and went back to Tate.
+He never says the audience asked for the new ending, but the audience kept it. Tate's version held the stage, in whole or part, until 1838. "In the present case the public has decided," wrote Samuel Johnson. When Edmund Kean restored the tragic ending in 1823, he played it for a few nights and went back to Tate.
 
 The Brothers Grimm offer a case in print. Early in 1813 their friend Achim von Arnim passed on a mother's complaint about a tale in which one child slaughters another. She could not put the book in her children's hands. Wilhelm Grimm replied that he had foreseen the objection and it could not be changed.
 
