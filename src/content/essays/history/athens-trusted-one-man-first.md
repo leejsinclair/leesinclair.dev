@@ -1,6 +1,7 @@
 ---
 title: "Athens Trusted One Man First"
 date: 2026-12-29
+athensTimeline: { from: 594, to: 507 }
 dek: "On the edge of civil war, Athens handed its crisis to Solon because both sides could accept him. He freed the enslaved debtors, but the fight over power came back. What lasted was a structure that made people from different places govern together."
 tldr:
   summary: "Greeks argued in public long before democracy. When debt split Athens, both sides accepted one mediator, Solon, who ended enslavement for debt but could not settle who held power. Almost ninety years later Cleisthenes built tribes that each joined a city, a coastal and an inland district. That structure outlasted him."

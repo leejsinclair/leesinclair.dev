@@ -1,6 +1,7 @@
 ---
 title: "Athens Voted One Man Out"
 date: 2026-12-29
+athensTimeline: { from: 508, to: 416 }
 dek: "Ostracism let Athenians send a powerful man away for ten years, with no trial and no bloodshed. It could not tell them which man was the danger, and his rivals were happy to suggest one."
 tldr:
   summary: "Once a year Athenians could vote to exile one man for ten years, with no charge and no loss of property. It was a mild check on powerful men, and it could be reversed. But the vote only removed whoever drew the most sherds. When Pericles faced his main opponent in an ostracism, the opponent went and Pericles stayed."
