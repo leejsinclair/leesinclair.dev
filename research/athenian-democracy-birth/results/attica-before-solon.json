@@ -1,0 +1,99 @@
+{
+  "name": "Attica before Solon: aristocratic rule, Cylon and Draco",
+  "category": "crisis",
+  "date": "Second half of the 7th century BC. Cylon's Olympic victory: 640 (Eusebius). Coup: no ancient source opened gives a year. Thucydides ties it to an Olympic festival, so modern works give 636 or 632, and any Olympic year after the victory is possible. Draco's laws: 621/0 by convention, in the archonship of Aristaichmus (Ath. Pol. 4).",
+  "place": "Athens and Attica, with Megara as the outside backer of the coup.",
+  "key_people": "Cylon, Olympic victor and noble; Theagenes, tyrant of Megara and Cylon's father-in-law; Megacles, named as archon by Plutarch, and the Alcmaeonid family; the nine archons; the Council of the Areopagus; Draco; Epimenides of Crete, the purifier; Myron of Phlya, the prosecutor.",
+  "geography": "Megara is the neighbour state to the west. Theagenes supplied troops to his son-in-law, so the coup was partly a cross-border family venture. Inside Attica, Thucydides says the Athenians came in from the country to besiege the Acropolis, which implies that country people could be mobilised against a coup in the city. Plutarch (Solon 12) adds that Megara attacked during the later disturbances and that Athens lost Nisaea and Salamis.",
+  "what_happened": "The Ath. Pol. (3) describes a state run by magistrates chosen by birth and wealth: a king (basileus), a polemarch and an archon, later joined by six thesmothetai to make nine archons. The offices were first held for life, then for ten years, then for one. Ex-archons sat for life in the Areopagus, which had the formal duty of guarding the laws but in practice ran most of the state and punished offenders. According to Thucydides (1.126), Cylon, a noble and Olympic victor married to the daughter of Theagenes, asked Delphi for advice and was told to seize the Acropolis at the greatest festival of Zeus. He took it during the Olympic festival with troops from Theagenes and his own friends, meaning to become tyrant. The Athenians came in from the fields in a body and besieged him. As the siege dragged on most went home and left the nine archons with full powers. Cylon and his brother escaped. The starving remainder sat as suppliants at the altar, were led out on a promise of safety and were killed, some at the altars of the Awful Goddesses. The killers and their descendants were declared accursed and expelled, though they later returned. The Ath. Pol. (1) and Plutarch (Solon 12) report a trial, exile, the casting out of the dead and a purification by Epimenides. 'Not very long after', says the Ath. Pol. (4), Draco issued his ordinances. His homicide law is the one part known from an inscription. No ancient source opened here says that the Cylon affair caused Draco's laws; that link is a modern inference from the closeness in time.",
+  "who_could_attend_and_speak": "[uncertain] No source opened describes a regular assembly in this period with rules on attendance or speech. Thucydides shows the Athenians acting in a mass against Cylon and entrusting the siege to the archons, but does not describe a debate or vote. The council and assembly in Ath. Pol. 4 belong to the suspect 'constitution of Draco' and should not be used as evidence. Dissent appears only as violence, curse and exile.",
+  "who_decided": "The nine archons and the Areopagus. Thucydides says that at that time the nine archons handled most political business. The Ath. Pol. (3) says archons could settle cases on their own authority, and (8) that in early times the Areopagus itself chose and appointed the magistrates. Plutarch and the Ath. Pol. put the trial of the accursed before a court drawn from the nobility (300 jurors in Plutarch).",
+  "role_of_the_people": "They resisted. In Thucydides the people came in from the country 'one and all' and laid siege to Cylon, so this would-be tyrant had no popular rising behind him. They then left the outcome to the archons. This is mass action in defence of the existing order, not evidence of popular government. Herodotus does not mention a popular siege at all.",
+  "who_was_excluded": "Those without the birth and wealth required for office. The Ath. Pol. (2) says the many had virtually no share in anything. Women, slaves and foreigners had no recorded voice.",
+  "mechanism": "Three devices appear. (1) Office by birth and wealth, with life membership of the Areopagus, kept power in a small circle. (2) Religious sanction: supplication, curse, exile and purification dealt with a killing that ordinary politics could not settle. (3) Written law: Draco's homicide law set out who judges (the kings and the 51 ephetai), who may pardon (the victim's father, brother or sons, then cousins, then ten chosen phratry members) and who may prosecute. In the surviving part it replaces open-ended revenge with a defined process. It does not share out political power.",
+  "outcome_and_durability": "The coup failed, but the curse lasted. The accursed were expelled more than once, and Sparta used the curse against Pericles just before the Peloponnesian War, about two centuries later. Solon repealed Draco's laws except those on homicide (Ath. Pol. 7; Plutarch, Solon 17). The homicide law was re-inscribed on stone in 409/8. None of it stopped the social conflict that led to Solon's appointment.",
+  "primary_passages": [
+    "Herodotus 5.71: Cylon, an Olympic victor, gathered men of his own age, failed to seize the Acropolis, and sat as a suppliant at the statue. The presidents of the naucraries removed the men on a promise that they would not be put to death. The Alcmaeonids were blamed for the killing. No mention of Theagenes.",
+    "Thucydides 1.126: the fullest account, including the marriage to Theagenes' daughter, the troops from Megara, the oracle, the siege, the escape of Cylon and his brother, the killings and the curse.",
+    "Pausanias 1.28.1 (bronze statue of Cylon on the Acropolis; he had married the daughter of Theagenes, tyrant of Megara) and 1.40.1 (Theagenes gave his daughter to Cylon the Athenian).",
+    "Plutarch, Solon 12: Megacles the archon, the thread tied to the statue, the trial before 300 nobles, Epimenides.",
+    "Aristotelian Ath. Pol. 1 (trial and purification; the start of the text is lost), 3 (early constitution), 4 ('constitution of Draco'), 7 (Draco's laws replaced except on homicide), 8 (Areopagus formerly appointed magistrates).",
+    "Aristotle, Politics 1274b (Draco made laws for an existing constitution; nothing notable except their severity) and 1305a (Theagenes slaughtered the cattle of the rich).",
+    "IG I3 104 (OR 183A): decree of 409/8 to re-inscribe Draco's homicide law, with part of the law.",
+    "Plutarch, Solon 17: death for almost all offences; Demades' joke that the laws were written in blood, not ink.",
+    "Eusebius, Chronicle, Olympic victor list: Cylon of Athens won the double race at the 35th Olympiad (640)."
+  ],
+  "gap_from_events": "Approximate: Herodotus and Thucydides about 200 to 230 years; Ath. Pol. about 300; Plutarch over 700; Pausanias nearly 800; Eusebius over 900. The stone text of Draco's law is about 210 years later than the traditional date of the law.",
+  "source_conflicts": [
+    "Who was in charge: Herodotus says the presidents of the naucraries; Thucydides says the nine archons and appears to be correcting the other version.",
+    "Cylon's fate: Thucydides says he and his brother escaped. Herodotus mentions no escape and leaves the impression that he was among the suppliants who were killed.",
+    "Megara: Thucydides and Pausanias give the marriage to Theagenes' daughter; Herodotus is silent. Silence is not contradiction.",
+    "Blame: Herodotus says the Alcmaeonids are accused; Thucydides says those on guard did it, without naming the family as killers; Plutarch names Megacles.",
+    "Expulsion: Plutarch and the Ath. Pol. have a trial before nobles; Thucydides mentions only the driving out.",
+    "Draco: Ath. Pol. 4 gives him a full constitution; Aristotle's Politics says he made laws for a constitution that already existed.",
+    "Areopagus: most writers known to Plutarch said Solon founded it; Plutarch (Solon 19) quotes a law of Solon that implies it was older, and the Ath. Pol. treats it as older."
+  ],
+  "confidence_level": "Cylon's failed coup, its aftermath and the curse: probable to secure in outline, since Herodotus and Thucydides both report it and the curse still mattered in the 5th century. Marriage to Theagenes' daughter: probable, stated outright by Thucydides and repeated by Pausanias, who may depend on him. Exact year: disputed. Draco's homicide law: secure as a law Athenians believed was Draco's, though how far the stone keeps his wording is uncertain. Draco's constitution in Ath. Pol. 4: generally rejected. Details in Plutarch, such as the snapping thread: late and possibly legendary.",
+  "scholarly_positions": [
+    "Draco's constitution (Ath. Pol. 4) is unhistorical: the standard view, which Verlinsky says was treated as settled from Busolt onward. Most scholars see an oligarchic pamphlet from about 411 inserted later into the text.",
+    "Verlinsky (2017, 2021) agrees it is unreliable as history but argues it is not an interpolation and does not come from an oligarchic pamphlet. He thinks Aristotle found it in a historical source that had invented it to fill a gap.",
+    "Cylon and Draco connected: Sagstetter's dissertation (University of Pennsylvania) says most scholars assume it from the closeness in date, citing Gagarin, Humphreys and Stroud, while noting that no ancient source says so.",
+    "Draco's severity: Gagarin (1981, as reported by Sagstetter) argues that death was probably not the penalty for most crimes and that the tradition grew out of rules on outlawry. Stroud (1968) defends the existence of a wider Draconian code. Neither was opened directly.",
+    "Text of the law: Lambert and Rhodes (Attic Inscriptions Online) say it is uncertain how far the inscription represents Draco's own law. Harris (2016, as reported there) rejects the current restoration of lines 33 to 35.",
+    "Phaleron mass grave: some have linked the shackled dead, found in 2016, to Cylon's followers. Kristina Killgrove called for caution in Live Science. Isotope work reported in Archaeology magazine (August 2026) found that the 66 men tested grew up locally. That does not identify them as Cylon's men."
+  ],
+  "common_misconceptions": [
+    "That Draco gave Athens a constitution or a step toward democracy. The one ancient chapter that says so is generally rejected.",
+    "That Draco's laws are known to have punished everything with death. The claim is in Plutarch and a 4th-century joke; the surviving homicide law uses exile and pardon.",
+    "That Cylon led a popular revolt. In Thucydides the people besieged him.",
+    "That the Phaleron skeletons are proven to be Cylon's men. They are not.",
+    "That ancient sources say Draco was appointed because of Cylon. None opened here does."
+  ],
+  "influence_or_parallel": "The link to Megara is direct, not a mere parallel: a tyrant next door backed his son-in-law. Aristotle (Politics 1305a) says Theagenes won popular trust by attacking the property of the rich. Cylon's failure may have made Athenians wary of tyranny and so coloured Solon's refusal of it; Sagstetter argues this, but it is an inference.",
+  "ancient_vs_modern_terms": "Tyrannis: sole rule seized outside the normal order, not automatically cruel rule. Archon: 'ruler', one of nine annual magistrates. Thesmos: an ordinance laid down, the word Athenians used for Draco's laws. Agos: the pollution from killing suppliants, which passed to descendants. Ephetai: the 51 judges in homicide cases. Naukraroi: officers of local units; their role in the 7th century is unclear. Eupatridai: the well-born. 'Draconian' in the modern sense rests on the later tradition. Nobody in this period is recorded as speaking of demokratia.",
+  "link_to_central_question": "It shows what Athens had before Solon: rule by a few families, whose rivalry could end in sacrilege and inherited feud. It also shows two things that a later settlement could use. Ordinary Athenians from the countryside would turn out against a tyrant, and the community had begun to write down a law on killing. It gives no support to the idea of an established open assembly at Athens in the 7th century.",
+  "best_example": "The starving suppliants at the altar, promised their lives, led out and killed, some of them at the altars of the goddesses they ran to for safety. The curse was still being used against Pericles about two hundred years later. Plutarch's thread, tied to Athena's statue and snapping on the way down, is vivid but survives only in a source over 700 years later.",
+  "exact_quotes": [
+    "\"an Athenian of the name of Cylon, a victor at the Olympic games, of good birth and powerful position, who had married a daughter of Theagenes, a Megarian, at that time tyrant of Megara\" (Thucydides 1.126, trans. Richard Crawley)",
+    "\"they flocked in, one and all, from the country, and sat down, and laid siege to the citadel\" (Thucydides 1.126, trans. Crawley)",
+    "\"at that time most political functions were discharged by the nine archons\" (Thucydides 1.126, trans. Crawley)",
+    "\"the presidents of the naucraries, who then administered affairs at Athens\" (Herodotus 5.71, trans. G. C. Macaulay)",
+    "\"in point of fact it administered the greater and most important part of the government of the state\" (Ath. Pol. 3, on the Areopagus, trans. Frederic G. Kenyon)",
+    "\"Draco's laws were written not with ink, but blood\" (Plutarch, Solon 17, reporting Demades, trans. Bernadotte Perrin)",
+    "\"And or Even if anybody kills anybody not from forethought, he shall be exiled.\" (IG I3 104, trans. Stephen Lambert and P. J. Rhodes; the translators leave both renderings open)"
+  ],
+  "urls": [
+    "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+    "https://lexundria.com/hdt/5.71/mcly",
+    "https://www.gutenberg.org/cache/epub/26095/pg26095.txt",
+    "https://lexundria.com/plut_sol/12/prr",
+    "https://lexundria.com/plut_sol/17/prr",
+    "https://lexundria.com/plut_sol/19/prr",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Paus.+1.28.1",
+    "https://www.perseus.tufts.edu/hopper/text?doc=Paus.+1.40.1",
+    "https://www.gutenberg.org/cache/epub/6762/pg6762.txt",
+    "https://www.atticinscriptions.com/inscription/IGI3/104",
+    "https://www.attalus.org/translate/eusebius2.html",
+    "https://philclass.spbu.ru/article/download/12767/8795",
+    "https://repository.upenn.edu/server/api/core/bitstreams/7a32f177-2399-470e-a0d4-21c9e9bb7d9c/content",
+    "https://archaeology.org/news/2026/08/07/why-were-men-shackled-together-in-mass-grave-near-athens/",
+    "https://www.livescience.com/54432-mass-grave-unearthed-in-greece.html"
+  ],
+  "access_status": [
+    "Thucydides 1.126 (Crawley): passage read in full",
+    "Herodotus 5.71 (Macaulay): read in full",
+    "Ath. Pol. 1 to 12 (Kenyon): read in full; English only for chapters 1, 3 and 4",
+    "Plutarch, Solon 12, 17, 19 (Perrin): read in full",
+    "Pausanias 1.28.1 and 1.40.1: sections read",
+    "Aristotle, Politics: only the Draco and Theagenes passages read; the edition has no Bekker numbers, so 1274b and 1305a are supplied from general knowledge",
+    "IG I3 104 (Attic Inscriptions Online): translation and notes read",
+    "Eusebius, victor list: relevant entries read",
+    "Verlinsky 2021: abstract and opening pages read; his 2017 paper known only through it",
+    "Sagstetter dissertation: read in part (introduction, pp. 8 to 10)",
+    "Archaeology magazine and Live Science: read in part",
+    "Gagarin, Stroud, Humphreys, Harris 2016, Busolt: not accessed, cited through the works above"
+  ],
+  "uncertain": [
+    "who_could_attend_and_speak"
+  ]
+}
