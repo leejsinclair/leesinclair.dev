@@ -45,4 +45,4 @@ items:
 execution:
   batch_size: 8
   items_per_agent: 1
-  output_dir: ./cleisthenes-to-democracy/results
+  output_dir: ./research/cleisthenes-to-democracy/results
