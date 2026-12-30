@@ -83,3 +83,10 @@ examined the application", which turns an association into a cause.
 Corrected: Ashby's falling recruiter-sourced share was left out; "no way in at all" ignored DuckBill's own network; Ramani and
 Zhang's pooled sourcing is now stated in the body, and its hiring result kept separate; their measure puts entry-level computing
 jobs among the less exposed; the first-screen advice is labelled as an extension of the interview research.
+
+# Advice rewritten from Lee's own process, 2026-12-30
+
+Section 5 now describes what Lee does: video answers, a short technical interview and coding challenge, and a shorter route for
+referrals with questions to the referrer. Removed because Lee does not do them: the application cap, the random pick, hiding
+referrals and rescoring rejections. Added Avery et al. (recorded interviews and drop-out; figures checked in the saved paper text)
+because it cuts against asking for a recording.
