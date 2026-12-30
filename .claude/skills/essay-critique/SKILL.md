@@ -15,7 +15,8 @@ Write the prompt to the scratchpad from the template below, filled in from the r
 report: the working title, the thesis in three or four sentences, the evidence (including
 what cuts against the thesis), the advice or conclusion, and the sources already used. Send
 the same text to both. Leave out my name, employer, email and anything else personal, and
-do not upload files. Encode it as in `/essay-readability` step 1.
+do not upload files. Encode the finished prompt with
+`python3 -c "import json,sys;print(json.dumps(open(sys.argv[1]).read()))" <file>`.
 
 ## 2. Send it to both
 
@@ -24,7 +25,10 @@ each service and send both prompts before waiting for either. If one is unavaila
 signed in, use the other and note it. If neither is, skip this skill and note that. Do not
 sign in for me, and do not accept offers, upgrades or terms.
 
-- **Gemini:** follow `/essay-readability` steps 1 and 2.
+- **Gemini** (`https://gemini.google.com/app`, tested 2026-12-30): send the critique prompt from
+  step 1, not the readability prompt. There is no draft yet. From `/essay-readability`, reuse
+  only the paste script, the click on the send button by coordinates and the wait loop (section
+  1, items 3 to 5). Then read the whole reply with `get_page_text`, and list its links as below.
 - **ChatGPT** (`https://chatgpt.com/`, tested 2026-12-30):
   1. Click "Think" in the message box, so that it searches properly.
   2. Paste with the same `ClipboardEvent` script, using the selector `#prompt-textarea`.
@@ -34,9 +38,13 @@ sign in for me, and do not accept offers, upgrades or terms.
   4. It took about four minutes. Poll with `javascript_tool` calls of about 40 seconds each,
      several to a `browser_batch`, until no button has an `aria-label` starting with "Stop".
      Text appears before it has finished, so do not judge by length alone.
-  5. Read the whole reply with `get_page_text`. It leaves out link addresses, so list
-     `main a[href^="http"]` separately, without query strings (a result containing them is
-     blocked).
+  5. Read the whole reply with `get_page_text`.
+
+`get_page_text` leaves out link addresses, so list the text and address of each
+`main a[href^="http"]` separately. Remove only tracking parameters (`utm_*`): others can
+identify the source, as `doc` does on Perseus. If the result is blocked because of a query
+string, list the links again without query strings and mark each one that lost parameters.
+Find those sources by title and author. Do not check or cite the shortened address.
 
 Keep both chat URLs and close the tabs.
 
