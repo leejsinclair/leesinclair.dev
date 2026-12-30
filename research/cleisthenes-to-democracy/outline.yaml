@@ -1,0 +1,48 @@
+topic: "How Athens got from Cleisthenes to a full democracy, roughly 480 to 450 BC"
+
+central_question: >
+  The assembly was already deciding wars and fining generals before 480 BC. What was still missing,
+  how did it arrive between about 480 and 450 BC, and how firm is the evidence?
+
+angle: >
+  Fourth Athens essay. Argument tested: deciding is not the same as controlling. Result: too neat,
+  see report.md for the version that replaced it. Do not re-tell why the great families lost (third essay) or how ostracism worked (second).
+
+time_range: "Unlimited"
+research_date: 2026-12-30
+
+existing_research:
+  - cleisthenes-to-democracy/report.md
+  - research/athenian-elite-power/report.md
+  - research/athenian-democracy-birth/report.md
+
+items:
+  - name: "Cimon's trial"
+    category: "Holding officials to account"
+    description: "Trial of Cimon as general, about 463 BC, with Pericles prosecuting. Who brought the charge, who judged, why he was acquitted, and any link to Ephialtes. Compare Plutarch, Cimon 14 and Pericles 10, with Ath. Pol. 27. Carawan (GRBS 28, 1987) says the Areopagus cleared him; Hansen says a people's court. State which parts are inference."
+  - name: "The Areopagus after Salamis"
+    category: "What was still missing"
+    description: "Did the Areopagus really dominate Athens from about 479 to 462? Ath. Pol. 23 and 25, Politics 1304a, Cleidemus in Plutarch, Themistocles 10, Isocrates' Areopagiticus. Are any of these independent witnesses? Weigh Rhodes, Wallace, Cawkwell and Zaccarini."
+  - name: "Ephialtes' reform of 462/1"
+    category: "What arrived"
+    description: "Exactly which powers moved, and to whom. Rhodes, Hansen, Rihll, Harris, Wallace, Zaccarini. Separate what most scholars accept from what is reconstructed. Include what the Areopagus kept and the murder of Ephialtes (Antiphon 5.68)."
+  - name: "Checks on officials in the fifth century"
+    category: "What arrived"
+    description: "Vetting before office (dokimasia) and audit after it (euthynai). The full description in Ath. Pol. 45, 48, 54 and 55 is of the 320s BC. What fifth-century evidence exists (inscriptions such as IG I3 14, IG I3 52, IG I3 105, Old Oligarch, Antiphon, Lysias)? When did regular checks start?"
+  - name: "The lot and the archonship"
+    category: "What arrived"
+    description: "Archons by lot from 487/6 and open to the zeugitae from 457/6. Was the lot a democratic step, or did it strengthen the richest classes (Badian, Carawan)? Compare Ath. Pol. 8 with 22, Politics 1273b-1274a, Herodotus 3.80 and 6.109. Lot for the Council and for lesser offices, with dates where known."
+  - name: "Pay for public service"
+    category: "What arrived"
+    description: "Jury pay: date, amount and purpose. Council and magistrates' pay in the fifth century (Thucydides 8.65, 8.67 and 8.69; IG I3 32 and similar). Who actually served (Aristophanes, Wasps; Ath. Pol. 27)? Why assembly pay came only after 403 (Ath. Pol. 41)."
+  - name: "Who rowed the fleet"
+    category: "Testing the answer"
+    description: "Citizens, resident foreigners, hired foreigners and slaves in Athenian crews from 480 to 450 against later evidence (Herodotus 8, Thucydides 1.121, 1.143, 7.13, 7.63; IG I3 1032). Did rowing bring political weight? Rosenbloom, Gabrielsen, Strauss, Ober, Raaflaub, Okada. Is any evidence contemporary with 480 to 450?"
+  - name: "Contemporary evidence for democracy, 480 to 450"
+    category: "Testing the answer"
+    description: "What survives from the period itself, not from fourth-century writers: Aeschylus, Suppliants (demou kratousa cheir) and Eumenides, the names Demokrates and Lysis' family, early decrees (IG I3 1 to 21), the claimed rise in public inscriptions after 462, the Pnyx, and the first uses of demokratia. What can each prove, and what can it not?"
+
+execution:
+  batch_size: 8
+  items_per_agent: 1
+  output_dir: ./cleisthenes-to-democracy/results

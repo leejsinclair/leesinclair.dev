@@ -1,0 +1,99 @@
+{
+  "name": "Cimon's trial",
+  "date": "Usually 463 BC (Perrin's notes, Goušchin) or 463/2 (Carawan p. 202), on Cimon's return from the siege of Thasos. No ancient source gives a year. It is dated from Thucydides 1.101, where Thasos surrenders in the third year of the siege. Carawan p. 187 also prints 462/1 in passing, which conflicts with his own later page.",
+  "key_people": "Cimon son of Miltiades, general and defendant. Pericles, one of several prosecutors, then a young man. Unnamed 'enemies' of Cimon who combined against him. Elpinice, Cimon's sister. Alexander, king of Macedon, the alleged briber. Ephialtes is not named in any account of the trial.",
+  "what_happened": "Cimon put down the revolt of Thasos. Plutarch says it was thought he could then have invaded Macedonia and taken a large part of it. He did not, and was accused of having been bribed by King Alexander. His enemies combined and he was prosecuted (Cimon 14). The Ath. Pol. (27.1) says Pericles made his name as a young man by prosecuting Cimon at the audit of his accounts as general. Plutarch (Pericles 10) says the people had appointed Pericles as one of the prosecutors and that the charge was capital. Cimon told his judges that he represented Sparta's interests, not those of rich Ionians and Thessalians, and that he enriched the city from the enemy. Pericles spoke only once. Cimon was acquitted (Cimon 15.1). NOT RECORDED: who made the first accusation, which body judged, the vote (unless Demosthenes 23.205 refers to this trial), and why he was acquitted. WHY ACQUITTED: Plutarch gives Cimon's defence and hints that Elpinice's plea softened Pericles, but never says either decided the verdict. A partisan Areopagus (Rhodes, as reported by Carawan) and Cimon's continuing popularity (the Routledge textbook chapter) are both modern inferences.",
+  "before_and_after": "[uncertain] The trial itself changed no rule. BEFORE: if Plutarch's detail is sound, the people could already choose prosecutors to bring a serving or returning general to trial for his life. Whether ordinary citizens also gave the verdict is unknown. AFTER: following Ephialtes' reform of 462/1, Ath. Pol. 25 says powers went to the Council of 500, the assembly and the law courts, and Plutarch (Cimon 15) says the people made themselves masters of the courts. That the hearing of audits was among the powers moved is a modern reconstruction (Carawan p. 190, who calls it the likely work of Ephialtes).",
+  "who_decided": "Not known. No ancient source names the court. Plutarch says only that Cimon defended himself before his 'judges' (dikastai, Cimon 14.3). Ath. Pol. 27.1 says 'audit' and names no body. AREOPAGUS: Carawan (pp. 202 to 205) argues that the assembly brought the charge and the Areopagus gave the final verdict. He reasons from a two-stage reading of Plutarch's word probole, from the tradition that the Areopagus controlled audits before Ephialtes, and from the lack of other evidence for people's courts in political trials. Rhodes (JHS 1979, n. 71) only says he 'suspects' it. PEOPLE'S COURT: Hansen, as Carawan reports him, reads dikastai as a jury court to which the assembly sent the case. He concedes that 'we cannot be sure that Plutarch uses the word' in its technical sense. ASSEMBLY: Ostwald, as reported in Carawan n. 58, argued that a capital case would have come before the assembly for a final vote. The word dikastai settles nothing: Carawan (n. 54) shows that it is also used of other judges, including homicide judges.",
+  "who_was_excluded": "Women, resident foreigners and slaves could not prosecute, vote or judge. Elpinice appears only as a private petitioner, and is mocked for it. If the Areopagus judged, so were all citizens who had not been archons, which at this date meant everyone below the top two property classes (Ath. Pol. 26).",
+  "durability": "The acquittal gave Cimon little lasting protection: he was ostracised about 461 (Cimon 17). Holding generals to account lasted as long as the democracy. If the Areopagus did judge generals, that ended with Ephialtes.",
+  "primary_passages": [
+    "Plutarch, Cimon 14.2 to 14.4: failure to invade Macedonia, the bribery charge, the coalition of enemies, the defence before the judges, Elpinice's visit (credited to Stesimbrotus). Pericles is 'the most ardent accuser' yet speaks once, gently.",
+    "Plutarch, Cimon 15.1 to 15.2: Cimon was acquitted and held the people in check while at home. When he next sailed out, the people under Ephialtes took all but a few cases from the Areopagus. Plutarch puts these in sequence but does not say the acquittal caused the reform.",
+    "Plutarch, Pericles 10.5 (10.6 in some editions): capital charge; Pericles appointed by the people as one of the prosecutors; Elpinice again; he did Cimon the least harm of all his accusers.",
+    "Plutarch, Pericles 10.7 (10.8 in some editions): Ephialtes was feared for exacting accounts from, and prosecuting, those who wronged the people. This is general and is not linked to Cimon.",
+    "Ath. Pol. 27.1: Pericles first distinguished himself, when young, by prosecuting Cimon at his audit as general. The same sentence group says he took away some Areopagus powers. No charge, court or verdict is given.",
+    "Ath. Pol. 25.2: Ephialtes first ruined many Areopagites with actions over their administration, then in Conon's archonship (462/1) stripped the council. Cimon's trial is not mentioned.",
+    "Demosthenes 23.205: the Athenians acquitted Cimon on the capital charge by only three votes and fined him fifty talents, because he had disturbed the ancestral constitution. It is disputed whether this is the same trial, or a trial of Cimon at all.",
+    "Thucydides 1.100 to 1.101: the revolt and surrender of Thasos in the third year. He does not mention the trial."
+  ],
+  "exact_quotes": [
+    "'he was accused of having been bribed to this position by King Alexander, and was actually prosecuted, his enemies forming a coalition against him' (Plutarch, Cimon 14.2, tr. Perrin)",
+    "'In making his defence before his judges he said he was no proxenus of rich Ionians and Thessalians' (Plutarch, Cimon 14.3, tr. Perrin)",
+    "'Too old, too old, Elpinicé, to meddle with such business.' (Plutarch, Cimon 14.4, tr. Perrin, from Stesimbrotus)",
+    "'took the floor only once in accusation of him, as though it were a mere formality' (Plutarch, Cimon 14.4, tr. Perrin)",
+    "'Well then, Cimon was acquitted at this trial.' (Plutarch, Cimon 15.1, tr. Perrin)",
+    "'Pericles was at that time one of the committee of prosecution appointed by the people' (Plutarch, Pericles 10.5, tr. Perrin)",
+    "'having first distinguished himself while still a young man by prosecuting Cimon on the audit of his official accounts as general' (Ath. Pol. 27.1, tr. Kenyon)",
+    "'they acquitted him by a majority of three votes only on the capital charge, and made him pay fifty talents' (Demosthenes 23.205, Loeb translation on Perseids)",
+    "'they were indicted in the ekklesia but acquitted by the Areopagus, and it is a reasonable conclusion that Cimon's acquittal led to restriction of the Areopagite powers' (Carawan 1987, p. 205, on Aristides and Cimon)",
+    "'I suspect that before Ephialtes' reform both [eisangeliai and euthynai] were the concern of the Areopagus' (Rhodes, JHS 99, 1979, n. 71; Greek terms transliterated)"
+  ],
+  "gap_from_events": "Stesimbrotus was of about Cimon's time (Plutarch, Cimon 4) and probably wrote a generation later; he survives only in quotation. Demosthenes 23: about 110 years. Ath. Pol.: about 130 to 140 years. Plutarch: more than 500 years. Thucydides, the nearest surviving historian, is silent.",
+  "independence": "Two strands at least. (1) Stesimbrotus, a contemporary, is named only for the Elpinice story. Carawan (p. 204) thinks Plutarch's account of the defence does not come from him. (2) Ath. Pol. 27.1 confirms Pericles as prosecutor and the audit. Plutarch knew the Ath. Pol. and cites it in Pericles 9 and 10, so the two are not fully independent. The detail that the people appointed Pericles, and the bribery charge, are not in the Ath. Pol. Carawan guesses that Theopompus lies behind the first; that is conjecture. Plutarch's two versions count as one witness for the shared Elpinice scene. Demosthenes is separate but unreliable here.",
+  "source_conflicts": [
+    "Procedure: Ath. Pol. 27.1 calls it an audit (euthyna). Plutarch describes a bribery case on a capital charge with prosecutors chosen by the people, which looks more like an impeachment (eisangelia). Carawan's answer is that writers used 'audit' for any prosecution over conduct in office.",
+    "Pericles' role: 'the most ardent accuser' (Cimon 14) against one member of an appointed team who did the least harm (Pericles 10). The Ath. Pol. says the case made his name, which sits badly with one half-hearted speech in a case he lost.",
+    "Outcome: clean acquittal (Plutarch) against acquittal by three votes on the capital charge plus a fifty-talent fine (Demosthenes 23.205). Raubitschek took the fine as real. Goušchin and Zaccarini see an echo of the fine on Cimon's father Miltiades (reported by Goušchin, n. 7).",
+    "Charge: bribery (Cimon 14), treason in Perrin's rendering of Pericles 10 (the Greek says only 'the capital case'), or disturbing the constitution (Demosthenes).",
+    "Cimon's age: Ath. Pol. 26.1 calls him fairly young and late into politics after Ephialtes' reform, which cannot fit a man already tried after years as a leading general."
+  ],
+  "source_bias": "Plutarch admires Cimon and uses the scene to show Pericles' good character. Carawan (p. 204) thinks Stesimbrotus was hostile to Pericles and that the Elpinice scene, perhaps invented, was meant to discredit him. The Ath. Pol. mentions the trial only to open its account of Pericles as popular leader. Demosthenes is using ancestors to shame his audience into harsher verdicts. The defence speech in Plutarch is a neat contrast of Spartan simplicity with wealth and should not be read as a transcript.",
+  "confidence_level": "Trial, Pericles as a prosecutor, acquittal: probable to secure (two traditions, though Demosthenes complicates the outcome). Bribery charge: probable, Plutarch only. Prosecutors appointed by the people: plausible, Plutarch only. Court: unknown and disputed. Link to Ephialtes: modern inference with no ancient statement behind it.",
+  "scholarly_positions": [
+    "Carawan, GRBS 28 (1987) 167 to 208 (read directly: introduction, audit section, Cimon section and conclusion): charge begun in the assembly, final acquittal by the Areopagus, and this led to the cut in its powers. His own terms are 'suggest' and 'a reasonable conclusion'.",
+    "Rhodes, JHS 99 (1979), n. 71 (read directly in the publisher's online notes; article body not accessed): the trial arose from Cimon's audit, and he suspects that audits and impeachments both belonged to the Areopagus before Ephialtes. That the partisan acquittal helped provoke reform is his view as reported by Carawan, pp. 167 and 202.",
+    "Hansen, Eisangelia (1975), case no. 5 (through Carawan pp. 203 and n. 54 only): the assembly passed the case to a people's court and the Areopagus had no part. Depends on courts with political jurisdiction existing before Ephialtes.",
+    "Ostwald (through Carawan n. 58): a capital case would have needed a final vote in the assembly.",
+    "Goušchin, GRBS 59 (2019) 38 to 56 (read in part): accepts Plutarch's order of events, calls the recent acquittal 'an obvious stimulus' for Ephialtes' reform, and rejects the Demosthenes fine as an echo of Miltiades.",
+    "Zaccarini, Hormos 3 (2011) (through Goušchin and a repository summary): doubts that friendship with Sparta was seen as dangerous at this trial, and warns against judging Cimon by later categories.",
+    "Oranges, Aevum 87 (2013) 21 to 30 (search summary only; page blocked): asks whether the case was an audit, an impeachment, or one leading to the other, and links the two procedures.",
+    "Cole, GRBS 15 (1974) (read in part): stresses that Thucydides never mentions the trial or Ephialtes, because he ignores Athens' internal politics."
+  ],
+  "strongest_counter_evidence": "Against 'they could decide before they could control': (1) Plutarch has the people themselves appointing prosecutors against their leading general before Ephialtes' reform. That is already a form of control. (2) If Hansen is right, ordinary citizens also gave the verdict, and the case shows full popular control. (3) Herodotus has the people try and fine Miltiades in 489. (4) An acquittal proves no lack of power: a popular court could simply have believed Cimon. The argument survives only in a weaker form: the people could start a case, but whether they could finish it is uncertain. Carawan's version supports it, but he partly assumes the Areopagus's role in audits, so using it as proof risks circularity.",
+  "common_misconceptions": [
+    "'The Areopagus acquitted Cimon.' No ancient source says so.",
+    "'A jury of citizens acquitted Cimon.' Also not stated; it rests on one ambiguous word in Plutarch.",
+    "'Ephialtes prosecuted Cimon' or 'Ephialtes and Pericles prosecuted together.' Only Pericles is named.",
+    "'Pericles led the prosecution.' Plutarch makes him one of several, appointed by the people.",
+    "'The acquittal caused Ephialtes' reform.' A modern inference from timing.",
+    "'Elpinice's plea saved him.' Plutarch says only that it was thought to have softened Pericles.",
+    "'Cimon was put on trial for being pro-Spartan.' The charge was bribery. Sparta comes up in his own defence; the pro-Spartan accusation belongs to the later attack and ostracism (Cimon 15 to 17)."
+  ],
+  "link_to_central_question": "It is the last known trial of a general before the reform and shows the gap in the evidence exactly where the essay needs an answer: the people could apparently put a victorious general on trial for his life, but we do not know who had the last word. It is a good test of 'deciding is not controlling', not proof of it.",
+  "best_example": "Elpinice goes to Pericles' house to plead for her brother. He smiles and tells her she is too old for such business, then speaks only once at the trial, 'as though it were a mere formality' (Plutarch, Cimon 14.4, citing Stesimbrotus). It is vivid and goes back to a contemporary, but it is gossip and possibly invented. The safer detail is the appointment of Pericles as prosecutor by the people (Pericles 10).",
+  "safe_wording": "About 463 BC Cimon, the city's leading general, was tried on a charge of taking a bribe from the king of Macedon. Plutarch says the people appointed Pericles as one of the prosecutors, and that Cimon was acquitted. No ancient writer says who the judges were: some historians think it was the Areopagus, others a people's court.",
+  "correction_to_existing_research": "Nothing found to be plainly wrong. Three refinements to cleisthenes-to-democracy/report.md section 2: (1) 'acquitted' needs a note that Demosthenes 23.205 has a three-vote acquittal and a fifty-talent fine, probably confused with Miltiades. (2) The report gives Rhodes only through Carawan; his 1979 note has now been read and is more cautious ('I suspect'). (3) 'May be the better scene' is too hopeful if the scene is meant to show who controlled generals, since the court is as uncertain as in Miltiades' case. In research/athenian-elite-power/report.md, the statement (following Wallace) that generals 'were exposed to audit by a council they no longer controlled' depends on the same unproven Areopagus jurisdiction and should be attributed, not stated as fact.",
+  "urls": [
+    "https://lexundria.com/plut_cim/14/prr",
+    "https://lexundria.com/plut_cim/15/prr",
+    "https://lexundria.com/plut_cim/16/prr",
+    "https://lexundria.com/plut_cim/17/prr",
+    "https://lexundria.com/plut_per/9/prr",
+    "https://lexundria.com/plut_per/10/prr",
+    "https://www.gutenberg.org/cache/epub/26095/pg26095.txt",
+    "https://cts.perseids.org/read/greekLit/tlg0014/tlg023/perseus-eng2/201-220",
+    "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+    "https://grbs.library.duke.edu/index.php/grbs/article/download/4761/5459/15349",
+    "https://www.cambridge.org/core/journals/journal-of-hellenic-studies/article/in-athens1/0576A1FB0299A2819BB2868B3EEFC29F",
+    "https://grbs.library.duke.edu/index.php/grbs/article/download/16194/7209/19867",
+    "https://grbs.library.duke.edu/index.php/grbs/article/download/8731/4663/14509",
+    "https://www.taylorfrancis.com/books/9780203860212/chapters/10.4324/9780203860212-20",
+    "https://publicatt.unicatt.it/handle/10807/45289",
+    "https://cris.unibo.it/handle/11585/155094"
+  ],
+  "access_status": [
+    "Plutarch, Cimon 14 to 17 and Pericles 9 to 10 (Perrin): chapters read in full.",
+    "Ath. Pol. 25 to 27 (Kenyon): read in full. Demosthenes 23.205: passage and context read. Thucydides 1.100 to 1.102 (Crawley): read.",
+    "Greek of Cimon 14.3 to 14.4, Pericles 10.5 and Ath. Pol. 27.1: seen as quoted in Carawan's notes.",
+    "Carawan 1987: read in part (pp. 167 to 168, 187 to 190, 200 to 208).",
+    "Rhodes 1979: online extract and footnotes only. Hansen 1980 reply: opening extract only, nothing on Cimon.",
+    "Goušchin 2019: read in part. Cole 1974: read in part.",
+    "Routledge textbook chapter (Taylor and Francis page): first-paragraph extract only.",
+    "Oranges 2013 and Zaccarini 2011: search summaries only.",
+    "Hansen, Eisangelia (1975), Rhodes's commentary on the Ath. Pol., Blamire's commentary on Cimon, Ostwald and Raubitschek: not accessed. Herodotus 6.136 (Miltiades' trial): relied on from Carawan and the existing report, not reopened."
+  ],
+  "uncertain": [
+    "before_and_after"
+  ]
+}
