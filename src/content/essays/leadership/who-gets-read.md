@@ -83,7 +83,7 @@ Complexity is the hardest of the three to score. Someone two years in has met sm
 
 A recording puts people off. In an experiment with 3,296 US applicants for technical and creative jobs, asking for recorded audio or video answers cut the share who carried on by about 53%. A live online interview cut it by 20%. The most experienced applicants dropped out in large numbers too.
 
-That means my referred candidates get the easier route, and they skip the technical challenge as well. This is the advantage the essay worries about, and I am part of it. I can live with a shorter route, but not with a lower bar on communication, teamwork and complexity. The standard candle is how I would tell the difference.
+That means my referred candidates get the easier route, and they skip the technical challenge as well. The evidence above doesn't show that referred people are technically stronger, so this is trust, not proof. This is the advantage the essay worries about, and I am part of it. I can live with a shorter route, but not with a lower bar on communication, teamwork and complexity. The standard candle is how I would tell the difference.
 
 None of this has been tested as a package, and I found no study showing that any screen predicts how well engineers perform when candidates can use AI. A candidate can have AI write a script for the video, too. The live interview has to catch that.
 
