@@ -7,7 +7,7 @@ tldr:
   points:
     - "On one freelance platform, the link between a tailored cover letter and a callback fell by 52% after an AI writing tool arrived. Employers turned to work histories instead."
     - "Recruiters' share of interviews reported on Glassdoor rose from 8.6% in 2023 to 14.8% in 2025. The referral share did not rise."
-    - "If someone I know and trust made the referral, I skip the technical challenge. I still measure communication, teamwork and complexity the same way."
+    - "I take a referral as evidence of technical skill, so I skip the technical challenge. I still measure communication, teamwork and complexity the same way."
     - "In a coding challenge, watch how someone approaches the problem. Whether they finish matters less."
 references:
   - "Orosz, G. (2026, July 7). Tech jobs market in 2026, part 3: hiring. The Pragmatic Engineer. https://newsletter.pragmaticengineer.com/p/tech-jobs-market-in-2026-part-3-hiring. Quotes Mike Julian of DuckBill Group."
@@ -69,7 +69,7 @@ So a referral is a good reason to meet someone. It does not tell you whether to 
 
 **Then a short interview.** I ask some technical questions to see whether they understand the language, and set a small coding challenge. I am watching how they approach the problem. A good approach that runs out of time tells me more than a finished answer they can't explain. I wrote about why in [Stop Testing What the Agent Does Best](/leadership/stop-testing-what-the-agent-does-best).
 
-**Referred candidates take a shorter route.** Instead of asking for a recording, I have a video call with them and ask similar questions. I also question the person who referred them, about how the candidate communicates and works in a team. If that is someone I know and trust, I skip the technical challenge and take their word for it.
+**Referred candidates take a shorter route.** Instead of asking for a recording, I have a video call with them and ask similar questions. I also question the person who referred them, about how the candidate communicates and works in a team. I skip the technical challenge, because I take the referral itself as a sign that their technical skills are good.
 
 ## 6. The standard candle
 
@@ -83,7 +83,7 @@ Complexity is the hardest of the three to score. Someone two years in has met sm
 
 A recording puts people off. In an experiment with 3,296 US applicants for technical and creative jobs, asking for recorded audio or video answers cut the share who carried on by about 53%. A live online interview cut it by 20%. The most experienced applicants dropped out in large numbers too.
 
-That means my referred candidates get the easier route, and some of them skip the technical challenge because I trust the person who sent them. This is the advantage the essay worries about, and I am part of it. I can live with a shorter route, but not with a lower bar on communication, teamwork and complexity. The standard candle is how I would tell the difference.
+That means my referred candidates get the easier route, and they skip the technical challenge as well. This is the advantage the essay worries about, and I am part of it. I can live with a shorter route, but not with a lower bar on communication, teamwork and complexity. The standard candle is how I would tell the difference.
 
 None of this has been tested as a package, and I found no study showing that any screen predicts how well engineers perform when candidates can use AI. A candidate can have AI write a script for the video, too. The live interview has to catch that.
 
