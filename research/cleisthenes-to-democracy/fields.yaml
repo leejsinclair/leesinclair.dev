@@ -1,0 +1,38 @@
+fields:
+  basic_info:
+    - {name: name, description: "Name of the event, institution or question.", detail_level: brief}
+    - {name: date, description: "Date or range BC, noting any dispute.", detail_level: brief}
+    - {name: key_people, description: "Main individuals and groups.", detail_level: brief}
+
+  substance:
+    - {name: what_happened, description: "Plain account, no stronger than the sources.", detail_level: detailed}
+    - {name: before_and_after, description: "What ordinary citizens could do before this change and after it.", detail_level: moderate}
+    - {name: who_decided, description: "Which body had the final say, and how we know.", detail_level: moderate}
+    - {name: who_was_excluded, description: "Groups with no part in it.", detail_level: brief}
+    - {name: durability, description: "What lasted, and for how long.", detail_level: brief}
+
+  evidence:
+    - {name: primary_passages, description: "Ancient texts or inscriptions with exact citations and what each says.", detail_level: detailed}
+    - {name: exact_quotes, description: "Short verbatim quotes with source, translator and passage. Only from a page actually opened.", detail_level: moderate}
+    - {name: gap_from_events, description: "How long after the events each source was written.", detail_level: brief}
+    - {name: independence, description: "Which sources are independent of each other and which share an origin.", detail_level: moderate}
+    - {name: source_conflicts, description: "Where ancient accounts disagree, side by side.", detail_level: moderate}
+    - {name: source_bias, description: "Hostility, moralising or later invention that may colour the account.", detail_level: moderate}
+    - {name: confidence_level, description: "Secure, probable, disputed or unsupported, with the reason.", detail_level: brief}
+
+  debate:
+    - {name: scholarly_positions, description: "Main positions, who holds them, and whether each was read directly or through another writer.", detail_level: detailed}
+    - {name: strongest_counter_evidence, description: "The best evidence against the working argument that Athenians could decide before they could control officials.", detail_level: moderate}
+    - {name: common_misconceptions, description: "Popular claims the evidence does not support.", detail_level: moderate}
+
+  essay_use:
+    - {name: link_to_central_question, description: "What this adds to the central question in outline.yaml.", detail_level: moderate}
+    - {name: best_example, description: "The most concrete detail or scene, with its source.", detail_level: moderate}
+    - {name: safe_wording, description: "One or two sentences the essay could use without overstating the evidence.", detail_level: brief}
+    - {name: correction_to_existing_research, description: "Anything in the existing_research files listed in outline.yaml that this shows to be wrong or too strong, or 'none found'.", detail_level: moderate}
+
+  sources:
+    - {name: urls, description: "All sources consulted, primary first.", detail_level: brief}
+    - {name: access_status, description: "For each source: read in full, read in part, abstract only, search snippet or not accessed.", detail_level: moderate}
+
+uncertain: []
