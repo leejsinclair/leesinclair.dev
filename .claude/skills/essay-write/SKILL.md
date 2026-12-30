@@ -1,6 +1,6 @@
 ---
 name: essay-write
-description: Take an idea from article_ideas.md through research, drafting, humanizing, review and site checks, ending with an open pull request
+description: Take an idea from article_ideas.md through research, an outside critique, drafting, humanizing, review and site checks, ending with an open pull request
 ---
 
 Write an essay or thought from an idea in `article_ideas.md` and take it all the way to an
@@ -20,8 +20,14 @@ notes go in the pull request and the final report.
    range, batch size, item and field confirmation, approval between batches, table of
    contents fields). Live searches only. A claim is usable only if its primary source was
    actually opened and says what the claim says.
-3. **Draft.** Read two existing pieces in the same pillar and match their voice, length,
-   heading style and reference format. Then write the piece from the research report:
+3. **Outside critique.** Run the `essay-critique` skill on the research report: Gemini and
+   ChatGPT challenge the thesis and suggest missing sources, and only what is checked
+   against a primary source is kept. Where it would ask me about the title or argument,
+   take the version the evidence supports and note it. If neither service is available,
+   skip it and note that.
+4. **Draft.** Read two existing pieces in the same pillar and match their voice, length,
+   heading style and reference format. Then write the piece from the research report
+   and `gap-check.md`:
    - an essay goes in `src/content/essays/<pillar>/<slug>.md`, pillar taken from the
      idea's tag, with the frontmatter `src/content.config.ts` requires: `title`, `date`
      (today), `dek`, `tldr.summary`, two to four `tldr.points`, and `references`;
@@ -32,27 +38,27 @@ notes go in the pull request and the final report.
    Where the piece builds on an essay already on the site, say so and link to it with a
    root-relative link that includes the pillar (`/myths/talos`).
 
-4. **Humanize.** Run the `humanizer` skill over the draft and apply the Content style
+5. **Humanize.** Run the `humanizer` skill over the draft and apply the Content style
    rules in `CLAUDE.md` (no em dashes). Do not change facts, figures or quotes.
-5. **Outside read.** Run the `essay-readability` skill: Gemini critiques and re-edits the
+6. **Outside read.** Run the `essay-readability` skill: Gemini critiques and re-edits the
    draft in the browser, and its structure and cuts are merged back without changing facts.
    If the browser or Gemini is unavailable, skip it and note that.
-6. **Review.** Run the `essay-review` skill on the file, edited in place. Where it would
+7. **Review.** Run the `essay-review` skill on the file, edited in place. Where it would
    flag a passage and ask, leave the passage in and note it. Then have the
    `content-integrity-reviewer` agent check the piece against the research report, and fix
    what it finds: overclaims, figures that do not match their source, and a dek or TL;DR
    that no longer matches the body.
-7. **Site wiring and checks.** Follow the `essay-add` skill from its homepage-card step
+8. **Site wiring and checks.** Follow the `essay-add` skill from its homepage-card step
    onward: no hand-written card, move the research folder into `research/`, run
    `npm run check` and `npm run build`, and open the new page and the homepage in a real
    browser (or say plainly that no browser check was done). In `article_ideas.md`, strike
    through the idea and add "Written up <date> as <title>" with the file path, the way
    earlier entries do.
-8. **Publish.** Run the `pr-create` skill with exactly the new piece, its research folder
+9. **Publish.** Run the `pr-create` skill with exactly the new piece, its research folder
    and the `article_ideas.md` change, leaving any other work in the tree alone. The pull
    request body lists the sources opened, the defaults taken in step 2, anything noted in
-   steps 5 and 6, and whether the browser check happened. Do not merge.
-9. **Report.** The pull request URL, the file path, the word count, and the same notes.
+   steps 3, 6 and 7, and whether the browser check happened. Do not merge.
+10. **Report.** The pull request URL, the file path, the word count, and the same notes.
 
 If a step fails in a way you cannot fix (the research finds no primary source that can be
 verified, or the build will not pass), stop there. Leave the work uncommitted, open no pull

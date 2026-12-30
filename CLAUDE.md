@@ -45,9 +45,10 @@ way. In working order:
 | --------------------------------------- | -------------------------------------------------------- |
 | Looking for something to write          | `/ideas-scan` (or `scripts/ideas-scan.sh` from cron)     |
 | Researching a topic                     | `/research`, then `/research-deep`, then `/research-report` (`/research-add-items` and `/research-add-fields` extend the outline) |
-| Writing an essay from an idea, end to end | `/essay-write` (research, draft, humanize, review, pull request) |
+| Writing an essay from an idea, end to end | `/essay-write` (research, critique, draft, humanize, review, pull request) |
 | Putting an essay you wrote on the site  | `/essay-add`                                             |
 | Tightening an essay already on the site | `/essay-review`, and `/humanizer` for AI writing tells   |
+| Challenging an idea with Gemini and ChatGPT | `/essay-critique` (browser; `/essay-write` runs it before drafting) |
 | Outside readability edit from Gemini    | `/essay-readability` (browser; `/essay-write` runs it)    |
 | Building a non-trivial feature          | `/speckit-*` (see below)                                 |
 | Sending work for review                 | `/pr-create`                                             |
