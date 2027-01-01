@@ -8,7 +8,7 @@ context: >
   decisions). The research should find what the evidence says about when to trust the expert's
   first answer and when to open the question, and what structures (not exhortations to humility)
   make that work. Do not lead with Dunning-Kruger, which is about the least skilled and which
-  Dawson, de Meza et al. (2026) dispute. Several items were so far seen only second-hand (press
+  Dawson and de Meza (2026) dispute. Several items were so far seen only second-hand (press
   releases, abstracts described by other papers): open the primary source before marking anything
   verified, and record when a fetch was refused. Overlap to avoid: "Measuring Yourself Against the
   Machine", "The Chair of Memory", "The Myth of the Heroic Developer", "Cut the List, Not the
@@ -27,13 +27,13 @@ items:
     description: "Journal of Experimental Social Psychology 61 (2015) 131-138; Calin-Jageman JESP 78 (2018). Social norms entitle experts to be closed-minded. Record exactly which experiments replicated and which did not"
   - name: "Dane 2010: cognitive entrenchment"
     description: "Erik Dane, Academy of Management Review 35(4), 'Reconsidering the trade-off between expertise and flexibility'. Entrenchment as high stability of domain schemas; conditions that reduce it. Any empirical follow-ups"
-  - name: "Dawson, de Meza et al. 2026: Dunning-Kruger as artefact and expert overconfidence"
+  - name: "Dawson and de Meza 2026: Dunning-Kruger as artefact and expert overconfidence"
     description: "Psychological Review 2026, doi 10.1037/rev0000644; University of Bath release. Claims the classic pattern is statistical and that high-ability people are the most overconfident. Open the paper, state the method and what it does and does not show"
   - name: "Curse of knowledge: Camerer, Loewenstein and Weber 1989; Hinds 1999"
     description: "Journal of Political Economy 97(5); Hinds, Journal of Experimental Psychology: Applied 5(2), experts underestimate novice task time and debiasing failed. How expertise degrades explanation and discussion"
   # Who judges well: open minds and forecasting
   - name: "Tetlock: expert political judgment and superforecasters"
-    description: "Expert Political Judgment (2005), foxes and hedgehogs; Good Judgment Project (Mellers et al. 2014/2015 Psychological Science; Tetlock and Gardner, Superforecasting 2015). Actively open-minded thinking, teaming and training effects. Check what fame and expertise did to accuracy"
+    description: "Expert Political Judgment (2005), foxes and hedgehogs; Good Judgment Project (Mellers et al. 2014 Psychological Science and 2015 Perspectives on Psychological Science; Tetlock and Gardner, Superforecasting 2015). Actively open-minded thinking, teaming and training effects. Check what fame and expertise did to accuracy"
   - name: "Intellectual humility research"
     description: "Leary et al. 2017 Personality and Social Psychology Bulletin; Porter and Schumann 2018 (growth mindset of intelligence and humility); Porter et al. 2022 Nature Reviews Psychology review. Whether humility can be changed, and whether it costs credibility"
   # Teams: when discussion works and when it closes the question
