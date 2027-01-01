@@ -23,3 +23,7 @@ dist/
 
 # Python bytecode caches
 __pycache__/
+.claude/settings.local.json.tmp.*
+
+# Editor settings
+.vscode/settings.json

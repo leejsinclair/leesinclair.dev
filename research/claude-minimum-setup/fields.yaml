@@ -1,0 +1,26 @@
+fields:
+  "The claim":
+    - {name: claim, description: "What the thought would say about this part", detail_level: brief}
+    - {name: failure_prevented, description: "The concrete mistake it stops, and whether that mistake is reversible", detail_level: moderate}
+    - {name: without_it, description: "An incident or observation showing what goes wrong without it", detail_level: moderate}
+    - {name: enforcement_type, description: "Instruction, deterministic hook or model judgement", detail_level: brief}
+    - {name: built_in_equivalent, description: "What Claude Code already does by default", detail_level: moderate}
+  "Evidence":
+    - {name: evidence_for, description: "Outside support, with source and date", detail_level: detailed}
+    - {name: evidence_against, description: "Outside evidence that cuts against it, with source and date", detail_level: detailed}
+    - {name: evidence_fit, description: "Whether the source tested this mechanism, and with which model and tool", detail_level: moderate}
+    - {name: source_quality, description: "Peer-reviewed, preprint, vendor or anecdote, and whether it was opened", detail_level: brief}
+    - {name: evidence_strength, description: "Strong, moderate, weak or none", detail_level: brief}
+    - {name: own_data, description: "Replay counts, confirmed findings or refusals from Lee's machine, labelled as one person's", detail_level: moderate}
+  "Cost and limits":
+    - {name: cost, description: "Time, tokens and friction", detail_level: moderate}
+    - {name: bypass_risk, description: "How the agent or user can get round it", detail_level: moderate}
+    - {name: prerequisites, description: "Node, servers, model hardware, operating system", detail_level: brief}
+    - {name: audience, description: "Who it is a minimum for: solo or team, prototype or production, attended or not", detail_level: brief}
+    - {name: shelf_life, description: "Whether newer models or defaults are likely to make it unnecessary", detail_level: brief}
+  "Fit":
+    - {name: script_label, description: "Whether the repo treats it as core or optional", detail_level: brief}
+    - {name: verdict, description: "Whether the evidence supports calling it part of the minimum", detail_level: moderate}
+    - {name: overlap, description: "Overlap with published thoughts: agents-md-is-policy-not-documentation, spec-kit-wrote-more-than-anyone-will-read, fixed-the-test-forgot-the-spec, split-the-spec-by-audience", detail_level: brief}
+
+uncertain: []

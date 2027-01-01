@@ -1,0 +1,42 @@
+topic: "The minimum setup for coding with Claude"
+format: "Thought (short note, src/content/thoughts/)"
+source_repo: "https://github.com/leejsinclair/claude-setup"
+
+angle: >
+  Set 2027-01-01 by Lee: the whole claude-setup script is the minimum. Opinion, stated as
+  Lee's own.
+
+time_range: "January 2026 to 2027-01-01; older studies kept as background and labelled as such"
+
+caveats_to_test:
+  - "The repo calls the SonarQube and Strata reviews optional and its README says these are one person's choices. The piece argues for the whole script, so the wording has to be squared with the repo."
+  - "The strongest counter-position: Anthropic's guide says a plain first prompt often works without any setup. Open it and quote it accurately."
+  - "The '7 of about 5,600 commands' replay is Lee's own data. It shows the guard was not noisy, not how many dangerous commands it missed."
+  - "Do not reuse the 4% / 3% AGENTS.md figures. Check arXiv 2602.11988 across versions first."
+  - "Figures and quotes from the preliminary search came through a summarising fetcher or search snippets. Open the primary source before using any of them."
+  - "Record which model and tool each study tested. Much of the evidence is about neighbouring things, not this mechanism."
+
+items:
+  - name: "Guard on commands that can't be undone"
+    category: "Safety"
+    description: "guard.py, a PreToolUse hook. Compare with built-in permission modes (auto mode already blocks some of these). Include limits it cannot provide: sandbox, deny rules, no production credentials locally, restore-tested backups. Start: anthropic.com/engineering/claude-code-auto-mode, code.claude.com/docs/en/permission-modes."
+  - name: "Automatic checks fed back to Claude"
+    category: "Quality"
+    description: "Lint, complexity, duplication, Mermaid, plus the git pre-commit hook. The script sets up no CI. Check the risk of the agent clearing a finding by deleting or editing. Start: Thoughtworks Radar 'feedback sensors', arXiv 2511.04427, arXiv 2611.29162."
+  - name: "A few short written rules"
+    category: "Instructions"
+    description: "coding-standards.md and documentation.md. The script writes no project CLAUDE.md, which Anthropic's guide treats as important. Evidence on context files is mostly unfavourable. Start: arXiv 2602.11988."
+  - name: "Spec and tests before code"
+    category: "Process"
+    description: "Spec Kit, Companion, Integrated TDD gate. Also ask whether the agent can verify by running the thing (build, app, browser), and how gates get gamed. Start: ESEM 2026 (Hill) at drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.84, arXiv 2603.17973, 2609.23270, 2511.21654, 2605.21384."
+  - name: "A second reviewer"
+    category: "Review"
+    description: "SonarQube rules and a local Strata model. Does a reviewer other than Claude beat a fresh Claude session? Where human review of the diff fits, since none of the setup replaces it. Start: arXiv 2610.01471, Anthropic best practices."
+  - name: "What others call a minimum"
+    category: "Comparison"
+    description: "Anthropic's best practices and published 'bare minimum' setups. Include parts of the script the other items omit (settings, extra plugins and skills, VS Code extensions), the risk of installing via curl | bash with unpinned parts, and upkeep. Start: code.claude.com/docs/en/best-practices."
+
+execution:
+  batch_size: 3
+  items_per_agent: 2
+  output_dir: ./results
