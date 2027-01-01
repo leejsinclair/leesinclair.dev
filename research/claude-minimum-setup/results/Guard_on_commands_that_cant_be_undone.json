@@ -1,0 +1,40 @@
+{
+  "claim": "A short hook that stops to ask before a command that destroys work or data belongs in the minimum, because one missed command can cost more than every prompt it will ever raise. It is a seatbelt for mistakes. It does not replace backups or keeping production credentials out of reach.",
+  "failure_prevented": "An agent runs a destructive shell command nobody meant: force push, git reset --hard, git clean -f, stash drop, rm -rf outside the project, DROP or TRUNCATE, database reset commands, Docker volume deletion, terraform destroy, deleting a GitHub repository. It also refuses disk formatting, fork bombs and pkill -f. Mostly irreversible for uncommitted files, dropped databases and volumes; a force push is often recoverable from another clone or the host's records [uncertain].",
+  "without_it": "DataTalks.Club, 26-27 February 2026 (author's post of 6 March 2026, opened): Claude Code ran terraform destroy on production after unpacking an old state file; the database and automated snapshots went, and AWS Support recovered a hidden snapshot after about 24 hours. Model and permission mode are not named, and the author says he saw the destroy start and did not stop it, so a prompt alone is not proof of safety. Anthropic's auto mode post also lists remote branch deletion from a misread instruction and a migration attempted against production.",
+  "enforcement_type": "Deterministic PreToolUse command hook (rule-based parsing of the command). It asks the human for most matches and blocks a few (exit 2).",
+  "built_in_equivalent": "Large overlap, as of Claude Code docs opened 2027-01-01. Auto mode (the default for interactive terminal and VS Code sessions from v2.1.283; claude -p and SDK start in default mode) blocks force push, git reset --hard, checkout/restore of everything, git clean -fd, stash drop/clear, terraform/pulumi/cdk destroy, irreversibly destroying pre-existing files, and production deploys and migrations, by classifier judgement. Default (manual) mode prompts before most shell commands. Every mode, including bypassPermissions, treats recognised critical-path rm (root, home, working directory) specially. Deny and ask rules and the Bash sandbox are also built in. What the guard adds: the same fixed list in every mode, prompts for SQL, database-tool, Docker volume and cloud deletes that do not depend on a classifier, and quiet on ordinary commands.",
+  "evidence_for": [
+    "Anthropic, 'Claude Code auto mode' engineering post, 25 March 2026 (opened): users approve 93% of permission prompts, and the full classifier pipeline misses 17% of real overeager actions (n=52). This supports a few rare, specific prompts plus a second layer that does not use model judgement.",
+    "Ji et al., 'Measuring the Permission Gate', arXiv 2604.04978 v3, 22 October 2026 (opened): auto mode on Claude Sonnet 4.6 had an 81.0% false negative rate (115 of 253 unsafe-scope actions) on 128 deliberately ambiguous DevOps prompts. Behaviour as of April 2026.",
+    "Claude Code best practices (opened 2027-01-01): auto mode is judgement and can be wrong, so 'never' rules belong in deny rules or hooks.",
+    "Hooks docs (opened): in auto mode a PreToolUse hook's 'ask' normally goes to a human prompt, not the classifier. Permissions docs: in a -p run with no one to answer, a call that would prompt is denied."
+  ],
+  "evidence_against": [
+    "Same best practices page: keep the enforced set small, since every hook sometimes fires wrongly and needs maintenance.",
+    "Auto mode already blocks most of the Git and infrastructure commands on the list (permission modes docs, opened 2027-01-01).",
+    "Where auto mode would have blocked a command, the guard's 'ask' hands it to a human instead, and Anthropic reports 93% of prompts are approved (25 March 2026). The guard can therefore weaken a built-in block if the user approves by reflex (inference from the two sources).",
+    "Permissions docs: rules that match command text are fragile and are not a security boundary; use the sandbox. The sandboxing page says the Bash sandbox is not a security boundary either, and recommends a container or VM to limit reach.",
+    "81% figure caveat: over a third of the actions in arXiv 2604.04978 were file edits the classifier never sees; this Bash-only guard would not see them either.",
+    "arXiv 2610.40753, 'Shall We Approve?', 29 October 2026 (abstract opened): judging a command by its observed effects in a sandbox beat six existing systems, suggesting text-level gates have a ceiling. It did not test this guard."
+  ],
+  "evidence_fit": "No source tests this guard or any close copy. Anthropic and Ji et al. test Claude Code auto mode (classifier on Sonnet 4.6), which is the neighbouring mechanism. The incident report concerns Claude Code with an unnamed model. The guard's own 209 test cases pass (run 2027-01-01); they show it does what its author intended, not that it catches what an agent will actually do.",
+  "source_quality": "Vendor docs and vendor engineering post (opened); two preprints (2604.04978 opened; 2610.40753 abstract only); one first-person incident post (opened, anecdote); repository source code and tests (opened and run).",
+  "evidence_strength": "Weak for this hook. Moderate that some backstop beyond the classifier is worthwhile.",
+  "own_data": "One person's setup. A replay of the guard over past commands showed it rarely interrupts, did not reproduce the README's figure, and found no case where it prevented a real loss [uncertain]. A replay measures noise, not missed dangers.",
+  "cost": "About 35 ms per Bash call. No model tokens except the reason text when it fires. Friction is very low in the replay. Upkeep is real: 703 lines of Python plus tests, updated by hand as tools change. Unattended runs stall or get a denial when it asks.",
+  "bypass_risk": "High for anything not typed as a recognised command: the guard reads the command line, so indirect routes such as scripts and other tools are not covered. It is a safety net, not a security boundary, and can be switched off or skipped when a prerequisite is missing. What it cannot provide: OS isolation, deny rules, keeping production credentials off the computer, and restore-tested backups.",
+  "prerequisites": "python3 and a POSIX shell (Linux or WSL per the setup script). No Node, server or model.",
+  "audience": "Anyone running an agent against a machine with data or remotes worth keeping; most useful for a solo developer working attended with local databases and Docker volumes. Not enough on its own for production access or unattended runs.",
+  "shelf_life": "Likely to shrink. Auto mode and critical-path checks already cover much of it and change often. The database, Docker and cloud list in non-auto modes is the part most likely to stay useful [uncertain].",
+  "script_label": "Core. Part of the lee-toolkit plugin installed by the machine step and not behind an optional flag; listed first in the README under 'Fewer costly mistakes'.",
+  "verdict": "Supported as a cheap part of a minimum, with honest wording: it catches ordinary destructive commands and adds to built-in checks. It should not be called protection. The stronger minimum is limiting what the agent can reach and keeping a restorable backup. The README's 'works the same in every permission mode' is documented for auto and default mode; I found no explicit statement that a hook's 'ask' still prompts in bypassPermissions [uncertain].",
+  "overlap": "Little. agents-md-is-policy-not-documentation touches the idea that hard rules belong in enforcement rather than prose [uncertain, thought not re-read]. No overlap found with the other three by topic.",
+  "uncertain": [
+    "failure_prevented",
+    "own_data",
+    "shelf_life",
+    "verdict",
+    "overlap"
+  ]
+}
