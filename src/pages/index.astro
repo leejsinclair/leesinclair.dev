@@ -42,7 +42,11 @@ const latestEssays = (pillar: string) =>
     .slice(0, editorialStructure.homeEssayCards);
 
 const recentThoughts = (await getCollection("thoughts"))
-  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
+  .sort(
+    (a, b) =>
+      b.data.date.getTime() - a.data.date.getTime() ||
+      a.data.title.localeCompare(b.data.title),
+  )
   .slice(0, 2);
 ---
 

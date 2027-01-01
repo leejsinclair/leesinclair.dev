@@ -13,7 +13,7 @@ Two short rule files cover how code and documentation should be written. For any
 
 SonarQube applies fixed rules to the changed files, and a small local model reads the changes for bugs. The script calls both optional because not every computer can run them. If yours can, I count them in.
 
-This is my opinion, and the evidence only goes part of the way. Anthropic's [own guide](https://code.claude.com/docs/en/best-practices) says that in most cases a plain first prompt does the right thing without any setup. A [study of context files](https://arxiv.org/abs/2602.11988) found they don't generally improve task success and add over 20% to inference cost, although agents do follow the instructions in them. And in a [small preprint on AI review](https://arxiv.org/abs/2610.01471), a lightweight second model scored no higher than a fresh session of the first, which is a fair challenge to my local reviewer.
+This is my opinion, and the evidence only goes part of the way. Anthropic's [own guide](https://code.claude.com/docs/en/best-practices) says that in most cases a plain first prompt does the right thing without any setup. A [study of context files](https://arxiv.org/abs/2602.11988) found they don't generally improve task success and add over 20% to inference cost, although agents do follow the instructions in them. And in a [small preprint on AI review](https://arxiv.org/abs/2610.01471), a lightweight second model reviewing on its own scored no higher than a fresh session of the first. I use my local model as an extra reader, but it's a fair caution.
 
 I'd rather pay for the setup anyway. Most days it may change nothing. I want it there on the day Claude is confidently wrong about something that matters.
 

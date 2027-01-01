@@ -1,4 +1,6 @@
 {
+  "name": "Automatic checks fed back to Claude",
+  "category": "Quality",
   "claim": "Lint, complexity, duplication and diagram checks that report straight back to Claude are part of the minimum: a machine finds the new problem while the agent still has the context to fix it. A clean result means the checks went quiet, which is not the same as the code being right.",
   "failure_prevented": "New lint errors, over-complex or very long functions, copy-pasted code and broken Mermaid diagrams entering the codebase unnoticed. These are reversible but accumulate: they are maintenance debt rather than destructive events. A broken diagram is visible on the page and easy to fix.",
   "without_it": "He et al. (MSR 2026; arXiv 2511.04427 v3, 26 January 2026, opened): in 806 open-source projects adopting Cursor against 1,380 matched controls, static analysis warnings rose 30.3% and code complexity 41.6% (Table 2; the paper's discussion text says about 25% for complexity), while the velocity gain faded after about two months. Observational, Cursor not Claude Code, model versions unknown, and it did not test any feedback check.",
@@ -28,10 +30,5 @@
   "script_label": "Core. quality.py and the Mermaid hook ship in the lee-toolkit plugin; the git hook and lint configs are added by the project step. The Mermaid, ESLint and duplication parts skip without Node.",
   "verdict": "Supported as part of a minimum if worded as fast feedback, not a guarantee. The wording should say the agent can silence a check, so the diff still needs reading (suppressions, config edits, deletions) and CI remains the team's job. The Mermaid check is a convenience with no evidence for being part of any minimum.",
   "overlap": "fixed-the-test-forgot-the-spec is the nearest, on an agent satisfying a check instead of the intent [uncertain, thought not re-read]. Mention at most in one line. No clear overlap with the other three.",
-  "uncertain": [
-    "built_in_equivalent",
-    "cost",
-    "shelf_life",
-    "overlap"
-  ]
+  "uncertain": ["built_in_equivalent", "cost", "shelf_life", "overlap"]
 }
