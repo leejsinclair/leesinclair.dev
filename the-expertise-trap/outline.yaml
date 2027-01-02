@@ -12,8 +12,12 @@ context: >
   releases, abstracts described by other papers): open the primary source before marking anything
   verified, and record when a fetch was refused. Overlap to avoid: "Measuring Yourself Against the
   Machine", "The Chair of Memory", "The Myth of the Heroic Developer", "Cut the List, Not the
-  Criticism"; the Honeycomb revert idea (article_ideas 12-30) is a candidate case, and the Athena
+  Criticism"; the Honeycomb
+  incident (article_ideas 12-30) is a candidate case, but not of an expert refusing to revert (see
+  that item), and the Athena
   essay (mētis, keeping the second option open) a possible callback.
+  Result: the sources do not support "knowing more makes people worse at seeing what they don't
+  know". They support a narrower claim: even experts can stop at a good-enough first answer.
 time_range: "Foundational studies (1890 onward) plus 2024 to December 2026 for current work and replications"
 items:
   # The trap: how expertise narrows what people see
@@ -61,4 +65,4 @@ items:
 execution:
   batch_size: 5
   items_per_agent: 1
-  output_dir: ./the-expertise-trap/results
+  output_dir: ./results
