@@ -28,7 +28,7 @@ Fields marked uncertain by the researching agent are left out of each section an
 20. [Do coding agents look around before they commit](#do-coding-agents-look-around-before-they-commit) - Evidence: benchmark run analyses, one controlled test, one position paper | Read: main text of most; added papers in part
 21. [Language models and the Einstellung effect](#language-models-and-the-einstellung-effect) - Evidence: benchmark tests, mostly preprints | Read: main results of each paper
 22. [Cognitive biases in LLM-assisted software development](#cognitive-biases-in-llm-assisted-software-development) - Evidence: small observational studies, no control groups | Read: main paper full text
-23. [Generative AI and design fixation](#generative-ai-and-design-fixation) - Evidence: lab experiment, mixed later studies | Read: main paper full text; most later studies abstract only
+23. [Generative AI and design fixation](#generative-ai-and-design-fixation) - Evidence: lab experiment, mixed later studies | Read: main paper full text; later studies in part or abstract only
 
 ## Atir, Rosenzweig and Dunning 2015: overclaiming by self-perceived experts
 

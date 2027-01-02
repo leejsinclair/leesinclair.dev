@@ -44,7 +44,7 @@ TOC_LABELS = {
     "Do": ("benchmark run analyses, one controlled test, one position paper", "main text of most; added papers in part"),
     "Language": ("benchmark tests, mostly preprints", "main results of each paper"),
     "Cognitive": ("small observational studies, no control groups", "main paper full text"),
-    "Generative": ("lab experiment, mixed later studies", "main paper full text; most later studies abstract only"),
+    "Generative": ("lab experiment, mixed later studies", "main paper full text; later studies in part or abstract only"),
     "Incident": ("one incident report, practitioner opinion, review chapter", "full text of the main sources"),
 }
 
