@@ -1,0 +1,55 @@
+fields:
+  basic:
+    - name: name
+      description: Item name
+      detail_level: brief
+    - name: source_and_edition
+      description: Full citation (authors, year, journal or publisher, volume and pages, doi) and URL of the version actually read
+      detail_level: brief
+    - name: date
+      description: Publication date
+      detail_level: brief
+  content:
+    - name: what_it_says
+      description: What the source actually found or argues, checked against the text, in plain terms. Include design, sample sizes and key numbers for empirical work
+      detail_level: detailed
+    - name: locator_and_quote
+      description: Page, section or table reference plus a short verbatim quote that carries the main claim
+      detail_level: moderate
+  evidence:
+    - name: verification_status
+      description: primary opened (abstract only, full text, or book excerpt), secondary only, or fetch refused (say which URL)
+      detail_level: brief
+    - name: evidence_strength
+      description: peer-reviewed experiment, field study, meta-analysis, theory paper, replication, preprint, book, or practitioner opinion
+      detail_level: brief
+    - name: replication_status
+      description: Known replications, failed replications, or disputes, with citations
+      detail_level: moderate
+    - name: conflict_of_interest
+      description: Whether the author sells a related service, product or consultancy
+      detail_level: brief
+    - name: caveats
+      description: Limits of the finding (lab setting, domain, sample, self-report, what it does not show)
+      detail_level: moderate
+    - name: counter_case
+      description: The strongest evidence or argument against the claim the item supports
+      detail_level: moderate
+  argument:
+    - name: claim_supported
+      description: Which essay claim it supports (expertise narrows search; discussion closes questions; structure reopens them; investigation and speed can coexist) and how strongly
+      detail_level: moderate
+    - name: side_of_balance
+      description: Whether it argues for trusting expert knowledge and discussion, for investigation and research, or for a rule that decides between them
+      detail_level: brief
+    - name: structural_fix
+      description: The concrete practice or structure the item suggests, if any, rather than a call for humility
+      detail_level: moderate
+    - name: leadership_action
+      description: What an engineering leader would do differently because of this item
+      detail_level: moderate
+  site:
+    - name: overlap
+      description: Overlap with existing essays on the site (Measuring Yourself Against the Machine, The Chair of Memory, The Myth of the Heroic Developer, Cut the List Not the Criticism, Athena) or entries in article_ideas.md
+      detail_level: brief
+uncertain: []

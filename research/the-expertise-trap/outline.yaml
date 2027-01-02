@@ -1,0 +1,82 @@
+topic: "The Expertise Trap: why knowing more can make people worse at seeing what they don't know, and how a team balances confident discussion with a culture of investigation and research"
+context: >
+  Possible essay for the leadership pillar of Lee Sinclair's site, from the article_ideas.md entry
+  "The Expertise Trap" (2027-01-01). Lee's added angle: the balance between a team that has good
+  discussion and real knowledge, and a culture of investigation and research. Experts are valuable
+  because they answer quickly; the trap is that a good-enough answer arrives first and closes the
+  question. Too much investigation is its own failure (analysis paralysis, re-litigating settled
+  decisions). The research should find what the evidence says about when to trust the expert's
+  first answer and when to open the question, and what structures (not exhortations to humility)
+  make that work. Do not lead with Dunning-Kruger, which is about the least skilled and which
+  Dawson and de Meza (2026) dispute. Several items were so far seen only second-hand (press
+  releases, abstracts described by other papers): open the primary source before marking anything
+  verified, and record when a fetch was refused. Overlap to avoid: "Measuring Yourself Against the
+  Machine", "The Chair of Memory", "The Myth of the Heroic Developer", "Cut the List, Not the
+  Criticism"; the Honeycomb
+  incident (article_ideas 12-30) is a candidate case, but not of an expert refusing to revert (see
+  that item), and the Athena
+  essay (mētis, keeping the second option open) a possible callback.
+  Result: the sources do not support "knowing more makes people worse at seeing what they don't
+  know". They support a narrower claim: even experts can stop at a good-enough first answer.
+  Lee's new angle (2027-01-02): the local expert problem is one of convenience. The nearest answer
+  wins because it is close to hand, and coding agents are fast but narrowly focused on the problem in
+  front of them, so developers need to raise the periscope and see the landscape before committing
+  to a path. The agent claims are untested so far: record evidence against them as carefully as
+  evidence for them, including whether agents look around when asked to.
+time_range: "Foundational studies (1890 onward) plus 2024 to December 2026 for current work and replications"
+items:
+  # The trap: how expertise narrows what people see
+  - name: "Atir, Rosenzweig and Dunning 2015: overclaiming by self-perceived experts"
+    description: "Psychological Science 26(8), doi 10.1177/0956797615588195. People rating their personal-finance knowledge highly claimed to know invented terms; a warning did not stop it; an easy quiz raised overclaiming of fake cities. Check whether actual knowledge was controlled and the exact study count and samples"
+  - name: "Bilalić, McLeod and Gobet 2008: the Einstellung effect in chess experts"
+    description: "Cognition 108(3), 'Why good thoughts block better ones'. Eye tracking: a familiar solution kept experts' eyes on it while they reported searching for a better one. Also their 2010 Current Directions paper. Effect size by skill level"
+  - name: "Sheridan and Reingold 2013: the limits of Einstellung"
+    description: "PLoS ONE 8(10). 17 experts, 17 novices. Experts avoided a familiar move that was a blunder; the trap held only when the familiar move was good but not best (8 of 17 experts). Confirm figures from the full text"
+  - name: "Ottati et al. 2015 earned dogmatism, and Calin-Jageman 2018 replication"
+    description: "Journal of Experimental Social Psychology 61 (2015) 131-138; Calin-Jageman JESP 78 (2018). Social norms entitle experts to be closed-minded. Record exactly which experiments replicated and which did not"
+  - name: "Dane 2010: cognitive entrenchment"
+    description: "Erik Dane, Academy of Management Review 35(4), 'Reconsidering the trade-off between expertise and flexibility'. Entrenchment as high stability of domain schemas; conditions that reduce it. Any empirical follow-ups"
+  - name: "Dawson and de Meza 2026: Dunning-Kruger as artefact and expert overconfidence"
+    description: "Psychological Review 2026, doi 10.1037/rev0000644; University of Bath release. Claims the classic pattern is statistical and that high-ability people are the most overconfident. Open the paper, state the method and what it does and does not show"
+  - name: "Curse of knowledge: Camerer, Loewenstein and Weber 1989; Hinds 1999"
+    description: "Journal of Political Economy 97(5); Hinds, Journal of Experimental Psychology: Applied 5(2), experts underestimate novice task time and debiasing failed. How expertise degrades explanation and discussion"
+  # Who judges well: open minds and forecasting
+  - name: "Tetlock: expert political judgment and superforecasters"
+    description: "Expert Political Judgment (2005), foxes and hedgehogs; Good Judgment Project (Mellers et al. 2014 Psychological Science and 2015 Perspectives on Psychological Science; Tetlock and Gardner, Superforecasting 2015). Actively open-minded thinking, teaming and training effects. Check what fame and expertise did to accuracy"
+  - name: "Intellectual humility research"
+    description: "Leary et al. 2017 Personality and Social Psychology Bulletin; Porter and Schumann 2018 (growth mindset of intelligence and humility); Porter et al. 2022 Nature Reviews Psychology review. Whether humility can be changed, and whether it costs credibility"
+  # Teams: when discussion works and when it closes the question
+  - name: "Hidden profiles: Stasser and Titus 1985"
+    description: "Journal of Personality and Social Psychology 48(6). Groups discuss shared information and miss unshared facts. Later meta-analysis (Lu, Yuan and McLeod 2012, PSPR). What structures surface the unshared information"
+  - name: "Nemeth: devil's advocate versus authentic dissent"
+    description: "Nemeth, Brown and Rogers 2001, European Journal of Social Psychology 31(6); Nemeth, In Defense of Troublemakers (2018). Role-played dissent versus real dissent in generating alternatives"
+  - name: "Edmondson: psychological safety and team learning"
+    description: "Administrative Science Quarterly 44(2), 1999; Google's Project Aristotle (re:Work 2015). Psychological safety as a condition for asking questions and admitting error; distinguish from comfort or low standards"
+  - name: "Consider the opposite and the pre-mortem"
+    description: "Lord, Lepper and Preston 1984 JPSP 47(6) consider-the-opposite; Mitchell, Russo and Pennington 1989 prospective hindsight; Klein, HBR September 2007 'Performing a Project Premortem'. Evidence these change decisions, not just feelings"
+  - name: "Chamberlin and Platt: multiple working hypotheses and strong inference"
+    description: "T.C. Chamberlin, Science 1890 'The Method of Multiple Working Hypotheses'; John Platt, Science 146 (1964) 'Strong Inference'. The scientist's defence against falling for the first explanation; critiques of Platt"
+  # The balance: investigation against speed
+  - name: "March 1991: exploration and exploitation"
+    description: "James March, Organization Science 2(1), 'Exploration and Exploitation in Organizational Learning'. Organisations drift to exploiting what they know; the model's findings on turnover and fast learners. The core 'balance' framing"
+  - name: "Eisenhardt 1989: fast decisions use more information"
+    description: "Academy of Management Journal 32(3), 'Making Fast Strategic Decisions in High-Velocity Environments'. Fast teams used more real-time information, more simultaneous alternatives and counsellors. Evidence that investigation and speed are not opposites; later critiques"
+  - name: "Reversible and irreversible decisions"
+    description: "Bezos 2015 Amazon shareholder letter (Type 1 and Type 2 decisions, one-way and two-way doors), 2016 letter ('disagree and commit', 70 percent information). When a question deserves investigation and when it does not. Practitioner opinion, mark as such"
+  - name: "Writing decisions down: design docs, RFCs and ADRs"
+    description: "Michael Nygard 2011 'Documenting Architecture Decisions'; Google design doc practice (Malte Ubl, industrialempathy.com 2020); Rust RFC process; Oxide RFD. Recording alternatives considered and what would change the decision. Any evidence beyond practitioner accounts"
+  - name: "Incident learning and the expert who will not revert"
+    description: "Honeycomb 25 November 2026 incident and Lorin Hochstein's writing (article_ideas 12-30); Allspaw on blameless postmortems (Etsy 2012); Woods and Cook on hindsight bias. How operational teams keep investigating after an expert answer"
+  # Coding agents as the newest local expert
+  - name: "Do coding agents look around before they commit"
+    description: "Beyond Resolution Rates (arXiv 2604.02547, April 2026, 9,374 trajectories from 19 agents); TrajEval (arXiv 2603.24631, 16,758 trajectories, reports over-exploration, so a likely counter-case); ECLoop (arXiv 2607.28815, premature commitment); Architecture Without Architects (arXiv 2604.04990, position paper on implicit architecture choices). Separate exploring the code from considering alternative approaches"
+  - name: "Language models and the Einstellung effect"
+    description: "Is your LLM trapped in a Mental Set? (arXiv 2501.11833); Kim et al. on inflexible clinical reasoning, M-ARC (arXiv 2502.04381); the follow-up on newer reasoning models (arXiv 2601.11866). Whether models stick to a familiar strategy, whether newer models still do, and whether any of it covers code"
+  - name: "Cognitive biases in LLM-assisted software development"
+    description: "arXiv 2601.08045, reported as ICSE 2026. Anchoring and fixation among developers working with LLMs; how the biases were observed, sample, and what the reversed-action figures mean. Whether developers consider fewer options; look for any direct test, and for evidence that AI widens the options considered"
+  - name: "Generative AI and design fixation"
+    description: "Wadinambiarachchi et al., CHI 2024 (arXiv 2403.11164, N = 60): novice designers using an image generator copied more of the example they were shown; the drops in number, variety and originality of ideas were weak. Later studies reporting contradictory results. Visual design, not programming, so state how far it transfers"
+execution:
+  batch_size: 5
+  items_per_agent: 1
+  output_dir: ./results
