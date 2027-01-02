@@ -18,6 +18,11 @@ context: >
   essay (mētis, keeping the second option open) a possible callback.
   Result: the sources do not support "knowing more makes people worse at seeing what they don't
   know". They support a narrower claim: even experts can stop at a good-enough first answer.
+  Lee's new angle (2027-01-02): the local expert problem is one of convenience. The nearest answer
+  wins because it is close to hand, and coding agents are fast but narrowly focused on the problem in
+  front of them, so developers need to raise the periscope and see the landscape before committing
+  to a path. The agent claims are untested so far: record evidence against them as carefully as
+  evidence for them, including whether agents look around when asked to.
 time_range: "Foundational studies (1890 onward) plus 2024 to December 2026 for current work and replications"
 items:
   # The trap: how expertise narrows what people see
@@ -62,6 +67,15 @@ items:
     description: "Michael Nygard 2011 'Documenting Architecture Decisions'; Google design doc practice (Malte Ubl, industrialempathy.com 2020); Rust RFC process; Oxide RFD. Recording alternatives considered and what would change the decision. Any evidence beyond practitioner accounts"
   - name: "Incident learning and the expert who will not revert"
     description: "Honeycomb 25 November 2026 incident and Lorin Hochstein's writing (article_ideas 12-30); Allspaw on blameless postmortems (Etsy 2012); Woods and Cook on hindsight bias. How operational teams keep investigating after an expert answer"
+  # Coding agents as the newest local expert
+  - name: "Do coding agents look around before they commit"
+    description: "Beyond Resolution Rates (arXiv 2604.02547, April 2026, 9,374 trajectories from 19 agents); TrajEval (arXiv 2603.24631, 16,758 trajectories, reports over-exploration, so a likely counter-case); ECLoop (arXiv 2607.28815, premature commitment); Architecture Without Architects (arXiv 2604.04990, position paper on implicit architecture choices). Separate exploring the code from considering alternative approaches"
+  - name: "Language models and the Einstellung effect"
+    description: "Is your LLM trapped in a Mental Set? (arXiv 2501.11833); Kim et al. on inflexible clinical reasoning, M-ARC (arXiv 2502.04381); the follow-up on newer reasoning models (arXiv 2601.11866). Whether models stick to a familiar strategy, whether newer models still do, and whether any of it covers code"
+  - name: "Cognitive biases in LLM-assisted software development"
+    description: "arXiv 2601.08045, reported as ICSE 2026. Anchoring and fixation among developers working with LLMs; how the biases were observed, sample, and what the reversed-action figures mean. Whether developers consider fewer options; look for any direct test, and for evidence that AI widens the options considered"
+  - name: "Generative AI and design fixation"
+    description: "Wadinambiarachchi et al., CHI 2024 (arXiv 2403.11164, N = 60): novice designers using an image generator copied more of the example they were shown; the drops in number, variety and originality of ideas were weak. Later studies reporting contradictory results. Visual design, not programming, so state how far it transfers"
 execution:
   batch_size: 5
   items_per_agent: 1

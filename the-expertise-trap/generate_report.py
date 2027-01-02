@@ -41,6 +41,10 @@ TOC_LABELS = {
     "Eisenhardt": ("case study of eight firms", "full text"),
     "Reversible": ("practitioner opinion", "full text of both letters"),
     "Writing": ("practitioner opinion, a few small studies", "full text of the main sources"),
+    "Do": ("benchmark run analyses, one controlled test, one position paper", "main text of most; added papers in part"),
+    "Language": ("benchmark tests, mostly preprints", "main results of each paper"),
+    "Cognitive": ("small observational studies, no control groups", "main paper full text"),
+    "Generative": ("lab experiment, mixed later studies", "main paper full text; most later studies abstract only"),
     "Incident": ("one incident report, practitioner opinion, review chapter", "full text of the main sources"),
 }
 

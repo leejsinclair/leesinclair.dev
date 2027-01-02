@@ -1,6 +1,6 @@
 # Research report: The Expertise Trap: why knowing more can make people worse at seeing what they don't know, and how a team balances confident discussion with a culture of investigation and research
 
-Possible essay for the leadership pillar of Lee Sinclair's site, from the article_ideas.md entry "The Expertise Trap" (2027-01-01). Lee's added angle: the balance between a team that has good discussion and real knowledge, and a culture of investigation and research. Experts are valuable because they answer quickly; the trap is that a good-enough answer arrives first and closes the question. Too much investigation is its own failure (analysis paralysis, re-litigating settled decisions). The research should find what the evidence says about when to trust the expert's first answer and when to open the question, and what structures (not exhortations to humility) make that work. Do not lead with Dunning-Kruger, which is about the least skilled and which Dawson and de Meza (2026) dispute. Several items were so far seen only second-hand (press releases, abstracts described by other papers): open the primary source before marking anything verified, and record when a fetch was refused. Overlap to avoid: "Measuring Yourself Against the Machine", "The Chair of Memory", "The Myth of the Heroic Developer", "Cut the List, Not the Criticism"; the Honeycomb incident (article_ideas 12-30) is a candidate case, but not of an expert refusing to revert (see that item), and the Athena essay (mētis, keeping the second option open) a possible callback. Result: the sources do not support "knowing more makes people worse at seeing what they don't know". They support a narrower claim: even experts can stop at a good-enough first answer.
+Possible essay for the leadership pillar of Lee Sinclair's site, from the article_ideas.md entry "The Expertise Trap" (2027-01-01). Lee's added angle: the balance between a team that has good discussion and real knowledge, and a culture of investigation and research. Experts are valuable because they answer quickly; the trap is that a good-enough answer arrives first and closes the question. Too much investigation is its own failure (analysis paralysis, re-litigating settled decisions). The research should find what the evidence says about when to trust the expert's first answer and when to open the question, and what structures (not exhortations to humility) make that work. Do not lead with Dunning-Kruger, which is about the least skilled and which Dawson and de Meza (2026) dispute. Several items were so far seen only second-hand (press releases, abstracts described by other papers): open the primary source before marking anything verified, and record when a fetch was refused. Overlap to avoid: "Measuring Yourself Against the Machine", "The Chair of Memory", "The Myth of the Heroic Developer", "Cut the List, Not the Criticism"; the Honeycomb incident (article_ideas 12-30) is a candidate case, but not of an expert refusing to revert (see that item), and the Athena essay (mētis, keeping the second option open) a possible callback. Result: the sources do not support "knowing more makes people worse at seeing what they don't know". They support a narrower claim: even experts can stop at a good-enough first answer. Lee's new angle (2027-01-02): the local expert problem is one of convenience. The nearest answer wins because it is close to hand, and coding agents are fast but narrowly focused on the problem in front of them, so developers need to raise the periscope and see the landscape before committing to a path. The agent claims are untested so far: record evidence against them as carefully as evidence for them, including whether agents look around when asked to.
 
 Fields marked uncertain by the researching agent are left out of each section and listed at its end. Every quote should be checked against the named source before it goes into an essay.
 
@@ -25,6 +25,10 @@ Fields marked uncertain by the researching agent are left out of each section an
 17. [Reversible and irreversible decisions](#reversible-and-irreversible-decisions) - Evidence: practitioner opinion | Read: full text of both letters
 18. [Writing decisions down: design docs, RFCs and ADRs](#writing-decisions-down-design-docs-rfcs-and-adrs) - Evidence: practitioner opinion, a few small studies | Read: full text of the main sources
 19. [Incident learning and the expert who will not revert](#incident-learning-and-the-expert-who-will-not-revert) - Evidence: one incident report, practitioner opinion, review chapter | Read: full text of the main sources
+20. [Do coding agents look around before they commit](#do-coding-agents-look-around-before-they-commit) - Evidence: benchmark run analyses, one controlled test, one position paper | Read: main text of most; added papers in part
+21. [Language models and the Einstellung effect](#language-models-and-the-einstellung-effect) - Evidence: benchmark tests, mostly preprints | Read: main results of each paper
+22. [Cognitive biases in LLM-assisted software development](#cognitive-biases-in-llm-assisted-software-development) - Evidence: small observational studies, no control groups | Read: main paper full text
+23. [Generative AI and design fixation](#generative-ai-and-design-fixation) - Evidence: lab experiment, mixed later studies | Read: main paper full text; most later studies abstract only
 
 ## Atir, Rosenzweig and Dunning 2015: overclaiming by self-perceived experts
 
@@ -1435,3 +1439,321 @@ Fields marked uncertain by the researching agent are left out of each section an
 - conflict_of_interest
 
 *Source file: results/Incident_learning_and_the_expert_who_will_not_revert.json*
+
+## Do coding agents look around before they commit
+
+### Source
+
+**Source and edition:** 
+
+> (1) Mehtiyev, T. and Assunção, W. (2026). Beyond Resolution Rates: Behavioral Drivers of Coding Agent Success and Failure. arXiv:2604.02547v1. https://arxiv.org/abs/2604.02547. (2) Kim, M., Wang, D., Cui, S., Farmahinifarahani, F., Zhuo, T. Y., Garg, S., Ray, B., Mukherjee, R. and Kumar, V. (2026). Coherence Collapse: Diagnosing Why Code Agents Fail After Reaching the Right Code. arXiv:2603.24631v2. https://arxiv.org/abs/2603.24631. NOTE: v1 was titled 'TrajEval: Decomposing Code Agent Trajectories for Fine-Grained Diagnosis'; cite the v2 title (TrajEval is the method's name). (3) Xu, Y., Li, C., Wang, Z., Yang, J. and Chen, T.-H. (2026). ECLoop: An Evidence-Conditioned Execution Layer for Coding Agents. arXiv:2607.28815v2, marked accepted at AAAI 2027 main track. https://arxiv.org/abs/2607.28815. v1 was titled 'Preventing Premature Commitment in Coding Agents with an Evidence-Conditioned Execution Layer'. (4) Konrad, P. M., Adam, T. L., Terrenzi, R. and Ayvaz, S. (2026). Architecture Without Architects: How AI Coding Agents Shape Software Architecture. arXiv:2604.04990v1. https://arxiv.org/abs/2604.04990. ADDED DURING RESEARCH: (5) Gloaguen, T., Mündler, N., Müller, M. N., Raychev, V. and Vechev, M. T. (2026). Coding Agents Don't Know When to Act. arXiv:2605.07769. https://arxiv.org/abs/2605.07769. (6) SWE-Debate: Competitive Multi-Agent Debate for Software Issue Resolution (2025). arXiv:2507.23348. https://arxiv.org/abs/2507.23348. (7) Twist, L. and Zhang, J. M. (2025, v2 2026). A Study of Library Usage in Agent-Authored Pull Requests. arXiv:2512.11589v2, accepted at MSR '26 Challenge Track. https://arxiv.org/abs/2512.11589.
+
+**Date:** 
+
+> Beyond Resolution Rates: 2 April 2026. TrajEval / Coherence Collapse: v1 25 March 2026, v2 26 May 2026. ECLoop: v1 30 July 2026, v2 7 December 2026. Architecture Without Architects: 5 April 2026. Coding Agents Don't Know When to Act: 8 May 2026. SWE-Debate: 31 July 2025. Library usage: 12 December 2025, v2 27 January 2026.
+
+### Content
+
+**What it says:** 
+
+> SHORT ANSWER. There are two questions and the evidence only covers one. EXPLORING THE CODE: agents do look around, often a great deal. How much depends mostly on the model, and weaker ones edit first. CONSIDERING ALTERNATIVE APPROACHES: none of the four papers measures it, and three searches found no study that does. 'Agents don't look around' is therefore wrong as a flat statement, and 'agents don't weigh alternatives' is untested.
+> 
+> EXPLORING THE CODE. Beyond Resolution Rates analyses 9,374 trajectories from 19 agents (8 frameworks, 14 LLMs) on the 500 Python tasks of SWE-bench Verified. Across the 19 agents, a later first edit goes with a higher resolution rate (rho = +0.68, p < 0.001) and more patching in the first 10 steps with a lower one (rho = -0.78, p < 0.001). Claude 3 Opus edits at step 0 on average; Claude Opus 4.5 waits until about step 9.4. Across the six representative agents plotted, the timing hardly changes with the size of the fix, so the habit belongs to the agent and is not adapted to the task. The model matters more than the framework: agents sharing a recent Claude model agree on 85 to 93% of tasks. Looking was not always enough. On 12 small-patch tasks no agent solved, the best agent found the right file 12 times out of 12 and edited it in 10, and the authors attribute 10 of the 12 failures to architectural judgment, such as patching the symptom and not the cause.
+> 
+> TrajEval / Coherence Collapse covers 16,758 trajectories, 3 agent architectures and 7 models (GPT-5 family and Qwen3), on SWE-bench Verified and the multilingual PolyBench Verified. It reports over-exploration: agents inspect 8 to 12 times more files and 17 to 25 times more functions than the reference fix touched (v2, Appendix A.2; v1's abstract said 22 times more functions). On SWE-bench Verified, 60 to 69% of capable models' failures on SWE-Agent and OpenHands came after the agent had edited the right functions. In the 914 such SWE-Agent failures the largest theme (39.7%) was 'coherence collapse': the agent reached the right code, then thrashed or overwrote its own progress. In five cases it had written a patch identical to the reference and later destroyed it. On PolyBench, failing to find the right files was much more common (47.0% of SWE-Agent failures, against 19.3%).
+> 
+> ECLoop defines premature commitment as 'executing an edit or submission before the relevant evidence has been examined'. It is a layer that holds each edit or submission until task-specific evidence, such as having read the callers, appears in the log. On all 500 SWE-bench Verified tasks it raised the solve rate from 56.2% to 68.0% (GPT-5-mini) and 75.8% to 80.6% (MiniMax-M2.5) on mini-swe-agent, and from 40.4% to 50.8% and 74.8% to 79.8% on Codex CLI, all p < 0.001, with 1.4 to 12.1% fewer tokens.
+> 
+> DO THEY LOOK AROUND WHEN ASKED? Partly. In ECLoop's 100-task control test (GPT-5-mini), the baseline solved 47, putting the checklist in the prompt gave 56, a generic 'investigate more' hold 57, and the evidence-checked hold 68. Coding Agents Don't Know When to Act gave agents 200 tasks whose fix was already in place. They made unnecessary edits in 35 to 65% of cases. Telling GPT-5.4 mini to reproduce the issue first did not help (correct abstention 47.5%, against 60.5% with no extra instruction). Telling it to reproduce and also that doing nothing was acceptable raised this to 88.5% (Sonnet 4.6: 65.0% to 80.5%). On partly fixed issues that same prompt made the agents hold back too often.
+> 
+> ALTERNATIVE APPROACHES. Architecture Without Architects is a position paper arguing that agents pick frameworks, databases and integrations in seconds and leave no record of why. Its demonstration is three chatbots built with Claude Code from three prompts, run once each, giving 141, 472 and 827 lines of code. The prompts asked for different capabilities, so different systems are unsurprising. It does not test whether the agent considered or offered options. The nearest experimental evidence is SWE-Debate, a system that generates several candidate fault paths and debates them: removing the multiple paths cut its solve rate from 41.4% to 31.4%. Those are alternative places to fix a bug, not alternative designs.
+
+**Locator and quote:** 
+
+> Beyond Resolution Rates, abstract: 'agents that gather context before editing and invest in validation succeed more often, and these strategies are agent-determined rather than task-adaptive.' Section 4.2.2 and Figure 6 for the correlations, Figure 7 for stability by task size, Table 5 for the 12 unsolved tasks; Section 4.1.2: 'In every case, the agent correctly localizes the bug'. TrajEval / Coherence Collapse v2, Appendix A.2: 'Precision is uniformly low across stages and agents, indicating substantial over-exploration: agents inspect 8–12× more files and 17–25× more functions than necessary.' Abstract: 'The dominant failure of capable models is not localization'. Table 1 for failure stages, Table 2 for the taxonomy. ECLoop v2, Introduction: 'We call executing an edit or submission before the relevant evidence has been examined a premature commitment.' Section 4.4: 'the gains come from checking the evidence each task needs, not from making the agent wait.' Tables 1 and 2 for results, Table 5 for controls. Architecture Without Architects, abstract: 'These are architectural decisions, yet almost no one reviews them as such.' Section III: 'The intent is illustration, not experimental proof.' Coding Agents Don't Know When to Act, abstract: 'LLMs fall prey to an action bias: they choose to act even if inaction would be appropriate.' Table 1 for the prompt comparison. SWE-Debate, Table 2 (ablation).
+
+### Evidence
+
+**Verification status:** 
+
+> Primary opened from arXiv PDFs. Main text read for Beyond Resolution Rates, ECLoop v2 and Architecture Without Architects. TrajEval / Coherence Collapse v2: main text through most of Section 4, limitations and the appendix passages quoted; v1 searched for the over-exploration claims only. Coding Agents Don't Know When to Act, SWE-Debate and the library study: abstract or introduction plus the specific results passages quoted, not read in full. No fetch was refused. ECLoop's AAAI acceptance comes from the arXiv comments field, not from the proceedings.
+
+**Evidence strength:** 
+
+> Mostly preprints. Beyond Resolution Rates is a large observational study (preprint). TrajEval / Coherence Collapse is a large observational study with two small intervention tests (preprint). ECLoop is a controlled benchmark experiment, reported as accepted at AAAI 2027, and is the only one of the four that tests a cause. Architecture Without Architects is a position paper with a three-prompt illustration. For exploring code: moderate. For considering alternatives: no direct evidence.
+
+**Replication status:** 
+
+> No independent replication of any of the four was found. Beyond Resolution Rates and TrajEval partly agree: both find that capable agents often reach the right code and still fail. They measure different things and do not directly conflict on exploration: one counts steps before the first edit, the other counts how much of the code viewed was in the final fix. Beyond Resolution Rates disputes earlier work (Majgaonkar et al., arXiv 2511.00197) that treated longer runs as a sign of failure: on the same task, successful agents took about 10% more steps (44.0 against 39.6). ECLoop's result held across two models and two scaffolds within one paper. Its finding that prompting helps less than checking is in line with Coding Agents Don't Know When to Act, where a 'reproduce first' instruction alone did not help GPT-5.4 mini.
+
+**Conflict of interest:** 
+
+> Beyond Resolution Rates, ECLoop and Architecture Without Architects: university authors; ECLoop's authors are evaluating their own tool. TrajEval / Coherence Collapse: eight of nine authors are at AWS AI Labs (the ninth did the work as an intern there), and Amazon sells coding agents; the paper tests GPT-5 and Qwen models and no Amazon model. SWE-Debate's authors also evaluate their own system.
+
+**Caveats:** 
+
+> (1) Almost all of this is bug fixing on well-specified issues in open source repositories, mainly SWE-bench Verified (12 Python projects). There the issue names the problem and tests define success, so choosing between designs barely arises. It says little about greenfield work or architecture. (2) The +0.68 and -0.78 correlations are across 19 agents and do not control for model strength. Newer, stronger models both wait longer and solve more, so the paper does not show that making an agent wait would help. Its within-task controlled comparison is reported for run length, not for first-edit timing. (3) First-edit timing was only measured within the first 10 steps. (4) 'Over-exploration' is measured against the functions changed in the reference fix. Reading callers and tests counts as excess, so the ratio does not show that the reading was wasted. (5) ECLoop checks that evidence was viewed, not that it was understood. Its conditions are written by a language model which may share the agent's blind spots, and the control comparison used 100 tasks and one model. It did not cover feature work. (6) ECLoop does not measure how often premature commitment happens. (7) The architecture demonstration varied the requested capabilities, ran each prompt once and used one tool. (8) The models age quickly; several in Beyond Resolution Rates date from 2023 and 2024. (9) Finding no study of alternatives reflects three web searches, not a systematic review.
+
+**Counter case:** 
+
+> Against 'agents are narrow and do not look around': TrajEval finds them reading 17 to 25 times more functions than the fix touched, and for capable models the main failure comes after they have found the right code. The strongest agents in Beyond Resolution Rates already hold off editing for about nine steps, and the effect of the framework shrinks with each model generation, so the habit may fade as models improve. Against 'agents fall back on a narrow default stack': Twist and Zhang mined 26,760 agent-written pull requests and found 3,988 distinct external libraries, and new dependencies in only 1.3% of pull requests. They call the range 'surprisingly diverse' (in existing projects, where much of the stack is already chosen). On whether extra reading is a fault at all: v1 of TrajEval found that reaching the right code predicted success far better than avoiding excess reading, so over-exploration costs tokens more than it costs results. Against asking for more investigation in general: ECLoop's generic hold did worse than its targeted one while stopping more actions (125 against 74).
+
+### Argument
+
+**Claim supported:** 
+
+> Investigation and speed can coexist: moderately supported for bug fixing. ECLoop solved more tasks with slightly fewer tokens, though on average wall-clock time rose from 1.5 to 1.9 minutes in the one configuration reported. Structure reopens questions: moderately supported, since a check that holds the edit beat the same checklist in the prompt (68 against 56 of 100). Lee's claim that agents are fast but narrowly focused on the problem at hand: partly supported, and it needs rewording. They read widely within the repository. The support is that they stay inside the task as given: they edit code that needs no change, they patch the symptom when the cause is elsewhere, and they do not adapt their approach to the size of the task. The claim that they do not weigh alternative approaches is plausible and untested, so it should be presented as Lee's judgment. Nothing here supports 'expertise narrows search'; that link to coding agents is an analogy.
+
+**Side of balance:** 
+
+> For a rule that decides between them: require specific evidence before a commitment, and not more investigation in general.
+
+**Structural fix:** 
+
+> Put the check at the point of commitment and make it specific. ECLoop's version is to hold the edit until named evidence (callers, related implementations, tests) has been seen, with a limit of three holds so work does not stall. Coding Agents Don't Know When to Act adds that the instruction must say that making no change is an acceptable result. Architecture Without Architects proposes recording prompt choices and agent decisions in ADRs, and flagging changes such as a new database dependency for review; these are proposals and were not tested. A step where the agent must lay out two or three approaches before a person picks one fits Lee's periscope idea, but no source here tests it.
+
+**Leadership action:** 
+
+> Separate two instructions that are easily confused. 'Read the code first' is something stronger agents largely do already. 'Show me other ways to solve this, and what each would cost us later' has to be asked for, and a person should make that choice, because the agent works within the task it was given. Spend that effort on choices that are hard to undo, such as a framework, a data store or a service boundary, and not on every bug fix. Where a check matters, enforce it with a hook or a review gate and do not rely on a line in the prompt. Tell agents that 'no change needed' is a good answer. The first two points are judgment; the last two have some experimental support.
+
+### Site
+
+**Overlap:** 
+
+> None of the four main papers is cited in article_ideas.md, src/ or research/ (searched by arXiv number). Nearby: the essays 'The Contextual Anchor' (contextual-anchor-ai-coding-agents.md), 'Checking Isn't Catching' and 'What It Takes to Trust Agent Output', and the ideas entry 'Half the instructions, followed half the time', which also concerns agents not following process instructions. The Athena essay (keeping the second option open) is the natural callback for alternatives. 'Measuring Yourself Against the Machine' is about engineers judging themselves against agents, so overlap is low.
+
+*Source file: results/Do_coding_agents_look_around_before_they_commit.json*
+
+## Language models and the Einstellung effect
+
+### Source
+
+**Source and edition:** 
+
+> Three named sources. (1) Haq, S., Chhaya, N., Pandey, P. and Bhattacharya, P. (2025). Is your LLM trapped in a Mental Set? Investigative study on how mental sets affect the reasoning capabilities of LLMs. arXiv:2501.11833v1, https://arxiv.org/pdf/2501.11833. (2) Kim, J., Podlasek, A., Shidara, K., Liu, F., Alaa, A. and Bernardo, D. (2025). Limitations of large language models in clinical problem-solving arising from inflexible reasoning. Scientific Reports 15, 39426, doi:10.1038/s41598-025-22940-0, https://www.nature.com/articles/s41598-025-22940-0; preprint arXiv:2502.04381v1. The preprint calls the benchmark M-ARC, the journal version mARC-QA. Cite the journal version. (3) Shidara, K., Prem, P., Kim, J., Podlasek, A., Liu, F., Alaa, A. and Bernardo, D. (2026). Advances in LLM Reasoning Enable Flexibility in Clinical Problem-Solving. arXiv:2601.11866v1, https://arxiv.org/pdf/2601.11866. Found while checking, and needed to answer the 'newer models' and 'code' questions: (4) Chen, W., Zhu, Z., Huang, G. and Wang, W. (2026). MedEinst. arXiv:2601.06636v1. (5) Jang, D. et al. (2025). Reasoning Model is Stubborn. arXiv:2505.17225v1. (6) Zhang, L., Chen, W. et al. Evaluating Harmful Memorization in LLM Code Generation. arXiv:2503.02296v3 (26 October 2026; earlier versions had different titles and a different metric, so cite v3). (7) Vigraham, S. (2026). When Context Hurts. arXiv:2605.04361v1. (8) Xu, Z. et al. (2026). Experience Rot: Experienced Agents Fail Where Novices Succeed. arXiv:2611.20922v1.
+
+**Date:** 
+
+> (1) 21 January 2025. (2) Preprint 5 February 2025; journal version 11 November 2025. (3) 17 January 2026. Supporting: (4) 10 January 2026; (5) 22 May 2025; (6) v3 26 October 2026; (7) 5 May 2026; (8) 16 November 2026.
+
+### Content
+
+**What it says:** 
+
+> SHORT ANSWER. Do models stick to a familiar strategy? Often, yes, on tests built to tempt them. Do newer models still do it? Disputed: one benchmark says the best reasoning models have caught up with physicians, another published the same month says frontier models still fall for the trap about half the time. Does it cover code? None of the three named papers does. Separate work does, on small functions, design discussions and tool calls, but not on a coding agent working in a real repository.
+> 
+> (1) Haq et al. Twelve school arithmetic problems (six 'complex', six 'shortcut', such as 7+5+9=7+?), three models (Llama-3.1-8B, Llama-3.1-70B, GPT-4o), shown in either order. The result does not show what the title suggests. Seeing the long-method problems first did not generally hurt the shortcut problems: with step-by-step prompting, exact-match scores went from 0.50 to 0.66 for both Llama models and stayed at 0.66 for GPT-4o. The only drop was Llama-3.1-8B without step-by-step prompting, 0.16 to 0, which is one problem out of six. Order never changed the number of steps. The authors call it a mental set because step-by-step prompting made models take three steps where a person needs one, but that is what the prompt asks for.
+> 
+> (2) Kim et al. 100 author-written multiple-choice medical questions, each with a familiar cue pointing to a wrong answer. Example: a patient with no brain who takes blood thinners; the tempting answer treats a brain bleed. Five physicians averaged 66%. The best models in the journal version were DeepSeek-R1 52%, DeepSeek-V3 50%, Gemini 1.5 Pro 50% and o1 48%; physicians were significantly better than every model (p < 0.05). Models were also overconfident. Physicians were caught too: a majority got 20 of the 100 questions wrong.
+> 
+> (3) Shidara et al., largely the same team, same 100 questions and the same 66% human score (95% CI 55 to 75). Strong reasoning models at the highest effort setting had closed the gap. Claude 4.1 Opus scored 75.1% (CI 73.8 to 76.3). It, Gemini 2.5 Pro, GPT-5.1 and Grok-4-Fast-Reasoning were not significantly different from physicians. Non-reasoning models still did poorly. On the 20 questions most physicians missed (physician accuracy 36%), Claude 4.1 Opus was confidently right on 55% and confidently wrong on 25%.
+> 
+> AGAINST THE 'FIXED IN NEWER MODELS' READING. (4) MedEinst tested 17 language models on 5,383 paired cases across 49 diseases, where changing the key evidence flips the diagnosis. Among cases whose ordinary version the model got right, it fell for the altered version 51.87% of the time for GPT-5, 60.90% for Gemini 2.5 Pro and 42.98% for Claude Sonnet 4.5. (5) Jang et al. altered well-known maths problems and puzzles (164 items) so the usual method no longer applied. Turning reasoning on often made models worse: on puzzles Qwen3-32B fell from 67.66% to 37.19% and Claude 3.7 Sonnet from 73.28% to 52.81%. Gemini 2.5 Flash barely moved.
+> 
+> CODE AND AGENTS. (6) Zhang et al. changed one piece of core logic in 378 MBPP+ and 1,140 BigCodeBench tasks so they looked familiar but needed a different solution. Larger models coped with the easy set: Qwen-2.5-32B showed no drop. On the harder set the drop persisted: Qwen-2.5-32B went from 44.0% to 27.0%, a relative fall of 39%, against about 8% when the prompt was only reworded. Llama-4 Maverick also fell 39.5% in relative terms. Similarity to the old solution was modest (about 0.24 for Llama-4), so not all of this is copying the familiar answer. (7) Vigraham ran teams of five Claude Sonnet 4 agents on ten software design tasks, 20 runs each. Asked to design a rate limiter with no added context, they discussed 3.3% of the known trade-offs and built the standard token bucket; on an LRU cache they covered 54%. He attributes the difference to whether one dominant answer exists in the training data. A list of rejected alternatives raised rate-limiter coverage to 70%. An unrelated document also raised it, by 36 points. On tasks where agents already explored, a previous team's transcript cut coverage, by 22 points on a Kubernetes operator. (8) Xu et al. gave six models a tool task, then silently changed one detail of the tool. Where the documentation was incomplete, success was 63% with no experience, 100% with valid experience and 23% with out-of-date experience. Agents copied their earlier call, often while the new definition was in front of them, and reported success. This paper cites Bilalić et al. 2008 as a human parallel and says it notes 'the resemblance in behaviour only'.
+
+**Locator and quote:** 
+
+> (1) Section 5, Results, p. 4, and Tables 1 and 2: 'these in-context examples do not influence the number of steps needed to reach the final solution.' (2) Journal version, Results: 'Human performance was significantly higher than the performance of each respective LLM (paired bootstrap...)'; scores in the Figure 2 caption. Preprint abstract: 'the Einstellung effect—the fixation of thought arising from prior experience'. (3) Abstract: 'strong reasoning models avoided Einstellung-based traps more often than weaker reasoning models, achieving human-level performance on mARC.' Scores in Section 3 and Figure 2; the human-miss set is on p. 4. (4) Table 1 and Section 5.2. (5) Tables 2 and 3; abstract: 'these models often override clearly stated conditions and default to habitual reasoning trajectories'. (6) Tables 4 and 8; Limitations: the diagnostic 'does not directly evaluate repository-level software engineering settings'. (7) Section 4.1 and Table 1: 'Rate limiter teams discuss virtually no tradeoffs'. (8) Abstract: 'Experienced agents copy their earlier call instead of checking the current interface, even when the tool definition shows the change.' The dash in the quotation from (2) is in the original; do not carry it into site copy.
+
+### Evidence
+
+**Verification status:** 
+
+> Primary opened for all three named papers: full text of (1) and (3); for (2), the preprint main text and the results, limitations and declarations of the Scientific Reports version. Supplementary files for (2) not opened. Supporting papers opened as PDFs and read in part: abstract, main results tables and limitations for (6), (7) and (8); abstract and results for (4) and (5).
+
+**Evidence strength:** 
+
+> Mixed, mostly preprints. (2) is a peer-reviewed benchmark study. (1), (3), (4), (5), (6) and (7) were read as arXiv preprints with no journal reference listed, as was (8), most of whose conditions were preregistered. (1) is too small to carry a claim. All are benchmark or simulation studies, not field studies.
+
+**Conflict of interest:** 
+
+> (1) Two authors are affiliated with Hyperbots Inc; no declaration in the paper. (2) 'The authors declare no competing interests.' (3) Academic authors; no declaration seen. (4) The authors propose their own agent, which scores best on their own benchmark. (7) Single author at Meta. (8) Three authors at eBay. None of those read appears to be selling a product based on the finding.
+
+**Caveats:** 
+
+> The word Einstellung is borrowed. In people it means a method that worked earlier blocks a better one. In (2), (3) and (4) it means a common pattern from training beats the details in the question, and the authors of (2) and (3) say they have not yet validated that their test measures Einstellung. mARC is 100 deliberately odd questions, compared with five physicians, and the authors say such cases are unlikely in practice. It tests wrong answers, not good-enough ones, so it does not match the chess finding that matters most to this essay (a decent first move hiding a better one). The mARC questions and code are public, so newer models may have seen them in training; that is our concern, and (3) does not discuss it. Code evidence: (6) is single functions and older open models, not current frontier ones, and a performance drop can have other causes. (7) is one model, judged by the same model against the author's own list of trade-offs, and it measures what was discussed, not whether the design was good; he says the effect likely does not apply to implementation or debugging. (8) is synthetic services with one change each. None measures whether an agent in a real codebase missed a better approach.
+
+**Counter case:** 
+
+> The strongest case against is the follow-up by the original team: the best reasoning models matched physicians on the same test within about a year, and did better than them on many questions where most physicians went wrong. On that evidence a strong model is a useful check on a stuck human. Larger models also adapted well to altered easy coding tasks. And familiarity usually pays: in Xu et al., valid experience lifted success from 63% to 100%. Against the coding-agent version of the argument, there is no direct test at repository level, so 'agents are narrowly focused' has to rest on other sources or on experience.
+
+### Argument
+
+**Claim supported:** 
+
+> Supports 'expertise narrows search' by analogy only, and moderately: systems that know the common pattern can follow it past evidence in the question. Supports Lee's new angle (the nearest answer wins because it is convenient) best through Vigraham's rate-limiter result and Xu et al., not through the three named papers. Supports 'structure reopens questions' weakly to moderately: naming rejected alternatives widened discussion on the task with a default answer, and checking the result after writing worked, at more than twice the model calls. Does not support 'AI models are trapped in a mental set' as a flat statement, nor 'newer models have solved it'. Safe wording: 'Models can be pulled towards the familiar answer too. The newest ones resist it better on one medical test and still fall for it on another. Nobody I found has tested it on a coding agent in a real codebase.' Do not use Haq et al. as evidence of the effect.
+
+**Side of balance:** 
+
+> A rule that decides between them: use the familiar answer when the situation is the same, and check when something has changed or when one default answer dominates. It leans towards investigation before committing.
+
+**Structural fix:** 
+
+> Before an agent starts on a design choice, have it (or a person) name the alternatives and why each was rejected. Vigraham's cheap diagnostic is to run the task once with no added context and see whether the agents consider any options; if they go straight to one answer, add alternatives, and if they are already exploring, do not hand them the last team's transcript. When reusing a past solution, check the current interface and read back the result: Xu et al. found announcing the change barely helped, while checking the outcome did. Applying these to team practice is our inference.
+
+**Leadership action:** 
+
+> Ask for the options before the code. For a decision that is costly to undo, require a short list of approaches considered, including one the agent did not propose, before implementation starts. Be most suspicious when the agent and the senior engineer agree at once on a textbook answer, since both may be drawing on the same common pattern (our inference). Do not assume a newer model or a higher reasoning setting removes the need, and do not treat 'done' from an agent as evidence that it checked.
+
+### Site
+
+**Overlap:** 
+
+> No essay or article_ideas.md entry uses these papers. Closest: the Expertise Trap entry (2027-01-01), which already cites Bilalić 2008 and Sheridan and Reingold 2013, and the sibling item 'Do coding agents look around before they commit', which should carry the main coding-agent evidence. Near neighbours in article_ideas.md are 'The agent believed the docs over the code' and 'Tell it not to open the file' (agents misled by context). Little overlap with Measuring Yourself Against the Machine; the Athena essay connects through keeping the second option open.
+
+### Other info
+
+**Left out as uncertain:**
+
+- replication_status
+
+*Source file: results/Language_models_and_the_Einstellung_effect.json*
+
+## Cognitive biases in LLM-assisted software development
+
+### Source
+
+**Source and edition:** 
+
+> Zhou, X., Saghi, Z., Sabouri, S., Pandita, R., McGuire, M., & Chattopadhyay, S. (2026). Cognitive Biases in LLM-Assisted Software Development. ICSE '26 (48th IEEE/ACM International Conference on Software Engineering), Rio de Janeiro, pp. 2440-2452. doi:10.1145/3744916.3773104. Version read: arXiv 2601.08045v1, https://arxiv.org/pdf/2601.08045. ICSE publication confirmed on Crossref. Companion sources opened for the 'fewer options' question: (a) Jackson, Cha, Prikladnicki & van der Hoek (2026), The Role of LLMs in Collaborative Software Design, FSE Companion '26, pp. 1783-1792, doi:10.1145/3803437.3806702, read as arXiv 2604.09120v1; (b) Jackson, Liebel, Prikladnicki & van der Hoek (2026), Exploring Creativity in Human-Human-LLM Collaborative Software Design, arXiv 2604.24373v1 (same dataset as a); (c) Zamfirescu-Pereira et al. (2025), Beyond Code Generation (the Pail IDE), CHI '25, doi:10.1145/3706598.3714154, arXiv 2503.06911v1; (d) Exarhakos, Cheng & Guo (2026), EvoGraph, arXiv 2604.18883v1; (e) Gehringer & Bhandari (2026), LLM Conversation Transcripts in Software Engineering, ASEE, https://peer.asee.org/60014.pdf; (f) Chattopadhyay et al. (2020), A Tale from the Trenches, ICSE 2020, https://par.nsf.gov/servlets/purl/10289961.
+
+**Date:** 
+
+> arXiv 12 January 2026; ICSE '26, 12-18 April 2026. Companions: March 2025 (Pail), April 2026 (both Jackson preprints, EvoGraph), July 2026 (FSE Companion).
+
+### Content
+
+**What it says:** 
+
+> DESIGN. 14 people (7 students, 7 professionals) were each watched for one hour on Zoom, thinking aloud while working on their own personal or open-source project with an LLM of their choice, followed by a 15-20 minute interview. Mostly ChatGPT (10) and GitHub Copilot (5); the dominant mode was chat, not autonomous agents. Researchers split the recordings into 2,013 actions, 808 of them involving an LLM, and labelled each action by hand against bias categories. A separate survey of 22 developers on Prolific asked how common and harmful scenario versions of each bias seemed. HOW BIASES WERE OBSERVED: by researcher judgement about what someone did and said, settled by negotiated agreement. No experiment, no comparison group, no randomisation. The 15 categories were built from 239 listed biases (from a mapping study and Wikipedia's list) cut to 90 with a cognitive psychologist. RESULTS. 48.8% of all actions (983 of 2,013) and 56.4% of LLM actions (456 of 808) were labelled biased. Our arithmetic from the same counts gives 43.7% (527 of 1,205) for non-LLM actions. Most frequent in LLM actions: instant gratification (156 actions, 19.3%) and suggester preference, meaning trusting the tool's suggestion because of its source (102, 12.6%). Fixation, defined as anchoring effort on initial assumptions despite new information or contradictory evidence, was labelled on 76 LLM actions across 7 of 14 people. WHAT THE REVERSED-ACTION FIGURES MEAN. A reversed action is one later undone, redone or discarded. It is a proxy for wasted steps, not for a bad design or a defect. 29.5% of LLM actions were reversed (238 of 808) against 22.2% of non-LLM actions (267 of 1,205, our arithmetic). The 43.4% figure is 33 of the 76 fixation-labelled LLM actions: it does not mean 43% of developers fixated, or that 43% of AI work was undone. The other LLM actions were reversed 28.0% of the time (205 of 732, our arithmetic). Being biased in general did not predict reversal within LLM actions (29.8% of biased ones against 29.5% of all); only fixation and familiarity preference showed a significant link, and for familiarity the rate was 28%, slightly below average, so that link is not evidence of more reversals. FEWER OPTIONS? This paper did not test it. It never counted options considered. Fixation here includes things like re-running the same failing cell while blaming the environment, when the file path was wrong. CLOSEST DIRECT EVIDENCE FOUND. Jackson et al.: 18 pairs of US software professionals (36 people, average 11 years' experience) had 90 minutes to design a bicycle-parking app with optional access to ChatGPT 3.5 Turbo. 16 pairs used it. Starting from its answer 'anchored the design early, thus curtailing exploration of alternatives', and 'only three pairs sought alternatives'. This is the nearest thing to the essay's claim, but it is observational with no no-AI control condition. Student transcripts from a software design course (Gehringer & Bhandari, 70 prompts) point the same way: 77% of prompts asked for a direct fix or artefact, and students rarely used the LLM to explore alternatives. NO controlled experiment comparing how many options developers consider with and without AI was found. EVIDENCE THAT AI WIDENS OPTIONS. Pail (11 participants, no control group): an IDE that deliberately generates alternatives and surfaces hidden decisions; every participant found at least one alternative they had not considered that influenced their work, though they struggled to keep up with the information. EvoGraph (20 participants, within-subjects): a branching history made trying and comparing alternatives easier, by self-report, than a linear AI assistant. Jackson et al.'s creativity analysis: of 29 creative elements in the final designs, 9 came directly from the LLM and 5 from human-LLM interplay, against 15 from people. Read together, a plain chat that returns one answer tends to narrow; a tool or prompt built to return several can widen.
+
+**Locator and quote:** 
+
+> Zhou et al., section 7.2: "Fixation (CB6) biases emerged in 76 LLM interactions, with 33 reversed (43.4%), affecting seven participants" and "Developers anchored on initial solutions despite contradictory evidence." Section 3.3 defines reversal actions as "actions that developers need to undo, redo, or discard at a later time". Section 7.1: "Among LLM actions, 456 out of 808 (56.4%) involved at least one cognitive bias". Jackson et al. (arXiv 2604.09120), section 4.3.1: "Using the response as a starting point, while beneficial as pairs 'didn't have to start from scratch' (P16b), anchored the design early, thus curtailing exploration of alternatives. Only three pairs sought alternatives". Jackson et al. (arXiv 2604.24373), section 5.1: "when using an LLM, it is important to consider multiple alternatives before selecting a solution. This reduces the risk of anchoring on the first solution that we observed in this study." Pail (arXiv 2503.06911), introduction: "100% of participants find at least one unconsidered alternative that influenced their design work".
+
+### Evidence
+
+**Verification status:** 
+
+> Primary opened: full text of the main paper (arXiv v1; the ACM version was not compared, and the supplementary materials were not opened). Companions: the FSE Companion paper read in full, the creativity paper read nearly in full, and the relevant sections of Pail, EvoGraph, the ASEE paper and the 2020 ICSE study. The University of Southampton repository copy of the FSE paper refused the fetch (https://eprints.soton.ac.uk/id/eprint/511642/), so the arXiv copy was used.
+
+**Evidence strength:** 
+
+> Peer-reviewed observational field study with a small confirmatory survey (ICSE 2026). Good for showing that fixation happens and what it looks like; weak for how often, and it cannot show that AI causes it. Companions: peer-reviewed exploratory lab study (FSE Companion), peer-reviewed tool study (Pail, CHI), preprints (creativity paper, EvoGraph), education conference paper (ASEE).
+
+**Replication status:** 
+
+> No replication of the 2026 study found. It partly repeats Chattopadhyay et al. (2020), by two of the same authors, which used the same reversal measure on 10 developers before LLMs. The share of actions labelled biased was almost the same (45.72% of 2,084 then, 47.14% of 2,013 now, on the same older categories), which does not suggest developers as a whole became more biased. The reversal results differed sharply: 79.64% of biased actions were reversed in 2020 against 27.08% in 2026, and the overall bias-reversal link was no longer significant (p = 0.058). The authors take this as a sign that the old categories miss LLM-specific biases; it could equally mean the measure is unstable across studies. The Jackson lab finding of early anchoring is independent, convergent support from a different team and method. The two Jackson papers share one dataset and must not be counted twice.
+
+**Conflict of interest:** 
+
+> Low. Four authors are at the University of Southern California, one at the Naval Postgraduate School, and one (Pandita) at GitHub Research, whose employer sells Copilot; the findings do not flatter such tools. Pail has a Google DeepMind co-author, and both Pail and EvoGraph were evaluated by the people who built them.
+
+**Caveats:** 
+
+> (1) Fourteen people, one hour each, with 2,013 actions treated as independent in the chi-square tests. Actions by the same person are related, so the p-values look stronger than they are. (2) The fixation result rests on 33 reversed actions from 7 people. Its reported p is 0.0075; the paper does not state the corrected threshold for the per-category tests, and a Bonferroni correction across all 13 observed categories would need about 0.004, which it would miss (our calculation). (3) Labels were agreed by discussion; no inter-rater figure or blinding to reversal status is reported. Since fixation is defined as persisting against contradictory evidence, some link with later undoing is close to built in. (4) LLM and non-LLM actions are different kinds of work, so the higher rates do not show that the LLM caused the bias. People may reach for it on harder problems. (5) The abstract misstates its own number: it says LLM interactions 'account for 56.4% of these biased actions', but the body shows 56.4% of LLM actions were biased; LLM actions are 46.4% of biased actions (456 of 983). Quote the body, not the abstract. (6) Chat and autocomplete, not coding agents, so it says nothing direct about agents. (7) Reversal is not simply harm: undoing can be healthy correction, and the authors call it a lower bound. (8) Jackson et al. used GPT-3.5 Turbo in 2023-24 on a small greenfield task, had no control, and did not assess design quality. 'Only three pairs sought alternatives' refers to re-asking for a different answer; five pairs used the LLM to explore the solution space in some way, so do not write that only three pairs considered alternatives. (9) The paper does not compare experts with novices, so it is not evidence about expertise.
+
+**Counter case:** 
+
+> The strongest counter is that AI can supply options people would have missed. All 11 Pail users met an alternative they had not considered and that influenced their work, and about half the creative elements in the Jackson designs (14 of 29) involved the LLM. Professionals in that study also rarely took output as given: they checked, edited and cherry-picked it, and reviewing it exposed gaps in their own designs. Cheap code also makes a second prototype affordable, although no measured evidence was found that developers use the saving that way. Second, anchoring predates AI: fixation was among the biases recorded in the 2020 study of developers without LLMs, and the overall biased share then was about the same. Against the counter-case: the widening appears mainly where a tool or an open prompt asked for alternatives, and both pairs who did not use the LLM had creative elements in their designs while 5 of the 16 LLM pairs had none (too few pairs to conclude anything).
+
+### Argument
+
+**Claim supported:** 
+
+> Supports 'the convenient first answer narrows the search', the AI version of 'expertise narrows search', at a moderate to weak level. Safe wording: researchers watching developers work with LLMs saw them anchor on a first answer, and in one design study using the LLM's answer as a starting point cut short the look at alternatives. Not safe: 'AI makes developers consider fewer options', stated as a measured effect. It also gives moderate support to 'structure reopens questions', since tools built to show alternatives did surface new ones. It does not support any claim that experts are more or less prone to this.
+
+**Side of balance:** 
+
+> For investigation: get alternatives on the table before adopting the first workable answer. It does not argue against using AI, only against stopping at its first response.
+
+**Structural fix:** 
+
+> Ask for several approaches with trade-offs before asking for code, and do it in separate sessions so one answer does not colour the next (pair P6 in the Jackson study put a similar prompt into two instances and compared; P18 wiped the history and started again). Write down your own approach first, then compare, as P2 did with its data model. Keep the first prompt broad: the authors suggest that pasting in the full requirements may have encouraged early anchoring. Survey participants in the main paper asked for the same things: multiple solutions shown side by side, clarifying questions when someone keeps returning with the same problem, and easy reverts so trying another route is cheap. These are suggestions from participants and authors; none was tested as a fix for anchoring.
+
+**Leadership action:** 
+
+> Put the look around before the agent starts, not in code review. For work that is costly to undo, ask for two or three approaches and the reason for the choice before any agent writes code, and let small reversible work skip that. In review, ask 'what else did you consider?' rather than only 'does it work?'. Treat a second failed attempt on the same path as the cue to stop and question the starting assumption. Do not track reversal rates as a quality metric: some undoing is people changing their minds for good reason.
+
+### Site
+
+**Overlap:** 
+
+> Nearest is 'Human-directed work in an AI-accelerated workplace', which already says anchoring research shows people adjust too little from an AI's suggestion; this item moves that from lay lab tasks to software developers, so refer back instead of re-explaining. 'The Verification Gap' covers automation bias and 'Checking Isn't Catching' covers checking output after it exists; this is about options never raised before. 'The Contextual Anchor' uses 'anchor' in a positive sense, so avoid that word as a headline term. 2601.08045 is not cited in the leadership essays, article_ideas.md or the research folders. Within this research set it pairs with the Einstellung items (Bilalic et al.) and with the generative AI and design fixation item.
+
+*Source file: results/Cognitive_biases_in_LLMassisted_software_development.json*
+
+## Generative AI and design fixation
+
+### Source
+
+**Source and edition:** 
+
+> Wadinambiarachchi, S., Kelly, R. M., Pareek, S., Zhou, Q., & Velloso, E. (2024). The Effects of Generative AI on Design Fixation and Divergent Thinking. Proceedings of the CHI Conference on Human Factors in Computing Systems (CHI '24), 11-16 May 2024, Honolulu. ACM, 18 pages. doi:10.1145/3613904.3642919. Version read: arXiv 2403.11164v1, https://arxiv.org/pdf/2403.11164. Companion sources are cited under replication_status and counter_case.
+
+**Date:** arXiv 17 March 2024; CHI '24 May 2024. Data collected May 2023 with Midjourney V4.
+
+### Content
+
+**What it says:** 
+
+> Lab experiment, 60 people, 20 per group. Everyone saw an example chatbot avatar, then had 20 minutes to sketch as many different avatars as possible with (a) no support, (b) Google Image Search or (c) Midjourney V4. 277 sketches were scored by raters blind to condition or aims. Fixation was the number of 14 listed features of the example that reappeared in a sketch. Results against no support, from Bayesian models with 89% intervals: FIXATION was higher with Midjourney (estimate .32, interval .11 to .54, Bayes factor 124) and also with image search (.27, .05 to .48, Bayes factor 42). FEWER IDEAS: weak for Midjourney (-.21, interval -.66 to .26, 76% probability of a negative effect) and gone once time spent sketching was allowed for (.10; 38% probability of a negative effect). LESS VARIETY: also weak for Midjourney (-.29, -.74 to .17, 86% probability). LOWER ORIGINALITY: probable but tiny (-.03 on a 0 to 1 scale, from a baseline near .86; 97% probability); the authors themselves call the originality effects 'negligible'. Image search did worse than Midjourney on number of ideas (-.49) and variety (-.39), and slightly better on fixation and originality. So the firm finding is more copying of the example; the 'fewer, less varied, less original' part is directional. Rough conversion of the model estimates (our arithmetic, not the paper's, ignoring random effects): about 24% of the example's features reappeared with no support, 33% with image search and 35% with Midjourney. Process findings: 44% of prompts (52) reused at least one word from the brief; 44% of AI images (206 of 468) were humanoid robots like the example; a sketch's fixation score tracked that of the AI images seen just before it (rho = 0.56, 82 sketches). The authors also describe 'fixation displacement': people got away from the original example but then copied the AI's images instead.
+
+**Locator and quote:** 
+
+> Abstract, p. 1: "Participants who used AI produced fewer ideas, with less variety and lower originality compared to a baseline." Section 4.2 and Table 1: "both stimuli led to more features in common with the example avatar, and GenAI led to even more design fixation than Image Search." Section 4.5: "lower originality than the baseline, but these effects were negligible." Section 4.6.3: fixation "may not be overcome by using AI but may simply be displaced onto the examples that the AI provides." Conclusion: "this time is better spent sketching than seeking inspiration through AI." Limitations: "we make no claims about how these effects might be affected by expertise."
+
+### Evidence
+
+**Verification status:** 
+
+> Primary opened: full text (arXiv version). Also opened in full-text form and read in the relevant sections: Fu et al. CHI 2026, Yin et al. 2025, Holzner et al. 2025, Jackson et al. 2026 (two papers), Inkspire (arXiv 2501.18588). Read through an automated page summary only: Ge and Hou 2025, Sattele and Ortiz 2025. Abstract only: Mahmud et al. 2026, Bordas et al. 2025, de Rooij and Biskjaer 2026, Fehrenbacher and van Pelt 2025, Hou et al. 2025 (publisher page https://pubsonline.informs.org/doi/full/10.1287/isre.2024.0937 refused the fetch with 403).
+
+**Evidence strength:** 
+
+> Peer-reviewed randomised lab experiment (CHI full paper), small (20 per group), plus qualitative analysis. Strong within its setting for fixation on the example, weak for number and variety of ideas.
+
+**Conflict of interest:** 
+
+> None apparent. Funded by University of Melbourne scholarships (Rowden White and Melbourne Research Scholarship). No product or consultancy mentioned in the paper.
+
+**Caveats:** 
+
+> HOW FAR IT TRANSFERS TO PROGRAMMING: not directly. The task was sketching avatars, where 'more different drawings' is the goal and copying can be counted by eye. Software choices have constraints, tests and right or wrong answers, and sticking to a known pattern is often correct. The tool was an image generator, and the authors say effects in text and other modes remain 'to be seen'. What may carry over is the mechanism: people prompt with the words and the example they already have, get back something close to it, and work from that. That is an inference, not a finding. OTHER LIMITS: participants were students from several fields with some visual design experience, few with industry experience, so calling them 'designers' needs the word 'novice'. One 20-minute task, one tool version from 2023 with slow generation, naive users. The example was planted to cause fixation, and the score counts only listed features of it. There was no formal test of Midjourney against image search, and their fixation estimates are close (.32 and .27, standard errors .13 and .14), so the result is partly about looking at examples, not about AI alone. The paper's conclusion says AI did worse than image search on fluency and variety; its own tables show the reverse.
+
+**Counter case:** 
+
+> Strongest: Hou et al. 2025, which includes professional designers in a field setting and reports an ideation gain from GenAI at every level of expertise. Also, Holzner, Maier and Feuerriegel's meta-analysis (arXiv 2505.17241, preprint, 28 studies, 8,214 participants) finds people working with GenAI produce more creative work than people without it (g = 0.27). The same paper finds a large drop in the diversity of ideas (g = -0.86, 95% CI -1.33 to -0.40), though from only 6 effect sizes with very high heterogeneity (I-squared 94%). De Rooij and Biskjaer (Behaviour & Information Technology, 2026, doi 10.1080/0144929X.2026.2726451, 19 studies, 61 effect sizes, abstract) find a 'small but statistically significant' homogenisation effect across users, stronger in constrained ideation tasks, and say this does not mean a loss of creativity. Fair reading: AI can improve the individual answer while narrowing the spread of answers. Further afield, Fehrenbacher and van Pelt (SSRN 5381563, 2025 preprint, abstract) predicted AI would worsen fixation on performance measures and found it reduced it, by helping divergent thinking.
+
+### Argument
+
+**Claim supported:** 
+
+> Supports a side claim for the coding-agents angle: a fast tool can keep you near your starting point unless you deliberately ask for alternatives. Strength: moderate for visual ideation by novices, weak for software. It does not support 'expertise narrows search', since expertise was not tested. For software the closer evidence is Jackson et al. (arXiv 2604.09120, 2026): 18 pairs of software professionals designing an app with optional LLM access. Starting from the LLM's response 'anchored the design early, thus curtailing exploration of alternatives', and only three pairs sought alternatives. It is exploratory, with no group denied the LLM, so it shows the pattern occurs, not that AI causes it. No controlled test of whether developers consider fewer options with an AI assistant was found.
+
+**Side of balance:** 
+
+> For investigation: look at the options before settling on a prompt. The mixed later results argue for a rule about how AI is used (when, and with what request), not for avoiding it.
+
+**Structural fix:** 
+
+> Think first, prompt second: write down two or three approaches before opening the tool, so the first prompt is not just the ticket's wording. Then ask for several distinct options and compare them. The paper suggests timely reminders to consider alternatives, help with reframing the brief in prompts, and rougher, less finished outputs; it tested none of these. Jackson et al. (arXiv 2604.24373, same 18-pair setting) advise considering 'multiple alternatives before selecting a solution', again as a recommendation from observation. Mahmud et al. report that negative ideation helped students transform AI suggestions instead of copying them.
+
+**Leadership action:** 
+
+> For decisions that are costly to reverse, ask for the alternatives considered before an agent starts building, and ask which of them came from a person before the first prompt. In review, treat a polished AI proposal as one option, not as the survey of options. Skip this for routine work, where following the known pattern is fine. Present it as judgement informed by adjacent research, since no study here tests the practice in engineering teams.
+
+### Site
+
+**Overlap:** 
+
+> No existing essay or article_ideas.md entry cites this study or uses the term design fixation (repo searched). It extends the 'The Expertise Trap' entry (2027-01-01) to the coding-agents angle. Within this research set it sits beside the items on LLMs and the Einstellung effect and on cognitive biases in LLM-assisted development, and parallels Bilalic et al. 2008 (a first solution holding attention).
+
+### Other info
+
+**Left out as uncertain:**
+
+- replication_status
+
+*Source file: results/Generative_AI_and_design_fixation.json*
